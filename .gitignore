@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store
+Thumbs.db
+
+# Kid session files created while testing locally
+.kid-mode
+KID_SESSION.md
+PROGRESS.md
+!skills/kid-coder/assets/KID_SESSION.md
+!skills/kid-coder/assets/PROGRESS.md
+!templates/KID_SESSION.md
+!templates/PROGRESS.md
