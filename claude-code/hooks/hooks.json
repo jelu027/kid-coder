@@ -1,0 +1,77 @@
+{
+  "description": "kid-coder safety hooks. They only act while a .kid-mode file exists in the project folder.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/session_resume.py\"; fi; done; exit 0",
+            "timeout": 20,
+            "statusMessage": "kid-coder: checking for kid mode"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/kid_mode_reminder.py\"; fi; done; exit 0",
+            "timeout": 20,
+            "statusMessage": "kid-coder: kid mode reminder"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/folder_guard.py\"; fi; done; exit 0",
+            "timeout": 20,
+            "statusMessage": "kid-coder: folder guard"
+          }
+        ]
+      },
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/folder_guard.py\"; fi; done; exit 0",
+            "timeout": 20,
+            "statusMessage": "kid-coder: folder guard"
+          },
+          {
+            "type": "command",
+            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/install_guard.py\"; fi; done; exit 0",
+            "timeout": 20,
+            "statusMessage": "kid-coder: install guard"
+          },
+          {
+            "type": "command",
+            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/network_guard.py\"; fi; done; exit 0",
+            "timeout": 20,
+            "statusMessage": "kid-coder: network guard"
+          }
+        ]
+      },
+      {
+        "matcher": "WebFetch|WebSearch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/network_guard.py\"; fi; done; exit 0",
+            "timeout": 20,
+            "statusMessage": "kid-coder: network guard"
+          }
+        ]
+      }
+    ]
+  }
+}
