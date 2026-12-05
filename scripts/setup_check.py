@@ -1,0 +1,161 @@
+#!/usr/bin/env python3
+"""kid-coder setup check, for parents.
+
+Checks whether this computer is ready for a kid-coder session:
+  - Python 3 is new enough
+  - turtle and tkinter (the drawing window) are available
+  - a screen is available to open windows on
+  - which Python commands work (the optional Claude Code hooks need one)
+
+It only looks. It never installs or changes anything.
+
+Run:  python3 scripts/setup_check.py      (Windows: python scripts\\setup_check.py)
+"""
+
+import os
+import platform
+import shutil
+import subprocess
+import sys
+
+MIN_VERSION = (3, 8)
+
+OK = "[ok]  "
+WARN = "[!!]  "
+INFO = "      "
+
+
+def system_name():
+    name = platform.system()
+    return {"Darwin": "macOS"}.get(name, name)
+
+
+def check_python():
+    version = sys.version_info[:3]
+    shown = ".".join(str(n) for n in version)
+    if version[:2] >= MIN_VERSION:
+        return True, [OK + f"Python {shown} is installed. Good!"]
+    return False, [
+        WARN + f"Python {shown} is too old. kid-coder needs Python 3.8 or newer.",
+        INFO + "Fix: install the latest Python 3 from https://www.python.org/downloads/",
+    ]
+
+
+def tk_fix_lines():
+    osname = system_name()
+    if osname == "Windows":
+        return [
+            INFO + "Fix: run the Python installer from python.org again, choose 'Modify',",
+            INFO + "     and tick 'tcl/tk and IDLE'.",
+        ]
+    if osname == "macOS":
+        return [
+            INFO + "Fix: install Python from https://www.python.org/downloads/ (it includes",
+            INFO + "     the drawing window). Homebrew users can add 'python-tk'.",
+        ]
+    return [
+        INFO + "Fix: install your system's Tk package for Python, for example:",
+        INFO + "     Debian/Ubuntu: sudo apt install python3-tk",
+        INFO + "     Fedora:        sudo dnf install python3-tkinter",
+    ]
+
+
+def check_turtle():
+    lines = []
+    try:
+        import tkinter  # noqa: F401
+    except ImportError:
+        lines.append(WARN + "The drawing window (tkinter) is missing, so turtle can't draw.")
+        lines.extend(tk_fix_lines())
+        lines.append(INFO + "Until then, the kid can still make text games and stories,")
+        lines.append(INFO + "or browser projects (HTML files).")
+        return False, lines
+    try:
+        import turtle  # noqa: F401
+    except ImportError:
+        lines.append(WARN + "turtle is missing from this Python.")
+        lines.extend(tk_fix_lines())
+        return False, lines
+    lines.append(OK + "turtle and the drawing window (tkinter) are available.")
+    return True, lines
+
+
+def check_display():
+    osname = system_name()
+    if osname in ("Windows", "macOS"):
+        return True, [OK + "A screen is available for turtle windows."]
+    if os.environ.get("DISPLAY") or os.environ.get("WAYLAND_DISPLAY"):
+        return True, [OK + "A screen is available for turtle windows."]
+    return False, [
+        WARN + "No screen found (this looks like a remote or text-only session).",
+        INFO + "Turtle windows need a desktop. Run kid-coder on a computer with a screen,",
+        INFO + "or stick to text and browser projects here.",
+    ]
+
+
+def working_python_commands():
+    """Return the Python commands that actually run (not just exist).
+
+    On Windows, 'python3' is often a Microsoft Store shortcut that exists
+    but doesn't run Python, so we try each one.
+    """
+    found = []
+    for cmd in ("python3", "python", "py"):
+        if not shutil.which(cmd):
+            continue
+        try:
+            result = subprocess.run(
+                [cmd, "-c", "import sys; print(sys.version_info[0])"],
+                capture_output=True, text=True, timeout=15,
+            )
+        except (OSError, subprocess.SubprocessError):
+            continue
+        if result.returncode == 0 and result.stdout.strip() == "3":
+            found.append(cmd)
+    return found
+
+
+def check_commands():
+    cmds = working_python_commands()
+    if cmds:
+        run = cmds[0]
+        return True, [
+            OK + "These commands start Python 3: " + ", ".join(cmds),
+            INFO + f"Your kid runs programs with:  {run} my_program.py",
+        ]
+    return False, [
+        WARN + "No 'python3', 'python' or 'py' command works in the terminal.",
+        INFO + "Fix: reinstall Python from python.org and tick 'Add python.exe to PATH'",
+        INFO + "     (Windows), then open a new terminal.",
+        INFO + "The optional Claude Code safety hooks also need this command.",
+    ]
+
+
+def main():
+    print("kid-coder setup check")
+    print("=====================")
+    print(f"Computer: {system_name()} {platform.release()}")
+    print()
+
+    results = [check_python(), check_turtle(), check_display(), check_commands()]
+    for _, lines in results:
+        for line in lines:
+            print(line)
+
+    print()
+    print(INFO + "Browser projects (HTML files) work in any web browser. Nothing to install.")
+    print()
+
+    python_ok, turtle_ok, display_ok, commands_ok = (r[0] for r in results)
+    if python_ok and turtle_ok and display_ok and commands_ok:
+        print("All set! Your computer is ready for kid-coder.")
+        return 0
+    if python_ok and commands_ok:
+        print("Mostly ready: text and browser projects work. See the [!!] lines for drawing.")
+        return 1
+    print("Not ready yet. See the [!!] lines above. Browser projects still work.")
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
