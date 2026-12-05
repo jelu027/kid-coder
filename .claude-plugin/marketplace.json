@@ -1,0 +1,15 @@
+{
+  "name": "kid-coder",
+  "description": "kid-coder: a patient coding coach for kids aged 8-13, for parents.",
+  "owner": {
+    "name": "claudy027",
+    "url": "https://github.com/claudy027"
+  },
+  "plugins": [
+    {
+      "name": "kid-coder",
+      "source": "./",
+      "description": "Your kid's idea. Their code. The AI as the coach. Skills, /kid-start, /kid-hint, /kid-done and kid-mode safety hooks."
+    }
+  ]
+}
