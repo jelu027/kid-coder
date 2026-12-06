@@ -21,6 +21,8 @@ each world, then let them pick or change one. Match to age.
 | Dodge the meteor | 11+ | Meteor falls, move left/right to dodge |
 | Pet simulator | 10+ | Feed/play commands change hunger and happiness numbers |
 | Asteroid zapper | 11+ | Browser game: click asteroids to zap them |
+| Snake | 14+ | Turtle snake that grows when it eats, game over on the walls |
+| Pong for two players | 14+ | Two paddles on one keyboard, a ball class, a score |
 
 ## Art and animation
 
@@ -33,6 +35,8 @@ each world, then let them pick or change one. Match to age.
 | Spiral machine | 10+ | Spirals that change colour as they grow |
 | Bouncing ball | 11+ | Ball bounces off the edges |
 | Name in lights | 8+ | Write their nickname big, in changing colours |
+| Fractal tree | 14+ | A recursive function that draws branches inside branches |
+| Generative poster | 14+ | Rules plus randomness make a new design every run |
 
 ## Stories and adventures
 
@@ -45,6 +49,8 @@ each world, then let them pick or change one. Match to age.
 | Haunted (friendly) house | 10+ | Rooms with choices and a friendly-ghost ending |
 | Space adventure | 10+ | Choose planets; each has a surprise |
 | Detective mystery | 11+ | Find clues, guess who took the cookies |
+| Text RPG | 14+ | A Player class, three rooms, an item, save and load to a file |
+| Flashcard quiz app | 14+ | Questions read from a file, score and review mistakes (tkinter or text) |
 
 ## Making it theirs
 

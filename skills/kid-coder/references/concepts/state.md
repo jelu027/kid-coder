@@ -16,7 +16,7 @@ print("Score:", score)
 
 ## Ask "what does it need to remember?"
 
-Before adding a feature, ask the kid (great for 11-13):
+Before adding a feature, ask the kid (great for 11+):
 - "What does the game need to remember?" → score, lives, level, where the player is
 - "When does each thing change?" → coin touched, enemy hit, door opened
 

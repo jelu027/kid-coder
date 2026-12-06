@@ -42,7 +42,7 @@ about the detective skills.
 Keep it to: read the error together, look at the line, check spelling and
 brackets. Make "spot the difference" between their line and the example.
 
-## For 11-13
+## For 11+
 
 Teach the full loop: hypothesis → test → result. Let them try first; give
 hints as questions.

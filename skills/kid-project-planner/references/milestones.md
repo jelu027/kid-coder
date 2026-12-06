@@ -38,6 +38,13 @@ A milestone is a small goal the kid can **run and see**. A session usually has
 4. Rainbow colours from a list
 5. Bonus: click to draw a new spiral where you click
 
+**Snake (age 15, turtle)**
+1. A snake head that moves on its own with a timer
+2. Arrow keys change direction
+3. Food appears at a random spot; eating it adds a segment
+4. Game over when it hits a wall or itself
+5. Bonus: a high score saved to a file in the project folder
+
 **Choose-your-own adventure (age 10, Python text)**
 1. Print the story opening
 2. Ask left or right

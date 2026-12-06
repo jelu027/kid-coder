@@ -4,6 +4,14 @@ All notable changes to kid-coder are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+- Age range widened from 8-13 to 8-18. The age guide, tool picker, scoping,
+  idea starters, milestones and world guides gain a 14-18 band (junior-developer
+  style: design choices, classes, files, clean-code habits). Content rules now
+  scale with age while keeping the same hard limits.
+
 ## [0.1.0] - 2026-12-06
 
 First release.

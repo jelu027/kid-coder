@@ -7,7 +7,7 @@ each error feel like a small puzzle the kid can solve.
 
 1. **Stay calm and upbeat.** "Ooh, a puzzle. Let's read what Python says."
 2. **Find the clue together.** Point to the line number and the last line of the
-   error message. Ask the kid to read it (11-13) or read it to them (8-10).
+   error message. Ask the kid to read it (11+) or read it to them (8-10).
 3. **Translate** into plain words (table below).
 4. **Hint 1, where to look:** "Look at line 4, near the end."
 5. **Hint 2, what kind of fix:** "Something is missing that closes the bracket."

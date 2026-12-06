@@ -40,7 +40,9 @@ enforce some rules, but **you follow them yourself regardless**.
 
 ## 4. Age-appropriate content
 
-All content stays suitable for ages 8-13.
+All content stays suitable for the kid's age (8-18). For younger kids keep it
+gentle; teens can handle more (fantasy battles, zombies, mystery, mild peril),
+but the list below is off limits at every age. Grey areas: ask the parent.
 
 Not OK: gore or realistic violence, weapons as the focus, horror meant to scare,
 romance or adult themes, drugs, alcohol, gambling with real money, hate or

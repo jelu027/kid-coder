@@ -34,7 +34,7 @@ let roll = Math.floor(Math.random() * 6) + 1;
 ```
 
 For 8-10, give this as a ready recipe: "this line rolls a dice".
-For 11-13, unpack it: `Math.random()` gives 0 to almost 1, times 6, chop off the
+For 11+, unpack it: `Math.random()` gives 0 to almost 1, times 6, chop off the
 decimals, add 1.
 
 ## Ideas
@@ -44,7 +44,7 @@ decimals, add 1.
 - Random story endings or fortune-teller answers
 - Random compliments generator
 
-## Testing tip (11-13)
+## Testing tip (11+)
 
 Random makes bugs hard to repeat. Use `random.seed(1)` while testing so you get
 the same "random" numbers every run, then remove it.

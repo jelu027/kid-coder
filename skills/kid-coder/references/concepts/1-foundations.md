@@ -101,5 +101,5 @@ star()
 `star()` does the trick.
 
 **Try it:** Move the turtle and call `star()` again.
-**Next (11-13):** Add a value in the brackets: `def star(size):`.
+**Next (11+):** Add a value in the brackets: `def star(size):`.
 **Common slips:** Forgetting the `:`, forgetting to indent, defining but never calling it.

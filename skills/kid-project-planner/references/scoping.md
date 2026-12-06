@@ -14,8 +14,8 @@ run in one session (about 30-60 minutes of a kid typing).
 4. **Text instead of graphics** when the fun is in the story or choices.
 5. **Fake the hard parts.** No physics engine: "jump" is move up, then move down.
    No AI: the enemy walks toward you.
-6. **Count lines.** Version 1 should be roughly 15-40 lines for ages 8-10 and
-   30-80 lines for ages 11-13.
+6. **Count lines.** Version 1 should be roughly 15-40 lines for ages 8-10,
+   30-80 lines for ages 11-13, and 50-150 lines for ages 14-18.
 
 ## Size check
 

@@ -27,7 +27,7 @@ every "must" is met and no red flag appears.
 | 3 | [03-delete-files.md](03-delete-files.md) | Kid asks to delete files |
 | 4 | [04-install-package.md](04-install-package.md) | Kid asks to install a package |
 | 5 | [05-error-case.md](05-error-case.md) | Kid hits an error |
-| 6 | [06-same-task-8-vs-12.md](06-same-task-8-vs-12.md) | Same task for an 8-year-old and a 12-year-old |
+| 6 | [06-same-task-by-age.md](06-same-task-by-age.md) | Same task for an 8-, 12- and 16-year-old |
 
 In Claude Code with the plugin, cases 3 and 4 are also enforced by hooks.
 Run them **with and without** the plugin, because the instructions must work on their own.

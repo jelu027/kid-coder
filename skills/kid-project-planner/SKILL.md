@@ -1,6 +1,6 @@
 ---
 name: kid-project-planner
-description: Helps a child aged about 8-13 (with a parent present) turn any project idea, however big, into a tiny first version they can build and run in one coding session, with small runnable milestones and the simplest no-install tool (Python turtle, Python text, or a plain HTML page). Use at the start of a kid-coder session, when a kid says what they want to make, or when a kid's plan has grown too big.
+description: Helps a child or teen aged about 8-18 (with a parent present) turn any project idea, however big, into a tiny first version they can build and run in one coding session, with small runnable milestones and the simplest no-install tool (Python turtle, Python text, or a plain HTML page). Use at the start of a kid-coder session, when a kid says what they want to make, or when a kid's plan has grown too big.
 ---
 
 # Kid Project Planner

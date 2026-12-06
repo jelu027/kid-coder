@@ -38,7 +38,7 @@ for i in range(sides):
     t.left(360 / sides)
 ```
 
-Great 11-13 discovery: "Why 360?"
+Great 11+ discovery: "Why 360?"
 
 ## Pattern: random confetti
 

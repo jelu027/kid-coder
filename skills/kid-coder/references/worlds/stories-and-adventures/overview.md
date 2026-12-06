@@ -28,15 +28,18 @@ easiest place to learn if/else.
 ## Concepts that show up
 
 Input/output, variables, text vs numbers, if/elif/else, while loops (play
-again), randomness, lists (inventory), dictionaries (rooms) for 11-13.
+again), randomness, lists (inventory), dictionaries (rooms) for 11+.
 
 ## Age notes
 
 - **8-10:** Mad Libs and two-choice adventures. Short text, lots of `print`.
   The parent can help with spelling. Typing long sentences is tiring, so let
   them keep story text short and silly.
-- **11-13:** functions per room, a `while` game loop, inventory list, a map in a
+- **11+:** functions per room, a `while` game loop, inventory list, a map in a
   dictionary, an HTML page with buttons for choices.
+- **14+:** a text RPG with classes (Player, Room, Item), save and load to a JSON
+  file in the project folder, a quiz app that reads questions from a file, a
+  branching story engine driven by data instead of if/else.
 
 ## Content
 

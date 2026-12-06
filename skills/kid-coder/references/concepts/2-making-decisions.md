@@ -82,4 +82,4 @@ if has_key and door == "locked":
 answer = input("Open the door? ").lower()
 ```
 
-Great 11-13 puzzle: "Why didn't it work when you typed Yes?"
+Great 11+ puzzle: "Why didn't it work when you typed Yes?"

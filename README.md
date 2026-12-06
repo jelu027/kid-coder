@@ -18,7 +18,7 @@
 </p>
 
 **kid-coder** turns your AI coding agent into a patient coding coach for kids
-aged **8 to 13**. Your child says what they want to make, and the coach shrinks
+and teens aged **8 to 18**. Your child says what they want to make, and the coach shrinks
 it into something they can build today. Then it guides them one small step at
 a time. **Your kid types every line.** The AI never writes the program for them.
 
@@ -222,6 +222,15 @@ adds the safety hooks and commands.
 <br>
 No, and they shouldn't have one for this. kid-coder is designed to run on your
 account, with you there.
+</details>
+
+<details>
+<summary><b>What ages is it for?</b></summary>
+<br>
+About 8 to 18. The coach adjusts its words, challenges and tools for three bands:
+8–10 (playful and visual), 11–13 (real terms, small challenges) and 14–18 (treated
+like a junior developer: design choices, classes, files, clean-code habits).
+Experience matters more than age, so a 15-year-old beginner still starts small.
 </details>
 
 <details>

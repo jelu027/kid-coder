@@ -1,7 +1,7 @@
 # AGENTS.md
 
 This repository is **kid-coder**: Agent Skills that turn a coding agent into a
-patient coding coach for kids aged about 8-13, used by a parent sitting with
+patient coding coach for kids and teens aged about 8-18, used by a parent sitting with
 their child. This file only points to the skills; it doesn't repeat them.
 
 ## When a kid session is happening

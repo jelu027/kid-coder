@@ -10,7 +10,7 @@ labels: enhancement
 **How would it help a kid (or parent) in a session?**
 
 **Age group it fits**
-<!-- 8-10 / 11-13 / both -->
+<!-- 8-10 / 11-13 / 14-18 / all -->
 
 **Does it need anything installed?**
 <!-- kid-coder v1 sticks to Python 3's standard library and plain browsers -->
