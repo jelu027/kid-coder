@@ -1,157 +1,280 @@
-# kid-coder
+<p align="center">
+  <img src="docs/images/banner.svg" alt="kid-coder: Your kid's idea. Their code. The AI as the coach." width="100%">
+</p>
 
-**Your kid's idea. Their code. The AI as the coach.**
+<p align="center">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-6366F1"></a>
+  <a href="https://github.com/claudy027/kid-coder/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/claudy027/kid-coder/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://agentskills.io"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent_Skills-SKILL.md-8B5CF6"></a>
+  <img alt="No installs for kids" src="https://img.shields.io/badge/kids_install-nothing-34D399">
+</p>
 
-kid-coder turns an AI coding agent (Claude Code, OpenAI Codex, Gemini CLI,
-Cursor, GitHub Copilot, OpenCode and others) into a patient coding coach for
-kids aged about **8 to 13**. Your child says what they want to make. The coach
-shrinks it into something they can build today, then guides them one small
-step at a time. **Your kid types every line.** The AI never writes the program
-for them.
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#how-a-session-works">How it works</a> ·
+  <a href="#safety">Safety</a> ·
+  <a href="#privacy">Privacy</a> ·
+  <a href="#faq">FAQ</a>
+</p>
 
-> **For parents only.** Run kid-coder on **your own account**, **sitting with
-> your child**. It is not a babysitter, a chat buddy, or a classroom tool.
+**kid-coder** turns your AI coding agent into a patient coding coach for kids
+aged **8 to 13**. Your child says what they want to make, and the coach shrinks
+it into something they can build today. Then it guides them one small step at
+a time. **Your kid types every line.** The AI never writes the program for them.
 
-## What a session looks like
+> [!IMPORTANT]
+> **For parents.** Run kid-coder on **your own account**, with **your child
+> beside you**. It is not a babysitter, a chat buddy, or a classroom tool.
 
-1. You open your AI coding tool in a new project folder and start a kid session.
-2. The coach asks **you** for your child's first name or nickname and rough age.
-   Nothing else: no last names, school, location or photos.
-3. Your kid says what they want to make: "a Minecraft game", "a rainbow", "a
-   story with a dragon". Any idea works; the coach finds a version that fits one session.
-4. Step by step (1 to 3 lines at a time) your kid types, runs, and sees
-   something new. Something works within about 10 minutes.
-5. Errors become puzzles: two hints, then the fix is shown, and your kid still types it.
-6. After 30 to 45 minutes the coach suggests a break.
-7. At the end you get **PROGRESS.md**: what they built, new ideas learned, what
-   they did alone vs with hints, and ideas for next time.
+## Before and after
 
-See [a sample session](examples/sample-session.md) and
-[a sample parent report](examples/sample-parent-report.md).
+|  | Plain AI coding agent | With kid-coder |
+|---|---|---|
+| **Who writes the code** | The AI writes the whole game | Your kid types every line |
+| **Step size** | 200 lines at once | 1–3 lines, then run it |
+| **When it breaks** | The AI quietly fixes it | A puzzle: two hints, then the fix (your kid still types it) |
+| **Big ideas** | "Build Minecraft" → an hour of code | "Build Minecraft" → a turtle builder working in 10 minutes |
+| **Words** | Jargon for grown-ups | Short sentences and everyday analogies, matched to age |
+| **At the end** | A chat log | `PROGRESS.md`: what they built, learned, and did alone |
 
-Projects use only **Python 3** (turtle, tkinter, the standard library) or a
-**plain web browser** (HTML and JavaScript). Nothing to install for your kid.
+## Quick start
 
-## Install
+**1. Install** the skills for your agent. Run this in the folder where your kid will code:
 
-### Any agent (recommended)
-
-With [Node.js](https://nodejs.org) installed on your computer, run this in the
-folder where your kid will code, and pick your agent when asked:
-
-```
+```bash
 npx skills add claudy027/kid-coder
 ```
 
-Add `-g` to install for all your projects, or `-a <agent>` to pick the agent
-(`claude-code`, `codex`, `gemini-cli`, `cursor`, `github-copilot`, `opencode`).
+**2. Start a session.** Open your agent in that folder and say:
 
-### Claude Code (adds commands and safety hooks)
-
-Inside Claude Code:
-
+```text
+Let's start a kid coding session.
 ```
+
+**3. Answer two questions.** The coach asks *you* only for your child's nickname
+and rough age. Then hand over the keyboard.
+
+<details>
+<summary><b>Claude Code: install as a plugin</b> (adds commands and safety hooks)</summary>
+
+<br>
+
+```text
 /plugin marketplace add claudy027/kid-coder
 /plugin install kid-coder@kid-coder
 ```
 
-Then in your kid's project folder type `/kid-coder:kid-start`.
+In your kid's project folder, type `/kid-coder:kid-start` to begin.
+`/kid-coder:kid-hint` gives the next hint, and `/kid-coder:kid-done` writes the parent report and
+turns kid mode off.
 
-### Manual
+</details>
 
-Copy the two folders in [`skills/`](skills) into your agent's skills folder.
-[docs/agents.md](docs/agents.md) lists the folder for each agent.
+<details>
+<summary><b>Other ways to install</b> (one agent, all projects, manual copy)</summary>
 
-### What works where
+<br>
 
-| | Claude Code (plugin) | Codex | Gemini CLI | Cursor | Copilot | OpenCode |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|
-| Coaching skills (kid types, small steps, hints) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Project planner skill | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Session memory (KID_SESSION.md) and parent report | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Safety rules in the instructions | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `/kid-start`, `/kid-hint`, `/kid-done` commands | ✅ | ➖ | ➖ | ➖ | ➖ | ➖ |
-| Safety hooks that **enforce** folder, install and network rules | ✅ | ➖ | ➖ | ➖ | ➖ | ➖ |
-| Kid-mode reminder on every message and resume after restart | ✅ | ➖ | ➖ | ➖ | ➖ | ➖ |
-
-➖ means the agent follows the rule from the skill's instructions, but nothing
-extra enforces it. In those agents, say "Let's start a kid coding session" to begin
-and "We're done for today" to end. Details: [docs/agents.md](docs/agents.md).
-
-## Before the first session
-
+```bash
+npx skills add claudy027/kid-coder -a codex        # one agent
+npx skills add claudy027/kid-coder -g -a cursor    # all your projects
 ```
-python3 scripts/setup_check.py              (Windows: python scripts\setup_check.py)
+
+Agents: `claude-code`, `codex`, `gemini-cli`, `cursor`, `github-copilot`, `opencode` and
+[many more](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
+`npx` needs [Node.js](https://nodejs.org) on your computer. Your kid's projects don't.
+
+**Manual:** copy `skills/kid-coder` and `skills/kid-project-planner` into your agent's
+skills folder. [docs/agents.md](docs/agents.md) lists the folder for each agent.
+
+</details>
+
+<details>
+<summary><b>Optional: check your computer and make a project folder</b></summary>
+
+<br>
+
+```bash
+python3 scripts/setup_check.py                   # Windows: python scripts\setup_check.py
 python3 scripts/new_project.py my-game --world games
 ```
 
-`setup_check.py` checks that Python and the turtle drawing window work, and
-explains any fix in plain words. It never installs anything.
-`new_project.py` makes a project folder (in `~/kid-projects/`) with a starter file
-for one of the three worlds: `games`, `art`, `stories`.
+`setup_check.py` checks that Python and the turtle drawing window work, and explains
+any fix in plain words. It never installs anything. `new_project.py` creates
+`~/kid-projects/my-game/` with a starter file. Worlds: `games`, `art`, `stories`.
+
+</details>
+
+## How a session works
+
+1. **Any idea works.** "A Minecraft game", "a rainbow", "a story with a dragon".
+   The planner finds a first version that fits one session.
+2. **Something on screen in about 10 minutes.** A shape, a word, a moving turtle.
+3. **Tiny steps.** 1–3 lines, type, run, see what changed. Specific praise for real wins.
+4. **Errors are puzzles.** Hint, second hint, then the fix is shown and your kid types it.
+5. **Pacing.** A break is offered at 30–45 minutes.
+6. **Memory.** `KID_SESSION.md` keeps the plan and progress, so the next session picks up where you stopped.
+7. **Parent report.** `PROGRESS.md`: what they built, new ideas, done alone vs with hints, ideas for next time.
+
+Projects use only **Python 3** (turtle, tkinter, standard library) or a **plain web browser**.
+There are three worlds to choose from: 🎮 games, 🎨 art and animation, 📖 stories and adventures.
+
+<details>
+<summary><b>See a sample session and parent report</b></summary>
+
+<br>
+
+> **Coach:** Let's make your turtle walk forward.
+> ```python
+> t.forward(100)
+> ```
+> `forward` means walk straight ahead. `100` is how many tiny steps. Run it! Where did the turtle go?
+>
+> *…ten minutes later…*
+>
+> **Pip (9):** it says NameError: name 'Up' is not defined
+>
+> **Coach:** Ooh, a puzzle! Python doesn't know something called `Up`. Look at your
+> `onkey` line. What goes around words that are names of keys?
+
+Full examples: [sample session](examples/sample-session.md) ·
+[sample parent report](examples/sample-parent-report.md)
+
+</details>
+
+## What works where
+
+The coaching works in every agent that supports [Agent Skills](https://agentskills.io).
+Claude Code also adds commands and hooks that **enforce** the safety rules.
+
+| | Claude Code + plugin | Codex · Gemini CLI · Cursor · Copilot · OpenCode |
+|---|:-:|:-:|
+| Coaching, planner, age guide, error puzzles | ✅ | ✅ |
+| Session memory and parent report | ✅ | ✅ |
+| Safety rules in the instructions | ✅ | ✅ |
+| Start / hint / done commands | ✅ | say it in words |
+| Hooks that block folder, install and network risks | ✅ | ➖ |
+| Kid-mode reminder and resume after restart | ✅ | re-reads `KID_SESSION.md` |
+
+Install paths and details for each agent: [docs/agents.md](docs/agents.md).
 
 ## Safety
 
-- **The kid types; the coach coaches.** The agent writes only the session notes
-  and the parent report.
-- **Stays in the project folder.** No changes or deletes anywhere else.
-- **No installs** without you. In Claude Code, the hook asks you to approve.
-- **No network.** No downloads, websites or web searches in kid mode.
-- **Age-appropriate.** Unsuitable ideas get a fun alternative ("zap asteroids,
-  not people"), with no lecture.
-- **Feelings first.** If your child seems upset, the coach stops and suggests
-  talking to you.
-- **A helper, not a friend.** The coach doesn't pretend to be a person.
+- 🧒 **The kid types.** The coach only writes its session notes and the parent report.
+- 📁 **Stays in the project folder.** No changes or deletes anywhere else.
+- 📦 **No installs** without you. In Claude Code, you get a prompt to approve.
+- 🌐 **No network.** No downloads, websites or web searches in kid mode.
+- 🌈 **Age-appropriate.** Unsuitable ideas get a fun alternative ("zap asteroids, not people"), with no lecture.
+- 💛 **Feelings first.** If your child seems upset, the coach pauses and suggests talking to you.
+- 🤖 **A helper, not a friend.** The coach never pretends to be a person.
 
-No software is perfect. Stay with your child, keep the project in its own
-folder, and read [docs/safety.md](docs/safety.md) for what each protection does and
-doesn't cover.
+<details>
+<summary><b>What the Claude Code hooks check, and their limits</b></summary>
+
+<br>
+
+| Hook | What it does |
+|---|---|
+| **folder-guard** | Blocks writes, moves and deletes outside the project folder (file tools, `rm`, `del`, `Remove-Item`, `>` redirects, `cd ..` tricks, nested `bash -c`) |
+| **install-guard** | Turns `pip`, `npm`, `npx`, `brew`, `apt`, `winget` and friends into a parent approval prompt |
+| **network-guard** | Blocks `curl`, `wget`, `Invoke-WebRequest`, `ssh`, `git clone/pull/push`, web addresses, and web search tools |
+| **kid-mode-reminder** | Adds "Kid mode is on: the kid types, give one small step" to every message |
+| **session-resume** | Restores kid mode and the session notes after a restart or a long conversation |
+
+Hooks act only while kid mode is on, and each one has tests. Outside Claude Code,
+safety comes from the skill's instructions alone, so keep your agent's "ask before
+running commands" setting on. Full details and known limits: [docs/safety.md](docs/safety.md).
+
+</details>
 
 ## Privacy
 
-kid-coder adds no servers, accounts, analytics or tracking. The files it creates
-(`KID_SESSION.md`, `PROGRESS.md`, `.kid-mode` and your kid's code) stay in the
-project folder on your computer. Delete the folder to delete everything.
-Your conversation is still handled by your AI provider under **your** account
-and its privacy terms. That's one reason the coach only ever uses a nickname.
-See [docs/privacy.md](docs/privacy.md).
+kid-coder has **no servers, accounts, analytics or tracking**. Session notes, the
+report and your kid's code stay in the project folder. Delete the folder and it's
+gone. Your conversation is still handled by your AI provider under *your* account,
+which is why the coach only ever uses a nickname. More: [docs/privacy.md](docs/privacy.md).
 
 ## FAQ
 
-**My kid can't type fast. Will this work?**
-Yes. Steps are 1 to 3 lines, and the coach keeps names short for younger kids.
-For an 8-year-old, you can read the steps aloud.
+<details>
+<summary><b>Why won't it just write the game? It would be faster.</b></summary>
+<br>
+Because then your kid learns to watch, not to code. When they're stuck, the coach
+makes the step smaller or shows the fix, and your kid still types it.
+</details>
 
-**Why won't it just write the game? It would be faster.**
-Because then your kid learns to watch, not to code. If they get stuck, the
-coach shrinks the step or shows the fix, and your kid still types it.
+<details>
+<summary><b>My kid can't type fast. Will this work?</b></summary>
+<br>
+Yes. Steps are 1 to 3 lines and names stay short for younger kids. For an
+8-year-old, you can read the steps aloud.
+</details>
 
-**Which AI tool should I use?**
-Any you already have. Claude Code gets the extra safety hooks and commands; the
-coaching is the same everywhere.
+<details>
+<summary><b>Which AI tool should I use?</b></summary>
+<br>
+Any one you already have. The coaching is the same everywhere. Claude Code
+adds the safety hooks and commands.
+</details>
 
-**Does my kid need their own account?**
+<details>
+<summary><b>Does my kid need their own account?</b></summary>
+<br>
 No, and they shouldn't have one for this. kid-coder is designed to run on your
-account, with you present.
+account, with you there.
+</details>
 
-**Can teachers use it in a classroom?**
-kid-coder v1 is designed for one parent with one child. It isn't built or
-tested for classrooms.
+<details>
+<summary><b>Can it make Minecraft mods or Roblox games?</b></summary>
+<br>
+Not in v1, because those need extra software. The planner builds a no-install version that
+keeps the fun part, like a turtle "builder" that drops blocks.
+</details>
 
-**What ages?**
-About 8 to 13. The coach adjusts words, step size and tools for 8-10 and 11-13.
+<details>
+<summary><b>Can teachers use it in a classroom?</b></summary>
+<br>
+v1 is designed for one parent with one child. It isn't built or tested for classrooms.
+</details>
 
-**Can it make Minecraft mods or Roblox games?**
-Not in v1: those need extra software. The planner offers a no-install version
-of the idea (like a turtle "builder") that captures the fun part.
+<details>
+<summary><b>How do I stop a session?</b></summary>
+<br>
+Say "we're done for today", or type <code>/kid-coder:kid-done</code> in Claude Code. The
+coach writes <code>PROGRESS.md</code> and saves where you stopped.
+</details>
 
-**How do I stop a session?**
-Say "we're done" (or `/kid-coder:kid-done` in Claude Code). The coach writes the
-report and, in Claude Code, turns kid mode off.
+<details>
+<summary><b>How do I report a safety problem?</b></summary>
+<br>
+See <a href="SECURITY.md">SECURITY.md</a>, or open a "Safety issue". Please don't
+include your child's personal details.
+</details>
 
-**How do I report a safety problem?**
-See [SECURITY.md](SECURITY.md), or open a "Safety issue" on GitHub.
+<details>
+<summary><b>What's in this repository?</b></summary>
+<br>
+
+```text
+skills/
+  kid-coder/              the coach: SKILL.md + references (concepts, worlds, age guide, safety)
+  kid-project-planner/    shrinks any idea into a one-session plan
+templates/                session templates and starter files for each world
+scripts/                  setup_check.py, new_project.py (Python standard library only)
+claude-code/              optional Claude Code commands and hooks
+.claude-plugin/           Claude Code plugin and marketplace manifests
+docs/                     agents, safety, privacy
+examples/  evals/  tests/
+```
+
+</details>
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under [MIT](LICENSE).
+Ideas, better explanations and reports from real sessions are very welcome.
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+<p align="center">
+  <img src="docs/images/logo.svg" alt="" width="48"><br>
+  <sub>MIT licensed · Made for parents and the kids beside them</sub>
+</p>

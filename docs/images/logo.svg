@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="t">
+  <title id="t">kid-coder logo</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+  <!-- braces: the code -->
+  <path d="M96 70 C74 70 70 80 70 96 L70 112 C70 122 64 128 54 128 C64 128 70 134 70 144 L70 160 C70 176 74 186 96 186"
+        fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160 70 C182 70 186 80 186 96 L186 112 C186 122 192 128 202 128 C192 128 186 134 186 144 L186 160 C186 176 182 186 160 186"
+        fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- spark: the kid's idea -->
+  <path d="M128 92 C131 112 136 121 156 128 C136 135 131 144 128 164 C125 144 120 135 100 128 C120 121 125 112 128 92 Z"
+        fill="#FCD34D"/>
+</svg>

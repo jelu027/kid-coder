@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+  <title id="t">kid-coder</title>
+  <desc id="d">Your kid's idea. Their code. The AI as the coach.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F472B6"/>
+      <stop offset="0.5" stop-color="#FCD34D"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="400" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="24" fill="url(#dots)"/>
+
+  <!-- logo mark -->
+  <g transform="translate(88 84) scale(0.5)">
+    <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#mark)"/>
+    <path d="M96 70 C74 70 70 80 70 96 L70 112 C70 122 64 128 54 128 C64 128 70 134 70 144 L70 160 C70 176 74 186 96 186"
+          fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M160 70 C182 70 186 80 186 96 L186 112 C186 122 192 128 202 128 C192 128 186 134 186 144 L186 160 C186 176 182 186 160 186"
+          fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M128 92 C131 112 136 121 156 128 C136 135 131 144 128 164 C125 144 120 135 100 128 C120 121 125 112 128 92 Z" fill="#FCD34D"/>
+  </g>
+
+  <!-- title -->
+  <g font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="236" y="166" font-size="76" font-weight="800" fill="#FFFFFF" letter-spacing="-1.5">kid-coder</text>
+    <text x="238" y="202" font-size="22" font-weight="500" fill="#A5B4FC">A patient coding coach for kids aged 8–13</text>
+
+    <text x="90" y="278" font-size="31" font-weight="700" fill="#E2E8F0">Your kid's idea. <tspan fill="#FCD34D">Their code.</tspan> The AI as the coach.</text>
+
+    <!-- chips -->
+    <g font-size="17" font-weight="600">
+      <rect x="90" y="312" width="186" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="183" y="337" text-anchor="middle" fill="#E2E8F0">Kid types every line</text>
+      <rect x="290" y="312" width="152" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="366" y="337" text-anchor="middle" fill="#E2E8F0">Nothing to install</text>
+      <rect x="456" y="312" width="176" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="544" y="337" text-anchor="middle" fill="#E2E8F0">Works in any agent</text>
+    </g>
+  </g>
+
+  <!-- code card -->
+  <g transform="translate(830 64)">
+    <rect width="360" height="168" rx="16" fill="#0B1020" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="26" cy="24" r="6" fill="#F87171"/>
+    <circle cx="46" cy="24" r="6" fill="#FBBF24"/>
+    <circle cx="66" cy="24" r="6" fill="#34D399"/>
+    <text x="250" y="29" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#64748B">square.py</text>
+    <g font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="20">
+      <text x="26" y="74"><tspan fill="#C084FC">for</tspan><tspan fill="#E2E8F0"> side </tspan><tspan fill="#C084FC">in</tspan><tspan fill="#60A5FA"> range</tspan><tspan fill="#E2E8F0">(</tspan><tspan fill="#FCD34D">4</tspan><tspan fill="#E2E8F0">):</tspan></text>
+      <text x="70" y="106"><tspan fill="#E2E8F0">t.</tspan><tspan fill="#60A5FA">forward</tspan><tspan fill="#E2E8F0">(</tspan><tspan fill="#FCD34D">100</tspan><tspan fill="#E2E8F0">)</tspan></text>
+      <text x="70" y="138"><tspan fill="#E2E8F0">t.</tspan><tspan fill="#60A5FA">left</tspan><tspan fill="#E2E8F0">(</tspan><tspan fill="#FCD34D">90</tspan><tspan fill="#E2E8F0">)</tspan></text>
+    </g>
+    <rect x="188" y="120" width="11" height="22" rx="2" fill="#FCD34D"/>
+  </g>
+
+  <!-- turtle drawing -->
+  <g transform="translate(960 252)">
+    <path d="M0 110 L0 10 L100 10 L100 110 L24 110" fill="none" stroke="url(#trail)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M10 110 L-6 100 L-6 120 Z" transform="translate(14 0) rotate(180 0 110)" fill="#34D399"/>
+  </g>
+
+  <!-- toy blocks -->
+  <g>
+    <rect x="1112" y="296" width="40" height="40" rx="8" fill="#F472B6"/>
+    <rect x="1160" y="296" width="40" height="40" rx="8" fill="#60A5FA"/>
+    <rect x="1136" y="248" width="40" height="40" rx="8" fill="#FCD34D"/>
+  </g>
+</svg>
