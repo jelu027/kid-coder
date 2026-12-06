@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a hook bypass or child-safety risk privately
+    url: https://github.com/claudy027/kid-coder/security/advisories/new
+    about: For anything that could put a child at risk if published. Please don't include personal details.

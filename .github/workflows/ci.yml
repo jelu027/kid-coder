@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Validate SKILL.md frontmatter and links
+        run: python tests/validate_skills.py
+
+      - name: Check JSON manifests
+        run: |
+          python -m json.tool .claude-plugin/plugin.json
+          python -m json.tool .claude-plugin/marketplace.json
+          python -m json.tool claude-code/hooks/hooks.json
+
+      - name: Run tests (hooks, scripts, validator)
+        run: python -m unittest discover -s tests -v
+
+  install-layouts:
+    name: Dry-run install layouts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Copy skills into Claude Code and universal layouts and validate them
+        run: |
+          for layout in .claude/skills .agents/skills; do
+            target="$RUNNER_TEMP/project/$layout"
+            mkdir -p "$target"
+            cp -R skills/kid-coder skills/kid-project-planner "$target/"
+            python tests/validate_skills.py "$RUNNER_TEMP/project/$(dirname "$layout")" || exit 1
+          done
