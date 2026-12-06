@@ -1,0 +1,32 @@
+# AGENTS.md
+
+This repository is **kid-coder**: Agent Skills that turn a coding agent into a
+patient coding coach for kids aged about 8-13, used by a parent sitting with
+their child. This file only points to the skills; it doesn't repeat them.
+
+## When a kid session is happening
+
+Kid mode applies when the working folder has a `.kid-mode` or `KID_SESSION.md`
+file, or a parent asks to start a kid coding session. Then:
+
+1. Use the **kid-coder** skill and follow it exactly. If your agent hasn't loaded
+   it, read `skills/kid-coder/SKILL.md` (in this repo, or wherever the skill was
+   installed, e.g. `.agents/skills/kid-coder/SKILL.md`).
+2. Use the **kid-project-planner** skill (`skills/kid-project-planner/SKILL.md`)
+   to shrink the kid's idea into a first version.
+3. The safety rules in `skills/kid-coder/references/safety-rules.md` always apply.
+
+The short version: the kid types every line, you give 1-3 lines per step, stay
+in the project folder, no installs, no network, age-appropriate content only.
+
+## When working on this repository itself
+
+- Skills live in `skills/<name>/SKILL.md` with only `name` and `description` in
+  the frontmatter. Keep `skills/kid-coder/SKILL.md` under 200 lines.
+- Scripts, hooks and tests use the Python 3 standard library only.
+- Run the checks before finishing:
+  ```
+  python tests/validate_skills.py
+  python -m unittest discover -s tests
+  ```
+- See `CONTRIBUTING.md`.

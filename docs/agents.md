@@ -1,0 +1,114 @@
+# Installing kid-coder in each agent
+
+kid-coder's core is two plain [Agent Skills](https://agentskills.io/specification):
+`skills/kid-coder` and `skills/kid-project-planner`. Any agent that supports
+the `SKILL.md` standard can use them. Claude Code also gets an optional plugin
+layer with commands and safety hooks.
+
+The paths below come from each agent's own documentation (checked December 2026).
+Agents change quickly, so if a path doesn't work, check the agent's docs.
+
+## The easy way: `npx skills`
+
+The [`skills` CLI](https://github.com/vercel-labs/skills) installs skills into the
+right folder for each agent. You need Node.js on **your** computer. Your kid's
+projects never need it.
+
+```
+npx skills add claudy027/kid-coder                 # asks which agents
+npx skills add claudy027/kid-coder -a codex        # one agent
+npx skills add claudy027/kid-coder -g -a cursor    # for all your projects
+npx skills add claudy027/kid-coder --list          # see what's inside first
+```
+
+Run it in the folder where your kid will code (for example `~/kid-projects`),
+or add `-g` to install for your user account.
+
+## Per agent
+
+### Claude Code
+
+**Plugin (recommended: adds commands and hooks):**
+
+```
+/plugin marketplace add claudy027/kid-coder
+/plugin install kid-coder@kid-coder
+```
+
+From a terminal: `claude plugin marketplace add claudy027/kid-coder` then
+`claude plugin install kid-coder@kid-coder`.
+
+- Commands are namespaced by the plugin: `/kid-coder:kid-start`,
+  `/kid-coder:kid-hint`, `/kid-coder:kid-done`.
+- The hooks need Python 3 (`python3`, `python` or `py`) and run through Git Bash
+  on Windows. Run `scripts/setup_check.py` to check.
+
+**Skills only:** `npx skills add claudy027/kid-coder -a claude-code`, or copy
+the skill folders to `.claude/skills/` (project) or `~/.claude/skills/` (user).
+
+### OpenAI Codex CLI
+
+- Skills: `.agents/skills/` in the project, or `~/.agents/skills/` for your user.
+- Instruction file: Codex reads `AGENTS.md`. You don't need it for kid-coder;
+  the skills are enough.
+- Start with: "Let's start a kid coding session."
+
+### Gemini CLI
+
+- Skills: `.gemini/skills/` or `.agents/skills/` in the project; `~/.gemini/skills/`
+  or `~/.agents/skills/` for your user.
+- Instruction file: `GEMINI.md` (this repo's version imports `AGENTS.md`).
+- Gemini CLI's docs note it is being succeeded by **Antigravity CLI**; the
+  `skills` CLI supports it as `-a antigravity-cli`.
+
+### Cursor
+
+- Skills: `.cursor/skills/` or `.agents/skills/` in the project; `~/.cursor/skills/`
+  for your user. Cursor also reads `.claude/skills/`.
+- Use Agent mode and say "Let's start a kid coding session."
+
+### GitHub Copilot
+
+- Skills: `.github/skills/`, `.agents/skills/` or `.claude/skills/` in the
+  project; `~/.copilot/skills/` or `~/.agents/skills/` for your user.
+- Works in Copilot agent mode (VS Code and other editors) and Copilot CLI.
+
+### OpenCode
+
+- Skills: `.opencode/skills/` or `.agents/skills/` in the project;
+  `~/.config/opencode/skills/` for your user. OpenCode also reads `.claude/skills/`.
+
+### Other agents
+
+Any agent in the [`skills` CLI agent list](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)
+works the same way. If your agent doesn't support skills, point it at
+`skills/kid-coder/SKILL.md` and ask it to follow that file.
+
+## Feature matrix
+
+| Feature | Where it lives | Claude Code + plugin | Other agents |
+|---|---|:-:|:-:|
+| Coaching (kid types, 1-3 line steps, specific praise) | `skills/kid-coder` | ✅ | ✅ |
+| Planner (shrink any idea, runnable milestones) | `skills/kid-project-planner` | ✅ | ✅ |
+| Age guide, concepts, worlds, error puzzles | skill `references/` | ✅ | ✅ |
+| Session memory `KID_SESSION.md`, parent report `PROGRESS.md` | written by the agent | ✅ | ✅ |
+| Safety rules (folder, installs, network, content, privacy, feelings) | skill instructions | ✅ | ✅ |
+| Start/hint/end commands | `claude-code/commands` | ✅ | say it in words |
+| folder-guard (blocks writes/deletes outside the project) | `claude-code/hooks` | ✅ enforced | instructions only |
+| install-guard (parent approves installs) | `claude-code/hooks` | ✅ enforced | instructions only |
+| network-guard (no downloads, web tools or sites) | `claude-code/hooks` | ✅ enforced | instructions only |
+| kid-mode reminder on every message | `claude-code/hooks` | ✅ | re-reads KID_SESSION.md |
+| Resume kid mode after restart or compaction | `claude-code/hooks` | ✅ | re-reads KID_SESSION.md |
+
+Outside Claude Code, many agents have their own permission settings. Keeping
+"ask before running commands" switched on is a good extra safeguard for kid sessions.
+
+## Dry-run checked layouts
+
+The CI and the maintainers check these layouts:
+
+- Claude Code: `.claude/skills/kid-coder/SKILL.md`, `.claude/skills/kid-project-planner/SKILL.md`
+- Universal (Codex, Gemini CLI, Cursor, Copilot, OpenCode, Amp...): `.agents/skills/kid-coder/SKILL.md`, ...
+
+Each installed skill folder is self-contained: every link in it points inside
+the same folder.
