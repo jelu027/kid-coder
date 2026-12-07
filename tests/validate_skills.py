@@ -4,7 +4,7 @@
 Checks (standard library only):
 - frontmatter exists and has ONLY `name` and `description`
 - name: 1-64 chars, a-z 0-9 and single hyphens, matches the folder name
-- description: 1-1024 chars, plain YAML scalar (no ': ' or ' #' that would break parsers)
+- description: 1-200 chars (Claude.ai's upload limit; the spec allows 1024), plain YAML scalar (no ': ' or ' #' that would break parsers)
 - kid-coder SKILL.md stays under 200 lines; all SKILL.md under 500 lines
 - every relative markdown link in the skill resolves and stays inside the skill folder
 - skill text does not name agent-specific tools
@@ -96,8 +96,8 @@ def validate_skill(skill_dir):
     desc, problem = check_scalar(meta.get("description", ""))
     if problem:
         errors.append(f"{skill_md}: {problem}")
-    if not (1 <= len(desc) <= 1024):
-        errors.append(f"{skill_md}: description must be 1-1024 characters (has {len(desc)})")
+    if not (1 <= len(desc) <= 200):
+        errors.append(f"{skill_md}: description must be 1-200 characters (has {len(desc)})")
 
     limit = LINE_LIMITS.get(skill_dir.name, DEFAULT_LINE_LIMIT)
     n_lines = len(text.splitlines())

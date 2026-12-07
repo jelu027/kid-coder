@@ -1,6 +1,6 @@
 ---
 name: kid-setup
-description: Gets a computer ready for kid-coder, run once by a parent. Checks for Python 3 (the kid-coder safety hooks need it), offers to install it with the parent's permission, sets up the kid-coder hooks for Codex, and reports which programming languages are ready. Use only when the user invokes kid-setup or asks to set up or check kid-coder.
+description: Gets a computer ready for kid-coder - checks for Python 3 and offers to install it, sets up the safety hooks and lists installed languages. Use only when kid-setup is invoked.
 ---
 
 # Set up kid-coder

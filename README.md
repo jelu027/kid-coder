@@ -70,6 +70,23 @@ the next time it asks.
 The coach asks for a nickname and how much coding they've done, then your kid
 takes over.
 
+### In Claude or ChatGPT chat
+
+No install and no terminal: download **`kid-coder.zip`** (and
+**`kid-project-planner.zip`**) from the
+[latest release](https://github.com/jelu027/kid-coder/releases/latest) and
+upload them without unzipping.
+
+- **Claude:** turn on code execution in *Settings → Capabilities*, then
+  *Customize → Skills → + → Upload a skill*.
+- **ChatGPT:** *Skills → New skill → Upload*, on plans that have skills.
+
+Then your kid says what they want to make. In build mode, games and web pages
+appear right in the chat to play. In learn mode, your kid types each line in the
+chat box and the coach runs it. At the end the coach gives the finished code to
+save and a short report for you. Chat works best for web games and Python, and
+it can't touch files on the computer, so there are no hooks to set up.
+
 ## How it works
 
 - **Any idea, shrunk to fit today:** a quiz, a timer, a web page, a story, a game.

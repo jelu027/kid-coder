@@ -1,6 +1,6 @@
 ---
 name: kid-start
-description: Starts a kid-coder session in the current project folder and turns kid mode on. Use only when the user explicitly invokes kid-start or asks to start a kid coding session. Optional argument build or learn locks the mode for this project.
+description: Starts a kid-coder session in the current folder and turns kid mode on. Optional argument build or learn locks the mode. Use only when kid-start is invoked or a kid session is requested.
 ---
 
 # Start a kid session

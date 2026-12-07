@@ -12,3 +12,5 @@ First release.
 - Hooks for Claude Code and Codex: folder guard, kid-mode reminder, session resume.
 - `kid-setup` skill: checks for Python 3 and offers to install it, sets up the
   hooks (including for Codex), and reports which languages are installed.
+- Works in Claude and ChatGPT chat: upload-ready `kid-coder.zip` and
+  `kid-project-planner.zip` are attached to each release.

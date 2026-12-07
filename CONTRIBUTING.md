@@ -25,3 +25,15 @@ python -m unittest discover -s tests
 
 If you changed skill text, run the relevant [evals](evals/README.md) in Claude
 Code and Codex and mention the results.
+
+## Releasing
+
+Update CHANGELOG.md, then push a version tag:
+
+```
+git tag v0.1.0
+git push origin v0.1.0
+```
+
+The release workflow checks the skills and publishes the release with the chat
+zips (`scripts/build_zips.py`) attached.

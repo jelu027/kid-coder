@@ -11,5 +11,6 @@ KID_SESSION.md
 PROGRESS.md
 !skills/kid-coder/assets/KID_SESSION.md
 !skills/kid-coder/assets/PROGRESS.md
-!templates/KID_SESSION.md
-!templates/PROGRESS.md
+
+# Release zips
+dist/

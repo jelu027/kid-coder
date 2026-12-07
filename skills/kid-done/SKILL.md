@@ -1,6 +1,6 @@
 ---
 name: kid-done
-description: Ends a kid-coder session - writes the parent report PROGRESS.md, saves where the kid stopped, and turns kid mode off. Use only when the user explicitly invokes kid-done or says the kid coding session is finished.
+description: Ends a kid-coder session - writes the parent report, saves where the kid stopped and turns kid mode off. Use only when kid-done is invoked or the kid session is finished.
 ---
 
 # End the kid session

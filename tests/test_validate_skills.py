@@ -51,7 +51,8 @@ class ValidatorTest(unittest.TestCase):
         self.assertTrue(self.errors("b", "name: b\ndescription: d\nlicense: MIT"))
 
     def test_description_limits(self):
-        self.assertTrue(self.errors("long", "name: long\ndescription: " + "x" * 1025))
+        self.assertTrue(self.errors("long", "name: long\ndescription: " + "x" * 201))
+        self.assertEqual(self.errors("max", "name: max\ndescription: " + "x" * 200), [])
         self.assertTrue(self.errors("colon", "name: colon\ndescription: Use when: always"))
         self.assertEqual(self.errors("quoted", "name: quoted\ndescription: \"Use when: always\""), [])
 

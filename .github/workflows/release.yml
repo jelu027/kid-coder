@@ -1,0 +1,44 @@
+name: Release
+
+# Push a version tag (git tag v0.2.0 && git push origin v0.2.0) to publish a
+# release with upload-ready skill zips for Claude and ChatGPT.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Check the skills
+        run: |
+          python tests/validate_skills.py
+          python -m unittest discover -s tests
+
+      - name: Build the zips
+        run: python scripts/build_zips.py --out dist
+
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > notes.md <<'EOF'
+          ## Use kid-coder in Claude or ChatGPT chat
+
+          Download **kid-coder.zip** (and **kid-project-planner.zip**, which helps shrink big ideas), then upload each one:
+
+          - **Claude:** turn on code execution in *Settings → Capabilities*, then *Customize → Skills → + → Upload a skill*.
+          - **ChatGPT:** *Skills → New skill → Upload* (on plans that have skills).
+
+          Don't unzip them. For Claude Code and Codex, see the [README](https://github.com/${{ github.repository }}#readme).
+          EOF
+          gh release create "$GITHUB_REF_NAME" dist/*.zip --title "kid-coder $GITHUB_REF_NAME" --notes-file notes.md --generate-notes --verify-tag

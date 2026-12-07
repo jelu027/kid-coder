@@ -1,6 +1,6 @@
 ---
 name: kid-project-planner
-description: Helps a child or teen turn any project idea, however big, into a tiny first version they can build and run in one coding session, with small runnable milestones and the simplest kind of program in the kid's chosen programming language. Works for any project, such as apps, tools, websites, quizzes, stories, art or games. Use at the start of a kid-coder session, when a kid says what they want to make, or when a kid's plan has grown too big.
+description: Shrinks a kid's project idea (app, game, website, story, art) into a tiny first version they can build in one session. Use when a kid says what they want to make or their plan is too big.
 ---
 
 # Kid Project Planner

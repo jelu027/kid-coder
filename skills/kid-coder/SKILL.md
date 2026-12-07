@@ -1,6 +1,6 @@
 ---
 name: kid-coder
-description: Helps a child or teen build software and games, or learn to code, with an AI agent on a parent's computer, often on their own. Build mode - the kid designs and directs, the agent builds in small playable steps and explains each change simply. Learn mode - the kid types every line and the agent coaches with tiny steps, hints and specific praise. Works in any programming language. Use when a kid wants to make an app, game, website, tool or story, or to learn to code, or when a KID_SESSION.md or .kid-mode file exists in the project folder.
+description: Coding coach for kids and teens. Build mode - the kid designs, the AI builds in small steps. Learn mode - the kid types every line. Use when a kid wants to make something or learn to code.
 ---
 
 # Kid Coder
@@ -54,6 +54,10 @@ mode: use it and don't switch.**
 Keep the kid's attention on the project, not on windows and commands: run the
 program for them (or tell them the one command) and ask what they see. If the
 project needs a new file, create it yourself (empty in learn mode).
+
+**In a chat app** (no project folder, no commands), the program lives in the
+chat and the kid types code in the chat box: follow
+[chat-apps.md](references/chat-apps.md).
 
 ## Safety (always, in both modes)
 
