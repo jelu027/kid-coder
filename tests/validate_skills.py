@@ -125,7 +125,9 @@ def validate_skill(skill_dir):
 def main(argv):
     repo = Path(argv[1]) if len(argv) > 1 else Path(__file__).resolve().parent.parent
     skills_root = repo / "skills"
-    skill_dirs = sorted(p for p in skills_root.iterdir() if p.is_dir()) if skills_root.is_dir() else []
+    # Folders with no files at all are ignored (git can't track them anyway).
+    skill_dirs = sorted(p for p in skills_root.iterdir()
+                        if p.is_dir() and any(f.is_file() for f in p.rglob("*"))) if skills_root.is_dir() else []
     if not skill_dirs:
         print(f"No skills found under {skills_root}")
         return 1

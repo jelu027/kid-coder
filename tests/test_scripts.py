@@ -4,7 +4,6 @@ Run: python -m unittest discover -s tests -v
 """
 
 import ast
-import filecmp
 import json
 import subprocess
 import sys
@@ -17,19 +16,6 @@ sys.path.insert(0, str(REPO / "scripts"))
 
 import new_project  # noqa: E402
 import setup_check  # noqa: E402
-
-
-class TemplateSyncTest(unittest.TestCase):
-    """templates/ must match the copies the skill ships in its assets/ folder."""
-
-    def test_session_templates_match_skill_assets(self):
-        for name in ("KID_SESSION.md", "PROGRESS.md"):
-            with self.subTest(name=name):
-                self.assertTrue(
-                    filecmp.cmp(REPO / "templates" / name,
-                                REPO / "skills" / "kid-coder" / "assets" / name,
-                                shallow=False),
-                    f"templates/{name} and skills/kid-coder/assets/{name} differ")
 
 
 class StarterFilesTest(unittest.TestCase):

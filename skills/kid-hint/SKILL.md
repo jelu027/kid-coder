@@ -10,7 +10,7 @@ The kid is stuck and asked for a hint. Re-read `KID_SESSION.md` ("Mode" and
 
 ## Learn mode (the kid types the code)
 
-Use the kid-coder skill's error-puzzle approach.
+Use the error-puzzle steps from the kid-coder skill's learn-mode guide.
 
 1. Work out which hint comes next for this problem:
    - **Hint 1:** where to look (a line number or part of the code).
