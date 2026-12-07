@@ -104,11 +104,11 @@ skills folder. [docs/agents.md](docs/agents.md) lists the folder for each agent.
 
 ```bash
 python3 scripts/setup_check.py                    # Windows: python scripts\setup_check.py
-python3 scripts/new_project.py quiz --open        # kinds: python, window, web, turtle
+python3 scripts/new_project.py quiz --lang java --open   # any of the languages below
 ```
 
-`setup_check.py` checks that Python and its window toolkit work, and explains
-any fix in plain words. It never installs anything. `new_project.py` creates
+`setup_check.py` lists which programming languages are ready on your computer,
+and explains any fix in plain words. It never installs anything. `new_project.py` creates
 `~/kid-projects/quiz/` with a starter file and the kid layout, and `--open`
 opens it in VS Code or Cursor.
 
@@ -127,9 +127,19 @@ opens it in VS Code or Cursor.
 6. **Memory.** `KID_SESSION.md` keeps the plan and progress, so the next session picks up where you stopped.
 7. **Parent report.** `PROGRESS.md`: what they built, new ideas, done alone vs with hints, ideas for next time.
 
-Projects start with **Python 3** (terminal programs, windows with tkinter, turtle
-drawings) or a **plain web browser** (HTML, CSS, JavaScript), with nothing to install.
-Bigger projects can add a library from kid-coder's safe list.
+### Any programming language
+
+Your kid can learn in **whatever language they're curious about**. The coaching
+is the same; only the syntax changes. kid-coder has ready-made guides, starter
+files and a run key for:
+
+| Python | JavaScript | Java | C# | C++ | Go | Rust | Ruby | Lua |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+
+…and it coaches other languages too. With no preference, the coach suggests
+Python, or JavaScript for kids who want web pages (a browser needs nothing
+installed). The language itself must already be on the computer:
+`setup_check.py` shows what's there, and the coach never installs languages.
 
 ### The kid layout
 
@@ -249,6 +259,21 @@ is still hard, you can read the steps aloud.
 </details>
 
 <details>
+<summary><b>Which programming languages does it teach?</b></summary>
+<br>
+Any. Python, JavaScript, Java, C#, C++, Go, Rust, Ruby and Lua have ready-made guides,
+starter files and a run key; for other languages the coach follows the same pattern.
+The language has to be installed beforehand (<code>scripts/setup_check.py</code> shows what's there).
+</details>
+
+<details>
+<summary><b>Do I need Python?</b></summary>
+<br>
+Only for the optional extras: the Claude Code safety hooks and the two helper scripts
+are written in Python. Your kid can learn any language without it.
+</details>
+
+<details>
 <summary><b>Which AI tool should I use?</b></summary>
 <br>
 Any one you already have. The coaching is the same everywhere. Claude Code
@@ -275,8 +300,9 @@ down as it watches them work.
 <details>
 <summary><b>Can it make Minecraft mods or Roblox games?</b></summary>
 <br>
-No, those need big programs that kid-coder won't install. The planner builds a version of
-the idea in Python or the browser that keeps the fun part.
+Not directly: Roblox Studio, Unity and Minecraft need big programs that kid-coder won't
+install or drive. But your kid can learn the same language here (Lua for Roblox, C# for
+Unity, Java for Minecraft), and those skills carry straight over.
 </details>
 
 <details>
@@ -308,7 +334,7 @@ skills/
   kid-coder/              the coach: SKILL.md + references (concepts, learning path, tools, levels, safety)
   kid-project-planner/    shrinks any idea into a one-session plan
 templates/                session templates, starter files and the VS Code kid layout
-scripts/                  setup_check.py, new_project.py (Python standard library only)
+scripts/                  setup_check.py, new_project.py (helpers for parents)
 claude-code/              optional Claude Code commands and hooks
 .claude-plugin/           Claude Code plugin and marketplace manifests
 docs/                     agents, safety, privacy

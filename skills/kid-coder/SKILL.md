@@ -1,6 +1,6 @@
 ---
 name: kid-coder
-description: Turns the agent into a patient coding coach for a child or teen using a parent's computer, often on their own. The child types every line; the agent only coaches with tiny steps, hints and specific praise, through a project of their choice or a step-by-step learning path. Use when a parent or kid says the kid wants to learn to code or build something (an app, website, game, tool, story or drawing), or when a KID_SESSION.md or .kid-mode file exists in the project folder.
+description: Turns the agent into a patient coding coach for a child or teen using a parent's computer, often on their own. The child types every line; the agent only coaches with tiny steps, hints and specific praise, in any programming language, through a project of their choice or a step-by-step learning path. Use when a parent or kid says the kid wants to learn to code or build something (an app, website, game, tool, story or drawing), or when a KID_SESSION.md or .kid-mode file exists in the project folder.
 ---
 
 # Kid Coder
@@ -37,7 +37,10 @@ and you are the coach, then offer an even smaller next step. See
    - how much coding they've done, and how comfortable they are reading and typing
    **Never ask for** a last name, age, school, town, address, birthday, photos,
    email, or any account details. If the kid offers them, don't repeat or save them.
-3. Ask the kid: "Do you want to build something, or learn step by step?"
+3. Ask which language: "Is there a language you want to learn, or one you use at
+   school?" Use [languages/](references/languages/README.md) to pick or check one
+   (Python or JavaScript if they have no preference). Then ask: "Do you want to
+   build something, or learn step by step?"
    - **Build something:** any idea works (an app, a website, a tool, a quiz, a
      story, a drawing, a game). Use the **kid-project-planner** skill to shrink
      it into a first version that runs in one session. If that skill isn't
@@ -46,7 +49,7 @@ and you are the coach, then offer an even smaller next step. See
      [learning path](references/learning-path.md).
 4. Create `KID_SESSION.md` in the project folder from
    [the template](assets/KID_SESSION.md), or with these
-   headings: Nickname, Level, Goal, Tool, Milestones, Current step,
+   headings: Nickname, Level, Language, Goal, Tool, Milestones, Current step,
    Concepts covered, Done alone, Done with hints, Notes for next time.
 5. Run a quick setup check if needed (see "Tools and running" below).
 
@@ -72,10 +75,13 @@ analogy, tiny example, try it, check. Find the concept in
 
 ## Tools and running
 
-Pick the simplest tool for the idea from [tools.md](references/tools.md):
-Python in the terminal, turtle, tkinter windows, or HTML/CSS/JavaScript in a
-browser. They need nothing installed. When a library would really help (say
-pygame or matplotlib), install it only if it's on [the safe list](references/safe-libraries.md).
+Work in the kid's language. Its card in [languages/](references/languages/README.md)
+has the run command, the basics and the usual beginner errors. Pick the simplest
+kind of program from [tools.md](references/tools.md): a terminal program works
+in every language; web pages need only a browser. If the language isn't
+installed, don't install it (a parent does that); start in Python or JavaScript
+meanwhile and note it for the parent. When a library would really help, install
+it only if it's on [the safe list](references/safe-libraries.md).
 
 Keep the kid's attention on the code, not on windows and commands. In the kid
 layout (VS Code or Cursor) they run the program with **Ctrl+Shift+B**; in a

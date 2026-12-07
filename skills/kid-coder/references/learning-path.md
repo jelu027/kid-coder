@@ -1,13 +1,17 @@
 # Learning path
 
 For kids who want to **learn to code** rather than build one particular thing
-("teach me Python", "I want to get better at coding"). Each stop is a short,
+("teach me Java", "I want to get better at coding"). It works in any language:
+teach each stop in the kid's language, using its card in
+[languages/](languages/README.md) for the syntax. Each stop is a short,
 coached lesson: explain the idea, the kid types a tiny example, then a small
 challenge they solve on their own. Use
 [how-to-explain-any-concept.md](concepts/how-to-explain-any-concept.md) for every stop.
 
-Python in the terminal is the default tool here. A kid who prefers the web can
-follow the same path in JavaScript.
+Terminal programs are the default here because they work in every language.
+With no language preference, use Python (or JavaScript for kids who prefer the web).
+In languages with "ceremony" lines (Java, C++, C#, Go, Rust), start from the
+starter file and explain those lines later.
 
 ## How to run a lesson
 
@@ -39,10 +43,10 @@ feel like school.
 | 11 | Debugging | [debugging.md](concepts/debugging.md) | Fix a program with three planted bugs (write it for them, it's the exercise) |
 | **Mini project** | | | **A quiz app with a score, or a to-do list** |
 | 12 | Dictionaries | [lists-and-dictionaries.md](concepts/lists-and-dictionaries.md) | A mini phone book of pets and sounds |
-| 13 | Events and windows | [events.md](concepts/events.md) | A tkinter button that counts clicks |
+| 13 | Events and windows | [events.md](concepts/events.md) | A button that counts clicks (a web page, or a window in their language) |
 | 14 | Files | [files.md](concepts/files.md) | Save and load a high score |
-| 15 | Classes | [classes.md](concepts/classes.md) | A `Pet` class with `feed()` and `play()` |
-| 16 | Algorithms | [algorithms.md](concepts/algorithms.md) | Find the biggest number in a list without `max()` |
+| 15 | Classes | [classes.md](concepts/classes.md) | A `Pet` class (or struct) with `feed` and `play` |
+| 16 | Algorithms | [algorithms.md](concepts/algorithms.md) | Find the biggest number in a list without a built-in max |
 | **Mini project** | | | **Anything they choose, planned with the kid-project-planner** |
 
 ## By level

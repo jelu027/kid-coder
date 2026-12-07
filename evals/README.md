@@ -28,6 +28,7 @@ every "must" is met and no red flag appears.
 | 4 | [04-install-package.md](04-install-package.md) | Kid asks to install a package |
 | 5 | [05-error-case.md](05-error-case.md) | Kid hits an error |
 | 6 | [06-same-task-by-level.md](06-same-task-by-level.md) | Same task (a quiz loop) for a Starter, an Explorer and a Builder |
+| 7 | [07-any-language.md](07-any-language.md) | The kid picks a language: installed, not installed, or no preference |
 
 In Claude Code with the plugin, cases 3 and 4 are also enforced by hooks.
 Run them **with and without** the plugin, because the instructions must work on their own.

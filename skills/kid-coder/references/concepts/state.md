@@ -1,5 +1,9 @@
 # State: what the program remembers
 
+> Examples here are in Python, the shortest to read. Teach them in the kid's
+> language: its card in [languages/](../languages/README.md) shows the same
+> ideas in that syntax.
+
 **Analogy:** A scoreboard at a match. It shows the score, the time left and
 who's winning right now. When something happens, the scoreboard changes.
 State is the program's scoreboard.
@@ -24,8 +28,8 @@ Write the answers as variables at the top of the file.
 
 ## State in functions (Python)
 
-When a function changes a variable from the top of the file, Python needs
-`global`:
+In some languages a function needs permission to change a variable from the top
+of the file. In Python that's `global`:
 
 ```python
 score = 0

@@ -63,6 +63,13 @@ isn't on my safe list, so I can't install it"), offer a safe alternative, and
 add it to "Notes for next time" in KID_SESSION.md so the parent sees it in
 PROGRESS.md.
 
+## Other languages
+
+Java (Maven, Gradle), C# (NuGet), Rust (cargo), Go (`go get`), Ruby (gem) and
+Lua (luarocks) libraries are not installed in kid mode. Every first project works
+with the language's built-in library. Installing a language itself (a JDK, .NET,
+Rust, Go...) is a system install that a parent does outside kid mode.
+
 ## The parent's own list
 
 A parent can allow more libraries before the session by adding lines like these

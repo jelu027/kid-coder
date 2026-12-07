@@ -18,6 +18,13 @@ each error feel like a small puzzle the kid can solve.
 
 Wait for the kid between hints. Don't stack hint 1 and hint 2 in one message.
 
+## Any language
+
+Every language card in [languages/](languages/README.md) has a table of its
+usual beginner errors in plain words. Compilers (C++, Java, C#, Rust, Go) can
+print many errors at once: look at the **first** one and its line number only;
+the others often disappear when it's fixed.
+
 ## Common Python errors, in plain words
 
 | Python says | Plain words | Usual cause |

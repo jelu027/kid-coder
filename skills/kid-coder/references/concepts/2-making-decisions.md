@@ -1,5 +1,9 @@
 # Group 2: Making decisions
 
+> Examples here are in Python, the shortest to read. Teach them in the kid's
+> language: its card in [languages/](../languages/README.md) shows the same
+> ideas in that syntax.
+
 Programs that react: "if this, do that".
 
 ## If / else

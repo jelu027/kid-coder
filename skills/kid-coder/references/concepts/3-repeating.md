@@ -1,5 +1,9 @@
 # Group 3: Repeating
 
+> Examples here are in Python, the shortest to read. Teach them in the kid's
+> language: its card in [languages/](../languages/README.md) shows the same
+> ideas in that syntax.
+
 Making the computer do the boring repeating for you.
 
 **Tip:** Let the kid type a repeated step by hand two or three times first. Then

@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """install-guard: in kid mode, safe installs go ahead and unsafe ones are blocked.
 
-Assumes no grown-up is watching, so nothing depends on someone answering a
-prompt:
+Works for every language the kid might learn. Assumes no grown-up is
+watching, so nothing depends on someone answering a prompt:
 - Libraries on kid-coder's safe list (see skills/kid-coder/references/
   safe-libraries.md), installed the safe way, are allowed without a prompt.
 - Everything else is denied: unknown packages, installs from links, git or
-  files, custom package sources, global or system installs, sudo, npx.
+  files, custom package sources, global or system installs, sudo, npx, and
+  other languages' package managers (cargo add, go get, gem, NuGet, luarocks...).
+- Normal run and build commands (dotnet run, go run, cargo run, javac, g++...)
+  pass through untouched.
 Parents can allow more packages with `allow: <name>` lines in `.kid-mode`.
 """
 
@@ -36,9 +39,10 @@ SYSTEM_INSTALLERS = {"brew", "port", "apt", "apt-get", "aptitude", "dnf", "yum",
 CODE_RUNNERS = {"npx", "pnpx", "bunx", "uvx", "pipx"}
 OTHER_INSTALLERS = {"conda", "mamba", "micromamba", "easy_install", "pipenv", "poetry", "gem",
                     "cargo", "go", "rustup", "sdkmanager", "nvm", "pyenv", "asdf", "deno",
-                    "composer", "dotnet", "uv"}
+                    "composer", "dotnet", "uv", "luarocks", "nuget", "bundle", "bundler",
+                    "vcpkg", "conan", "swift"}
 OTHER_INSTALL_WORDS = {"install", "i", "add", "get", "binstall", "require", "sync", "tool",
-                       "pip", "global", "create", "update", "upgrade"}
+                       "pip", "global", "create", "update", "upgrade", "restore", "package"}
 PYTHONS = {"python", "python3", "py"}
 
 

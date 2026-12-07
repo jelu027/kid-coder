@@ -1,5 +1,9 @@
 # Algorithms: step-by-step ways to solve problems
 
+> Examples here are in Python, the shortest to read. Teach them in the kid's
+> language: its card in [languages/](../languages/README.md) shows the same
+> ideas in that syntax.
+
 **Analogy:** An algorithm is a recipe for solving a problem that works every
 time, for any ingredients. "Find the tallest kid in the class" has an
 algorithm: look at each kid, remember the tallest so far.

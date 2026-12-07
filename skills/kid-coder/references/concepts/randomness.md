@@ -1,5 +1,9 @@
 # Randomness
 
+> Examples here are in Python, the shortest to read. Teach them in the kid's
+> language: its card in [languages/](../languages/README.md) shows the same
+> ideas in that syntax.
+
 **Analogy:** Rolling a dice or pulling a name from a hat. You know the
 possibilities, but not which one you'll get.
 

@@ -102,8 +102,11 @@ underneath.
 - **Cursor:** also switch off Cursor Tab (bottom-right) for kid sessions; its
   suggestions aren't controlled by the settings file.
 
-`python3 scripts/new_project.py my-project --open` creates the project and opens
-it in VS Code or Cursor in one go.
+`python3 scripts/new_project.py my-project --lang <language> --open` creates the
+project and opens it in VS Code or Cursor in one go. Languages: `python`,
+`python-window`, `python-turtle`, `web`, `javascript`, `java`, `csharp`, `cpp`,
+`go`, `rust`, `ruby`, `lua`. Compiled languages (C++, Rust) build and run in one
+key press; the language must already be installed.
 
 ## Feature matrix
 

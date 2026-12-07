@@ -1,5 +1,9 @@
 # Events: reacting to keys and clicks
 
+> Examples here are in Python, the shortest to read. Teach them in the kid's
+> language: its card in [languages/](../languages/README.md) shows the same
+> ideas in that syntax.
+
 **Analogy:** A doorbell. You don't stand at the door checking every second; when
 the bell rings, you go. An event is the computer's doorbell: a key press, a click.
 You tell it "when *this* happens, do *that*."

@@ -1,5 +1,9 @@
 # Functions
 
+> Examples here are in Python, the shortest to read. Teach them in the kid's
+> language: its card in [languages/](../languages/README.md) shows the same
+> ideas in that syntax.
+
 **Analogy:** A function is a recipe with a name. Write it once, then "cook" it
 whenever you like. Ingredients go in the brackets; some recipes hand you back
 a dish (the return value).

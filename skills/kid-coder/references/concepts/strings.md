@@ -1,5 +1,9 @@
 # Text (strings)
 
+> Examples here are in Python, the shortest to read. Teach them in the kid's
+> language: its card in [languages/](../languages/README.md) shows the same
+> ideas in that syntax.
+
 **Analogy:** A string is a necklace of letters. You can join necklaces, count
 the beads, or look at one bead.
 

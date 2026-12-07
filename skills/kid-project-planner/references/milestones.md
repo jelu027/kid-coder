@@ -24,14 +24,14 @@ A milestone is a small goal the kid can **run and see**. A session usually has
 
 ## Examples
 
-**Calculator (Starter, Python in the terminal)**
+**Calculator (Starter, terminal program in any language)**
 1. The program asks for two numbers
 2. It prints their sum
 3. It asks which sum to do (+ - × ÷)
-4. It does the right one with if/elif
+4. It does the right one with if / else if
 5. Bonus: it keeps going until you type "stop"
 
-**Homework timer (Explorer, tkinter)**
+**Homework timer (Explorer, a window or web page)**
 1. A window with a big number
 2. The number counts down every second
 3. "Break time!" appears at zero
@@ -45,14 +45,14 @@ A milestone is a small goal the kid can **run and see**. A session usually has
 4. A second section with a "fun fact" box
 5. Bonus: a button that shows a random fact (JavaScript)
 
-**Flashcards (Builder, Python with files)**
+**Flashcards (Builder, terminal program with files)**
 1. Questions and answers in a dictionary; ask one
 2. Ask them all in random order
 3. Keep a list of the ones you missed
 4. Load the cards from a JSON file
 5. Bonus: practise only the missed ones
 
-**Guess my number (Starter, Python in the terminal)**
+**Guess my number (Starter, terminal program in any language)**
 1. The computer says hello and asks for a guess
 2. It picks a secret number and says if you're right
 3. It says "higher" or "lower"

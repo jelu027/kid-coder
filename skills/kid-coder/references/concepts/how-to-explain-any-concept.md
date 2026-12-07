@@ -17,6 +17,7 @@ Link the idea to something the kid already knows.
 
 The smallest code that shows the idea and does something visible.
 
+- Write it in the kid's language (see their card in [languages/](../languages/README.md)).
 - Use the kid's own project names and things ("Captain Biscuit", their colours).
 - Only one new idea per example.
 

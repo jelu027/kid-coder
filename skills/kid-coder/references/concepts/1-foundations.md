@@ -1,5 +1,9 @@
 # Group 1: Foundations
 
+> Examples here are in Python, the shortest to read. Teach them in the kid's
+> language: its card in [languages/](../languages/README.md) shows the same
+> ideas in that syntax.
+
 The ideas almost every first program uses. Teach each one when the project needs it.
 
 ## Sequence: code runs top to bottom

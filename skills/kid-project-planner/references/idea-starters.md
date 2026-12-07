@@ -20,7 +20,7 @@ change one. Match to their level.
 | Times-table trainer | Starter | 5 random questions, a score at the end |
 | Unit converter | Starter | Centimetres to inches, or Celsius to Fahrenheit |
 | Password checker | Explorer | Says if a password is weak, OK or strong, and why |
-| Homework timer | Explorer | A tkinter countdown that shows "Break time!" |
+| Homework timer | Explorer | A countdown that shows "Break time!" (terminal, window or web page) |
 | To-do list | Explorer | Add, show and tick off tasks |
 | Pocket-money tracker | Builder | Add money in and out, saved to a file |
 | Flashcards | Builder | Questions from a file, shows the ones you missed |
@@ -70,6 +70,7 @@ change one. Match to their level.
 
 ## Making it theirs
 
-Once they pick, ask one personal-but-safe question to make it theirs:
+Every idea here works in any language (web pages need HTML + JavaScript). Once
+they pick, ask one personal-but-safe question to make it theirs:
 "What should it be called?" "What colours?" "What's the first question in your
 quiz?" Never ask for real personal details.

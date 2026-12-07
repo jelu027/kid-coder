@@ -1,5 +1,9 @@
 # Debugging: being a bug detective
 
+> Examples here are in Python, the shortest to read. Teach them in the kid's
+> language: its card in [languages/](../languages/README.md) shows the same
+> ideas in that syntax.
+
 **Analogy:** A detective solving a mystery. Collect clues, make a guess, test it.
 Bugs aren't failures; they're mysteries, and every programmer solves them every day.
 

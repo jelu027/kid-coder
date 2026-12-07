@@ -12,13 +12,18 @@ kid-coder is used by children (with a parent). Every change must keep these true
 2. **Portable first.** Everything a session needs lives in `skills/` and works
    in any agent that supports Agent Skills. Agent-specific extras (like the
    Claude Code hooks in `claude-code/`) are optional add-ons.
-3. **Nothing to install to start.** Projects begin with Python 3's standard library
-   or a plain browser. Libraries come only from the safe list
+3. **Any language, nothing extra to start.** Projects use the kid's chosen language
+   with its built-in library, or a plain browser. Libraries come only from the safe list
    (`skills/kid-coder/references/safe-libraries.md`), and adding one needs a good reason.
-4. **No dependencies.** Scripts, hooks and tests use the Python 3 standard
-   library only, and run on macOS, Linux and Windows. No bash-only scripts.
-5. **Safety rules live in the skill text**, not only in hooks.
-6. **Privacy.** Never add anything that collects or sends data.
+4. **No dependencies.** Parent-side scripts, hooks and tests use the Python 3
+   standard library only, and run on macOS, Linux and Windows. No bash-only
+   scripts. (This is tooling; kids can learn any language.)
+5. **New languages** get a card in `skills/kid-coder/references/languages/`
+   (install check, run command, basics, beginner errors, first projects), a
+   starter in `templates/starter-files/<lang>/`, and a run task in
+   `scripts/new_project.py`.
+6. **Safety rules live in the skill text**, not only in hooks.
+7. **Privacy.** Never add anything that collects or sends data.
 
 ## Writing style for skill content
 

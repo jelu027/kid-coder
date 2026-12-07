@@ -1,5 +1,9 @@
 # Lists and dictionaries
 
+> Examples here are in Python, the shortest to read. Teach them in the kid's
+> language: its card in [languages/](../languages/README.md) shows the same
+> ideas in that syntax.
+
 ## Lists
 
 **Analogy:** A list is a row of lockers, numbered from 0. Each locker holds one thing.

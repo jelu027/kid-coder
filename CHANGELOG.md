@@ -7,6 +7,17 @@ All notable changes to kid-coder are listed here. The format follows
 ## [Unreleased]
 
 ### Changed
+- Any programming language: the coach asks which language the kid wants and
+  coaches in it. New language cards (`references/languages/`) for Python,
+  JavaScript, Java, C#, C++, Go, Rust, Ruby and Lua cover install checks, run
+  commands, basics, beginner errors and first projects; other languages follow
+  the same pattern. Concept guides, the learning path, tools, levels and the
+  planner are language-neutral.
+- `new_project.py --lang` creates starters and Ctrl+Shift+B run tasks for every
+  card's language (compiled languages build and run in one go), and
+  `setup_check.py` lists which languages are installed.
+- install-guard also blocks other languages' package managers (cargo add,
+  go get, NuGet, gem, luarocks, vcpkg...) while letting run and build commands through.
 - The skill is about learning to code in general, not mostly games. The three
   "worlds" are replaced by `references/tools.md` (terminal Python, tkinter
   windows, turtle, HTML/CSS/JavaScript, files, safe-list libraries) and a

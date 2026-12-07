@@ -1,7 +1,9 @@
 # Concept index
 
 Teach concepts **just in time**, when the kid's project needs them, or in
-order when they're following the [learning path](../learning-path.md). Use
+order when they're following the [learning path](../learning-path.md).
+The ideas are the same in every language; examples are in Python, so translate
+them with the kid's [language card](../languages/README.md). Use
 [how-to-explain-any-concept.md](how-to-explain-any-concept.md) for any concept,
 listed here or not.
 

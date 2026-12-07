@@ -24,7 +24,8 @@ kid-friendly content only.
 
 - Skills live in `skills/<name>/SKILL.md` with only `name` and `description` in
   the frontmatter. Keep `skills/kid-coder/SKILL.md` under 200 lines.
-- Scripts, hooks and tests use the Python 3 standard library only.
+- Scripts, hooks and tests use the Python 3 standard library only (parent-side
+  tooling; the skills coach any programming language).
 - Run the checks before finishing:
   ```
   python tests/validate_skills.py

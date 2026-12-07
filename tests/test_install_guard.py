@@ -34,6 +34,9 @@ class InstallGuardTest(HookTestCase):
         "code --install-extension ms-python.python", "Install-Module PSReadLine",
         "python -m ensurepip", "bash -c 'pip install requests'",
         "pip install pygame && pip install requests",
+        "cargo add rand", "go get github.com/someone/thing", "dotnet add package Newtonsoft.Json",
+        "dotnet tool install -g x", "nuget install x", "luarocks install penlight", "bundle install",
+        "gem install colorize", "vcpkg install fmt", "swift package update",
     ]
 
     def test_safe_installs_are_allowed_without_a_prompt(self):
@@ -80,7 +83,10 @@ class InstallGuardTest(HookTestCase):
         for cmd in ("python game.py", "pip --version", "pip list", "pip show pygame",
                     "npm run start", "npm test", "npm --version", "yarn --version",
                     "python -m venv .venv", "ls", "git status", "brew list",
-                    "echo pip install is a phrase"):
+                    "echo pip install is a phrase", "node main.js", "java Main.java",
+                    "javac Main.java", "dotnet run", "dotnet build", "go run main.go",
+                    "go build", "cargo run", "rustc main.rs -o main", "g++ main.cpp -o main",
+                    "ruby main.rb", "lua main.lua"):
             with self.subTest(cmd=cmd):
                 self.assertDecision("allow", self.shell(cmd), cmd)
 

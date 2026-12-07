@@ -1,5 +1,9 @@
 # Coordinates: x and y
 
+> Examples here are in Python, the shortest to read. Teach them in the kid's
+> language: its card in [languages/](../languages/README.md) shows the same
+> ideas in that syntax.
+
 **Analogy:** A treasure map grid, or the game Battleship. "Go 3 across and 2 up."
 **x** is across (left-right). **y** is up-down.
 

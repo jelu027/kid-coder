@@ -33,6 +33,10 @@ instructions, so where hooks exist they are a second line of defence.
 
 ## The safe list
 
+These are Python and JavaScript libraries. Other languages' package managers
+(Maven, Gradle, NuGet, cargo, `go get`, gem, luarocks) are blocked in kid mode,
+and installing a language itself is always a parent's job.
+
 Python: `pygame`, `pygame-ce`, `pgzero`, `arcade`, `pyglet`, `pillow`,
 `matplotlib`, `numpy`, `rich`, `colorama`.
 JavaScript (installed into the project, never globally): `phaser`, `p5`,

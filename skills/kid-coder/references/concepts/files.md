@@ -1,5 +1,9 @@
 # Files: remembering things
 
+> Examples here are in Python, the shortest to read. Teach them in the kid's
+> language: its card in [languages/](../languages/README.md) shows the same
+> ideas in that syntax.
+
 **Analogy:** Variables are like writing on a whiteboard: when the program
 ends, it's wiped. A file is a notebook: it's still there tomorrow.
 

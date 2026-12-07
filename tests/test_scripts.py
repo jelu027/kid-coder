@@ -34,9 +34,9 @@ class TemplateSyncTest(unittest.TestCase):
 
 class StarterFilesTest(unittest.TestCase):
     def test_every_starter_exists(self):
-        for kind, name in new_project.KINDS.items():
-            with self.subTest(kind=kind):
-                self.assertTrue((new_project.STARTERS / kind / name).is_file())
+        for lang, name in new_project.LANGS.items():
+            with self.subTest(lang=lang):
+                self.assertTrue((new_project.STARTERS / lang / name).is_file())
 
     def test_python_starters_compile(self):
         for path in new_project.STARTERS.rglob("*.py"):
@@ -69,25 +69,41 @@ class NewProjectTest(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
-    def make(self, name, kind="python"):
-        return new_project.create_project(name, kind, self.where, python_cmd="python3")
+    def make(self, name, lang="python"):
+        return new_project.create_project(name, lang, self.where, python_cmd="python3")
 
     def test_folder_name_is_made_safe(self):
         self.assertEqual(new_project.safe_folder_name("Space Zapper!"), "space-zapper")
         self.assertEqual(new_project.safe_folder_name("../../etc"), "etc")
         self.assertEqual(new_project.safe_folder_name("!!!"), "")
 
-    def test_creates_each_kind_with_kid_layout(self):
-        for kind, main in new_project.KINDS.items():
-            with self.subTest(kind=kind):
-                folder, starter = self.make(f"my-{kind}", kind)
+    def test_creates_each_language_with_kid_layout(self):
+        for lang, main in new_project.LANGS.items():
+            with self.subTest(lang=lang):
+                folder, starter = self.make(f"my-{lang}", lang)
                 self.assertEqual(starter.name, main)
+                self.assertTrue(starter.is_file())
                 self.assertEqual(folder.parent, self.where.resolve())
                 tasks = json.loads((folder / ".vscode" / "tasks.json").read_text(encoding="utf-8"))
                 task = tasks["tasks"][0]
                 self.assertEqual(task["group"], {"kind": "build", "isDefault": True})
-                self.assertIn(main, task["args"] + task.get("windows", {}).get("args", []))
+                self.assertTrue(task["command"])
+                runs = " ".join([task["command"]] + task.get("args", []))
+                self.assertTrue(main in runs or lang == "csharp", runs)
                 self.assertTrue((folder / ".vscode" / "settings.json").is_file())
+
+    def test_csharp_gets_its_project_file(self):
+        folder, _ = self.make("cs-quiz", "csharp")
+        self.assertTrue((folder / "KidApp.csproj").is_file())
+
+    def test_compiled_languages_build_then_run_on_every_os(self):
+        for lang, compiler in (("cpp", "g++"), ("rust", "rustc")):
+            with self.subTest(lang=lang):
+                folder, _ = self.make(f"c-{lang}", lang)
+                task = json.loads((folder / ".vscode" / "tasks.json").read_text(encoding="utf-8"))["tasks"][0]
+                self.assertIn(compiler, task["command"])
+                self.assertIn("./main", task["command"])
+                self.assertIn("main.exe", task["windows"]["command"])
 
     def test_python_task_uses_given_command(self):
         folder, _ = self.make("quiz")
@@ -106,14 +122,14 @@ class NewProjectTest(unittest.TestCase):
 
     def test_rejects_unknown_kind_and_empty_name(self):
         with self.assertRaises(ValueError):
-            self.make("x", "games")
+            self.make("x", "klingon")
         with self.assertRaises(ValueError):
             self.make("???")
 
     def test_cli_runs(self):
         result = subprocess.run(
             [sys.executable, str(REPO / "scripts" / "new_project.py"), "My Quiz",
-             "--kind", "web", "--where", str(self.where)],
+             "--lang", "web", "--where", str(self.where)],
             capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         self.assertIn("Created", result.stdout)
@@ -127,6 +143,14 @@ class SetupCheckTest(unittest.TestCase):
         self.assertTrue(ok)
         self.assertTrue(lines[0].startswith(setup_check.OK))
 
+    def test_language_detection(self):
+        self.assertTrue(setup_check.language_installed("python"))   # tests run on Python
+        self.assertTrue(setup_check.language_installed("web"))
+        self.assertIsInstance(setup_check.language_installed("lua"), bool)
+        ok, lines = setup_check.check_languages()
+        self.assertTrue(ok)
+        self.assertIn("Languages ready here", lines[0])
+
     def test_working_commands_are_real_python3(self):
         for cmd in setup_check.working_python_commands():
             self.assertIn(cmd, ("python3", "python", "py"))
@@ -137,7 +161,7 @@ class SetupCheckTest(unittest.TestCase):
             capture_output=True, text=True)
         self.assertIn(result.returncode, (0, 1))
         self.assertIn("kid-coder setup check", result.stdout)
-        self.assertIn("Browser projects", result.stdout)
+        self.assertIn("Languages ready here", result.stdout)
 
 
 if __name__ == "__main__":

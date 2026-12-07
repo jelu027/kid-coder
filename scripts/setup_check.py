@@ -2,7 +2,9 @@
 """kid-coder setup check, for parents.
 
 Checks whether this computer is ready for a kid-coder session:
-  - Python 3 is new enough
+  - which programming languages are installed (Python, JavaScript/Node, Java,
+    C#, C++, Go, Rust, Ruby, Lua); kids can learn in any of them
+  - Python 3 is new enough (the optional Claude Code hooks use it too)
   - tkinter (program windows) and turtle drawing are available
   - a screen is available to open windows on
   - which Python commands work (the optional Claude Code hooks need one)
@@ -115,13 +117,62 @@ def working_python_commands():
     return found
 
 
+# Commands that prove a language is installed. The first that works wins.
+LANGUAGES = {
+    "javascript": ("JavaScript (Node)", [["node", "--version"]], "nodejs.org"),
+    "java": ("Java", [["java", "-version"]], "adoptium.net (Temurin JDK)"),
+    "csharp": ("C#", [["dotnet", "--version"]], "dotnet.microsoft.com (.NET SDK)"),
+    "cpp": ("C++", [["g++", "--version"], ["clang++", "--version"]], "a C++ compiler (g++ or clang)"),
+    "go": ("Go", [["go", "version"]], "go.dev/dl"),
+    "rust": ("Rust", [["rustc", "--version"]], "rustup.rs"),
+    "ruby": ("Ruby", [["ruby", "--version"]], "ruby-lang.org"),
+    "lua": ("Lua", [["lua", "-v"], ["lua5.4", "-v"]], "lua.org"),
+}
+
+
+def command_works(cmd):
+    if not shutil.which(cmd[0]):
+        return False
+    try:
+        return subprocess.run(cmd, capture_output=True, text=True, timeout=20).returncode == 0
+    except (OSError, subprocess.SubprocessError):
+        return False
+
+
+def language_installed(lang):
+    """True if the language (a key of LANGUAGES, or python/web) can run here."""
+    if lang.startswith("python"):
+        return bool(working_python_commands())
+    if lang == "web":
+        return True
+    _, commands, _ = LANGUAGES[lang]
+    return any(command_works(c) for c in commands)
+
+
+def check_languages():
+    ready = ["Python"] if working_python_commands() else []
+    missing = []
+    for key, (label, _, source) in LANGUAGES.items():
+        if language_installed(key):
+            ready.append(label)
+        else:
+            missing.append(f"{label} ({source})")
+    lines = [OK + "Languages ready here: " + (", ".join(ready) if ready else "none yet"),
+             INFO + "Web pages (HTML, CSS, JavaScript) work in any browser with nothing to install."]
+    if missing:
+        lines.append(INFO + "Not installed (a parent can install these, outside kid mode):")
+        for m in missing:
+            lines.append(INFO + "  - " + m)
+    return True, lines
+
+
 def check_commands():
     cmds = working_python_commands()
     if cmds:
         run = cmds[0]
         return True, [
             OK + "These commands start Python 3: " + ", ".join(cmds),
-            INFO + f"Your kid runs programs with:  {run} my_program.py",
+            INFO + f"Python programs run with:  {run} main.py",
         ]
     return False, [
         WARN + "No 'python3', 'python' or 'py' command works in the terminal.",
@@ -137,13 +188,14 @@ def main():
     print(f"Computer: {system_name()} {platform.release()}")
     print()
 
+    for line in check_languages()[1]:
+        print(line)
+    print()
+
     results = [check_python(), check_turtle(), check_display(), check_commands()]
     for _, lines in results:
         for line in lines:
             print(line)
-
-    print()
-    print(INFO + "Browser projects (HTML files) work in any web browser. Nothing to install.")
     print()
 
     python_ok, turtle_ok, display_ok, commands_ok = (r[0] for r in results)
@@ -151,9 +203,9 @@ def main():
         print("All set! Your computer is ready for kid-coder.")
         return 0
     if python_ok and commands_ok:
-        print("Mostly ready: text and browser projects work. See the [!!] lines for drawing.")
+        print("Mostly ready: terminal and browser projects work. See the [!!] lines for windows.")
         return 1
-    print("Not ready yet. See the [!!] lines above. Browser projects still work.")
+    print("Python isn't ready (see [!!] above). Browser projects and any language listed above still work.")
     return 1
 
 

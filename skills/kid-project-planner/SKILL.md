@@ -1,6 +1,6 @@
 ---
 name: kid-project-planner
-description: Helps a child or teen turn any project idea, however big, into a tiny first version they can build and run in one coding session, with small runnable milestones and the simplest tool (Python, a tkinter window, or an HTML page; safe-list libraries only when needed). Works for any kind of project, such as apps, tools, websites, quizzes, stories, art or games. Use at the start of a kid-coder session, when a kid says what they want to make, or when a kid's plan has grown too big.
+description: Helps a child or teen turn any project idea, however big, into a tiny first version they can build and run in one coding session, with small runnable milestones and the simplest kind of program (a terminal program, web page, window or drawing) in the kid's chosen programming language. Works for any kind of project, such as apps, tools, websites, quizzes, stories, art or games. Use at the start of a kid-coder session, when a kid says what they want to make, or when a kid's plan has grown too big.
 ---
 
 # Kid Project Planner
@@ -16,8 +16,8 @@ skill then coaches them through building it. The kid still types all the code.
 - **Don't steer toward games.** Build what the kid actually wants.
 - **Ask, don't decide.** Offer 2-3 choices; the kid picks.
 - **Keep it short.** Planning should take about 5 minutes, then start coding.
-- Prefer tools that need nothing installed. Libraries from kid-coder's safe list
-  (like pygame or matplotlib) are fine when they really help.
+- Build in the kid's chosen language. Prefer what's already installed; libraries
+  only from kid-coder's safe list.
 - Keep ideas kid-friendly. If an idea is unsuitable, offer a fun version in
   one sentence with no lecture.
 
@@ -31,13 +31,13 @@ skill then coaches them through building it. The kid still types all the code.
 3. **Shrink it.** Turn the big idea into a first version that can run in one
    session, following [scoping.md](references/scoping.md). Say it in one
    sentence: "Today: a quiz that asks 3 questions and tells you your score."
-4. **Pick the tool** with [tool-picker.md](references/tool-picker.md).
+4. **Pick the kind of program** for their language with [tool-picker.md](references/tool-picker.md).
 5. **Make 3-6 milestones**, each one runnable, following
    [milestones.md](references/milestones.md). The first should show something
    within about 10 minutes.
 6. **Save the "later" list.** Write the big ideas you didn't build today under
    "Ideas for later" so the kid knows they're not lost.
-7. **Write it down** in `KID_SESSION.md` (Goal, Tool, Milestones, Ideas for
+7. **Write it down** in `KID_SESSION.md` (Goal, Language, Tool, Milestones, Ideas for
    later). Then hand back to coaching: step 1, line 1.
 
 ## Example

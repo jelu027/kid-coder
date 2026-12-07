@@ -1,5 +1,9 @@
 # Classes: making your own types of things
 
+> Examples here are in Python, the shortest to read. Teach them in the kid's
+> language: its card in [languages/](../languages/README.md) shows the same
+> ideas in that syntax.
+
 **Analogy:** A class is a cookie cutter; objects are the cookies. Each cookie
 has the same shape, but its own sprinkles (its own data).
 

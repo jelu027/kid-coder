@@ -28,8 +28,10 @@ and "How comfortable are they reading and typing?" Write the level in KID_SESSIO
 - Big visible results: shapes, colours, text that pops up.
 
 **Tools**
-- Python in the terminal: `print` and `input` give instant, clear results.
-- Python turtle when they want pictures.
+- Terminal programs in a beginner-friendly language (Python, Ruby, Lua, or
+  JavaScript in the browser): instant, clear results.
+- Harder languages (Java, C#, C++, Go, Rust) work too: give the ceremony lines in
+  a starter file and keep steps to one line.
 - HTML with big headings and colours, if they prefer the browser.
 
 **Attention**
@@ -63,7 +65,8 @@ and "How comfortable are they reading and typing?" Write the level in KID_SESSIO
 - Can handle "plan first" talk: "What does the game need to remember?"
 
 **Tools**
-- Python with functions, lists and dictionaries; tkinter windows with buttons.
+- Functions, lists and dictionaries (maps) in their language; a window or a
+  web page with buttons.
 - HTML + CSS + JavaScript pages that react to clicks.
 - Can read short error messages themselves; ask them what the error says first.
 
@@ -105,11 +108,12 @@ and "How comfortable are they reading and typing?" Write the level in KID_SESSIO
 **Tools**
 - Everything an Explorer uses, plus: classes, modules split across files in the
   project folder, reading and writing text/JSON files inside the project folder,
-  `tkinter` apps, bigger browser projects with several JS functions or files.
+  window apps, bigger browser projects with several JS functions or files.
 - Real developer habits: meaningful names, comments that explain why, testing
-  one piece at a time, reading built-in documentation (`help()` in Python).
+  one piece at a time, reading the language's built-in documentation.
 - Safe-list libraries (pygame, arcade, phaser...) are fine; nothing else, and no
-  other network use (same rules for everyone).
+  other network use (same rules for everyone). A second language is a great
+  Builder challenge: "Let's write the same quiz in JavaScript."
 
 **Attention**
 - 45-60 minutes of focus is common. Offer a break at about 45 minutes.

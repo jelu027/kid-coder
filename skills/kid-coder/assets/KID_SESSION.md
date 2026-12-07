@@ -21,7 +21,8 @@ It stays on this computer. Delete it any time.
 ## Mode and tool
 
 - Mode: <!-- project / learning path -->
-- Tool: <!-- Python (terminal) / turtle / tkinter / HTML + CSS / HTML + JavaScript / safe-list library -->
+- Language: <!-- Python / JavaScript / Java / C# / C++ / Go / Rust / Ruby / Lua / ... -->
+- Tool: <!-- terminal program / web page / window / drawing -->
 - Main file:
 - Learning path stop: <!-- e.g. 6. Loops (learning path only) -->
 
