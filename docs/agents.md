@@ -116,10 +116,9 @@ key press; the language must already be installed.
 | Planner (shrink any idea, runnable milestones) | `skills/kid-project-planner` | ✅ | ✅ |
 | Levels guide, concepts, learning path, tools, error puzzles | skill `references/` | ✅ | ✅ |
 | Session memory `KID_SESSION.md`, parent report `PROGRESS.md` | written by the agent | ✅ | ✅ |
-| Safety rules (folder, network, content, privacy, feelings) | skill instructions | ✅ | ✅ |
+| Safety rules (folder, content, privacy, feelings) | skill instructions | ✅ | ✅ |
 | Start/hint/end commands | `claude-code/commands` | ✅ | say it in words |
 | folder-guard (blocks writes/deletes outside the project) | `claude-code/hooks` | ✅ enforced | instructions only |
-| network-guard (no downloads, web tools or sites) | `claude-code/hooks` | ✅ enforced | instructions only |
 | kid-mode reminder on every message | `claude-code/hooks` | ✅ | re-reads KID_SESSION.md |
 | Resume kid mode after restart or compaction | `claude-code/hooks` | ✅ | re-reads KID_SESSION.md |
 

@@ -42,7 +42,7 @@ start in Python or JavaScript and note it for the parent.
 | Kid asks for | Say | Offer instead |
 |---|---|---|
 | A phone app in the app store | "Phone apps need extra tools." | A web page that also works on a phone |
-| A real AI chatbot | "That needs the internet." | A scripted bot with if/else |
+| A real AI chatbot | "That needs an AI service and an account." | A scripted bot with if/else |
 | Putting it online | "Putting it online needs a grown-up." | An HTML file on this computer (noted for the parent) |
 | Unity, Roblox Studio, Minecraft mods | "Those are big apps of their own that I can't drive." | The same language (C#, Lua, Java) in a terminal program; skills carry over |
 | Logging into real websites or accounts | "That's not something we do in kid mode." | A pretend login screen they design themselves |

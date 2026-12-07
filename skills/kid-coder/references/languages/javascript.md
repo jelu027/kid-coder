@@ -62,5 +62,4 @@ canvas, a to-do list page.
 ## Libraries
 
 Popular npm packages (`npm install ...` in the project): phaser, p5, three,
-kaplay, matter-js, howler, canvas-confetti. Kid pages shouldn't load scripts from
-the internet.
+kaplay, matter-js, howler, canvas-confetti.

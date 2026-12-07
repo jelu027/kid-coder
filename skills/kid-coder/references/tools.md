@@ -56,9 +56,3 @@ Every first project works with the language's built-in library. When a
 project outgrows it, a well-known library can help (pygame or matplotlib in
 Python, phaser or p5 in JavaScript), added with the language's usual package
 manager. Say in one sentence what it adds.
-
-## Keep everything offline
-
-Kid programs shouldn't use the internet: no web requests, no APIs, no
-`<script src="https://...">`. Images and sounds should be made in code or saved
-in the project folder.

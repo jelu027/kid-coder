@@ -27,8 +27,8 @@ def main():
             "kid-coder: KID MODE IS ON in this folder. Use the kid-coder skill and follow it "
             "exactly: a child is typing, and a parent may not be in the room. The kid types "
             "every line; give one small step (1-3 lines) at a time; run often; praise "
-            "specifically. Never write the kid's code into files. Stay in this folder, no "
-            "web for the kid, kid-friendly content only.",
+            "specifically. Never write the kid's code into files. Stay in this folder, "
+            "kid-friendly content only.",
         ]
         if session_file.is_file():
             text = session_file.read_text(encoding="utf-8", errors="replace")

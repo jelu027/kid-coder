@@ -1,5 +1,5 @@
 {
-  "description": "kid-coder safety hooks. They only act while a .kid-mode file exists in the project folder.",
+  "description": "kid-coder hooks. They only act while a .kid-mode file exists in the project folder: keep the coach inside the project folder, remind it of kid mode, and restore kid mode after a restart.",
   "hooks": {
     "SessionStart": [
       {
@@ -46,23 +46,6 @@
             "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/folder_guard.py\"; fi; done; exit 0",
             "timeout": 20,
             "statusMessage": "kid-coder: folder guard"
-          },
-          {
-            "type": "command",
-            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/network_guard.py\"; fi; done; exit 0",
-            "timeout": 20,
-            "statusMessage": "kid-coder: network guard"
-          }
-        ]
-      },
-      {
-        "matcher": "WebFetch|WebSearch",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/network_guard.py\"; fi; done; exit 0",
-            "timeout": 20,
-            "statusMessage": "kid-coder: network guard"
           }
         ]
       }

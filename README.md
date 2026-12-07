@@ -22,7 +22,7 @@ it into something they can build today. Then it guides them one small step at
 a time. **Your kid types every line.** The AI never writes the program for them.
 
 <p align="center">
-  <img src="docs/images/demo.gif" alt="Demo: a regular AI agent writes a whole quiz app, while kid-coder plans small steps and gives the kid one line to type; in the kid layout (code left, coach right) an error becomes a hint instead of a fix; deleting files outside the project, web searches and an unkind idea are all handled safely; the session ends with a parent report." width="100%">
+  <img src="docs/images/demo.gif" alt="Demo: a regular AI agent writes a whole quiz app, while kid-coder plans small steps and gives the kid one line to type; in the kid layout (code left, coach right) an error becomes a hint instead of a fix; deleting or saving files outside the project is blocked and an unkind idea becomes a kind one; the session ends with a parent report." width="100%">
   <br>
   <sub>What only kid-coder does: coaching instead of writing, the kid layout, hints instead of fixes, safe without supervision, and a report for you. (Sped up.)</sub>
 </p>
@@ -199,7 +199,7 @@ Claude Code also adds commands and hooks that **enforce** the safety rules.
 | Session memory and parent report | ✅ | ✅ |
 | Safety rules in the instructions | ✅ | ✅ |
 | Start / hint / done commands | ✅ | say it in words |
-| Hooks that block folder and network risks | ✅ | ➖ |
+| Hook that keeps the coach inside the project folder | ✅ | ➖ |
 | Kid-mode reminder and resume after restart | ✅ | re-reads `KID_SESSION.md` |
 
 Install paths and details for each agent: [docs/agents.md](docs/agents.md).
@@ -208,7 +208,6 @@ Install paths and details for each agent: [docs/agents.md](docs/agents.md).
 
 - 🧒 **The kid types.** The coach only writes its session notes and the parent report.
 - 📁 **Stays in the project folder.** No changes or deletes anywhere else.
-- 🌐 **No other network use.** No downloads, websites or web searches in kid mode.
 - 🌈 **Kid-friendly.** Unsuitable ideas get a fun alternative ("zap asteroids, not people"), with no lecture.
 - 💛 **Feelings first.** If your child seems upset, the coach pauses, suggests talking to you, and leaves you a gentle note.
 - 🤖 **A helper, not a friend.** The coach never pretends to be a person.
@@ -221,7 +220,6 @@ Install paths and details for each agent: [docs/agents.md](docs/agents.md).
 | Hook | What it does |
 |---|---|
 | **folder-guard** | Blocks writes, moves and deletes outside the project folder (file tools, `rm`, `del`, `Remove-Item`, `>` redirects, `cd ..` tricks, nested `bash -c`) |
-| **network-guard** | Blocks `curl`, `wget`, `Invoke-WebRequest`, `ssh`, `git clone/pull/push`, web addresses, and web search tools |
 | **kid-mode-reminder** | Adds "Kid mode is on: the kid types, give one small step" to every message |
 | **session-resume** | Restores kid mode and the session notes after a restart or a long conversation |
 

@@ -7,9 +7,10 @@ All notable changes to kid-coder are listed here. The format follows
 ## [Unreleased]
 
 ### Removed
-- The install restrictions: install-guard, the safe-libraries list and the
-  `allow:` lines in `.kid-mode`. Installs now go through each agent's normal
-  flow. Folder, network, content, privacy and feelings rules are unchanged.
+- The install restrictions (install-guard, the safe-libraries list, `allow:` lines)
+  and the network restrictions (network-guard, the "no web" rule). The only
+  restriction left is the project folder, enforced by folder-guard in Claude Code.
+  Content, privacy and feelings rules are unchanged.
 
 ### Changed
 - Any programming language: the coach asks which language the kid wants and

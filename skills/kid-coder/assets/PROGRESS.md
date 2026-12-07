@@ -33,8 +33,8 @@ Nickname only. Honest and short. Stays on this computer.
 
 ## Blocked or skipped
 
-<!-- Anything the coach wouldn't do (files outside the project, going online,
-     an unsuitable idea). Write "Nothing" if none. -->
+<!-- Anything the coach wouldn't do (files outside the project, an unsuitable
+     idea). Write "Nothing" if none. -->
 
 ## Worth a chat
 

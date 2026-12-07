@@ -43,7 +43,7 @@ class StarterFilesTest(unittest.TestCase):
             with self.subTest(path=str(path)):
                 ast.parse(path.read_text(encoding="utf-8"))
 
-    def test_starters_need_no_network_or_installs(self):
+    def test_starters_are_self_contained(self):
         banned = ("http://", "https://", "import requests", "import pygame",
                   "urllib", "fetch(", "<script src")
         for path in new_project.STARTERS.rglob("*"):

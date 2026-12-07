@@ -3,8 +3,7 @@
 kid-coder is designed for real family life: **a parent sets it up on their own
 account, and the kid often codes while the parent is busy elsewhere.** So the
 rules assume nobody is watching: the coach stays in the project folder, keeps
-the kid off the web, keeps content kid-friendly, and writes anything it declined
-into `PROGRESS.md` for you.
+content kid-friendly, and writes anything it declined into `PROGRESS.md` for you.
 
 ## Two layers
 
@@ -24,7 +23,6 @@ instructions, so where hooks exist they are a second line of defence.
 |---|---|---|
 | Kid types the code | Shows 1-3 lines at a time; only writes `KID_SESSION.md`, `PROGRESS.md`, and a starter file when asked | (none: this is coaching, not a hazard) |
 | Stay in the project folder | Never creates, changes or deletes files elsewhere (`C:\`, home, Desktop, Downloads...); won't delete files the kid didn't make | **folder-guard** blocks it |
-| No web for the kid | No browsing, downloads or APIs; kid programs work offline | **network-guard** blocks it |
 | Kid-friendly content | Offers a fun alternative in one sentence, no lecture | (instructions) |
 | Privacy | Asks only for a nickname and coding experience; never stores personal details | (instructions) |
 | Feelings first | If your kid seems upset, stops, suggests talking to you or another trusted grown-up, and leaves a gentle "Worth a chat" note in `PROGRESS.md` | (instructions) |
@@ -44,12 +42,7 @@ instructions, so where hooks exist they are a second line of defence.
 - Blocks what it can't read: unknown `$VARIABLES` in paths, encoded PowerShell,
   `xargs rm`.
 
-**network-guard**: `curl`, `wget`, `Invoke-WebRequest`, `ssh`, `scp`,
-`git clone/pull/push/fetch`, `gh`, opening websites, any command with a web
-address, Python/Node code using web libraries, `python -m http.server`, and the
-WebFetch/WebSearch tools → blocked.
-
-Every hook has tests ([tests/](../tests)) that check the bad cases are really
+The folder guard has tests ([tests/](../tests)) that check the bad cases are really
 blocked and normal commands really go through, on Windows, macOS and Linux.
 
 ## Known limits (please read)
