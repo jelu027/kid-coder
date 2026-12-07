@@ -22,6 +22,12 @@ and teens**. Your child says what they want to make, and the coach shrinks
 it into something they can build today. Then it guides them one small step at
 a time. **Your kid types every line.** The AI never writes the program for them.
 
+<p align="center">
+  <img src="docs/images/demo.gif" alt="Animated example: a kid types one line at a time, hits a typo, gets a hint instead of the answer, fixes it, and ends with a rainbow spiral they coded themselves." width="100%">
+  <br>
+  <sub>What a session looks like: one small step at a time, and errors become puzzles. (Illustration, sped up.)</sub>
+</p>
+
 > [!IMPORTANT]
 > **For parents.** Run kid-coder on **your own account**, with **your child
 > beside you**. It is not a babysitter, a chat buddy, or a classroom tool.
@@ -282,6 +288,7 @@ examples/  evals/  tests/
 ## Contributing
 
 Ideas, better explanations and reports from real sessions are very welcome.
+If kid-coder helped your family, a ⭐ on the repo helps other parents find it.
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 <p align="center">
