@@ -13,7 +13,7 @@ so kids and teens can **build their own games and apps** with AI, or **learn to
 code** for real, in any programming language.
 
 <p align="center">
-  <img src="docs/images/demo.gif" alt="Demo: kid-coder in build mode asks the kid what the quiz should be about and builds a small first version; in learn mode the kid types and an error becomes a hint; files outside the project are protected; the session ends with a parent report." width="100%">
+  <img src="docs/images/demo.gif" alt="Demo: in learn mode the kid types each line the coach gives; when the program crashes, the coach gives a hint instead of a fix; in build mode the coach asks one design question and builds the rest; a request to delete the Downloads folder is blocked by the folder guard." width="100%">
 </p>
 
 > [!IMPORTANT]
