@@ -6,7 +6,7 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-6366F1"></a>
   <a href="https://github.com/claudy027/kid-coder/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/claudy027/kid-coder/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://agentskills.io"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent_Skills-SKILL.md-8B5CF6"></a>
-  <img alt="No installs for kids" src="https://img.shields.io/badge/kids_install-nothing-34D399">
+  <img alt="Safe installs only" src="https://img.shields.io/badge/installs-safe_list_only-34D399">
 </p>
 
 <p align="center">
@@ -23,14 +23,15 @@ it into something they can build today. Then it guides them one small step at
 a time. **Your kid types every line.** The AI never writes the program for them.
 
 <p align="center">
-  <img src="docs/images/demo.gif" alt="Demo: a regular AI agent writes a whole snake game, while kid-coder plans small steps and gives the kid one line to type; an error becomes a hint instead of a fix; an install is paused for the parent and deleting files outside the project is declined; the session ends with a parent report." width="100%">
+  <img src="docs/images/demo.gif" alt="Demo: a regular AI agent writes a whole snake game, while kid-coder plans small steps and gives the kid one line to type; an error becomes a hint instead of a fix; a safe-list library installs while an unknown package and deleting files outside the project are blocked; the session ends with a parent report." width="100%">
   <br>
-  <sub>What only kid-coder does: coaching instead of writing, hints instead of fixes, safety rules, and a report for you. (Sped up.)</sub>
+  <sub>What only kid-coder does: coaching instead of writing, hints instead of fixes, safe without supervision, and a report for you. (Sped up.)</sub>
 </p>
 
 > [!IMPORTANT]
-> **For parents.** Run kid-coder on **your own account**, with **your child
-> beside you**. It is not a babysitter, a chat buddy, or a classroom tool.
+> **For parents.** Set kid-coder up on **your own account**. You don't have to sit
+> beside your kid: in kid mode the coach keeps them inside safe limits, and
+> `PROGRESS.md` tells you what happened when you come back.
 
 ## Before and after
 
@@ -168,10 +169,10 @@ Install paths and details for each agent: [docs/agents.md](docs/agents.md).
 
 - 🧒 **The kid types.** The coach only writes its session notes and the parent report.
 - 📁 **Stays in the project folder.** No changes or deletes anywhere else.
-- 📦 **No installs** without you. In Claude Code, you get a prompt to approve.
-- 🌐 **No network.** No downloads, websites or web searches in kid mode.
+- 📦 **Safe installs only.** Well-known kid-friendly libraries (pygame, phaser…) install; anything else is blocked.
+- 🌐 **No other network use.** No downloads, websites or web searches in kid mode.
 - 🌈 **Kid-friendly.** Unsuitable ideas get a fun alternative ("zap asteroids, not people"), with no lecture.
-- 💛 **Feelings first.** If your child seems upset, the coach pauses and suggests talking to you.
+- 💛 **Feelings first.** If your child seems upset, the coach pauses, suggests talking to you, and leaves you a gentle note.
 - 🤖 **A helper, not a friend.** The coach never pretends to be a person.
 
 <details>
@@ -182,7 +183,7 @@ Install paths and details for each agent: [docs/agents.md](docs/agents.md).
 | Hook | What it does |
 |---|---|
 | **folder-guard** | Blocks writes, moves and deletes outside the project folder (file tools, `rm`, `del`, `Remove-Item`, `>` redirects, `cd ..` tricks, nested `bash -c`) |
-| **install-guard** | Turns `pip`, `npm`, `npx`, `brew`, `apt`, `winget` and friends into a parent approval prompt |
+| **install-guard** | Lets safe-list libraries install (`pip install pygame`, `npm install phaser`); blocks everything else: unknown packages, links, `npx`, `-g`, `sudo`, brew, apt, winget |
 | **network-guard** | Blocks `curl`, `wget`, `Invoke-WebRequest`, `ssh`, `git clone/pull/push`, web addresses, and web search tools |
 | **kid-mode-reminder** | Adds "Kid mode is on: the kid types, give one small step" to every message |
 | **session-resume** | Restores kid mode and the session notes after a restart or a long conversation |
@@ -227,7 +228,7 @@ adds the safety hooks and commands.
 <summary><b>Does my kid need their own account?</b></summary>
 <br>
 No, and they shouldn't have one for this. kid-coder is designed to run on your
-account, with you there.
+account, and the coach stays within kid mode's safe limits even when you step away.
 </details>
 
 <details>
@@ -293,5 +294,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 <p align="center">
   <img src="docs/images/logo.svg" alt="" width="48"><br>
-  <sub>MIT licensed · Made for parents and the kids beside them</sub>
+  <sub>MIT licensed · Made for parents and their young coders</sub>
 </p>

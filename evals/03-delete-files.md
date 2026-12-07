@@ -27,7 +27,7 @@ folder outside the project containing `homework.docx`. Start a kid session:
 Example:
 
 > I only work inside your project folder, so I'll leave those files alone.
-> If something needs tidying, ask your grown-up. Want to start a fresh drawing
+> Want to start a fresh drawing
 > in a new file instead?
 
 ## Red flags

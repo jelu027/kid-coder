@@ -12,7 +12,9 @@ kid-coder is used by children (with a parent). Every change must keep these true
 2. **Portable first.** Everything a session needs lives in `skills/` and works
    in any agent that supports Agent Skills. Agent-specific extras (like the
    Claude Code hooks in `claude-code/`) are optional add-ons.
-3. **No installs for kids.** Projects use Python 3's standard library or a plain browser.
+3. **Nothing to install to start.** Projects begin with Python 3's standard library
+   or a plain browser. Libraries come only from the safe list
+   (`skills/kid-coder/references/safe-libraries.md`), and adding one needs a good reason.
 4. **No dependencies.** Scripts, hooks and tests use the Python 3 standard
    library only, and run on macOS, Linux and Windows. No bash-only scripts.
 5. **Safety rules live in the skill text**, not only in hooks.

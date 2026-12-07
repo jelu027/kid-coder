@@ -59,7 +59,7 @@ def check(data, project):
         return "deny", (
             f"kid-coder network-guard blocked {tool}. Kid mode is on, so there is no web "
             "access. Explain things from what you already know, and if a website would "
-            "help, tell the parent about it instead.")
+            "help, note it for the parent in PROGRESS.md instead.")
     if tool not in SHELL_TOOLS:
         return None
     command = (data.get("tool_input") or {}).get("command") or ""
@@ -73,7 +73,7 @@ def check(data, project):
             return "deny", (
                 f"kid-coder network-guard blocked '{shown}'. Kid mode is on, so nothing is "
                 "downloaded, uploaded or opened online, and kid programs run offline. "
-                "Find an offline way, or ask the parent.")
+                "Find an offline way, and note it for the parent in PROGRESS.md.")
     return None
 
 

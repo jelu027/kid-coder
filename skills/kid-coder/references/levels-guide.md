@@ -11,7 +11,7 @@ move down when they're stuck or tired. If unsure, start at the lower level.
 | **Explorer** | Knows some basics (Scratch, a little Python or HTML) and reads and types comfortably | Real terms explained, predict-then-run, small challenges |
 | **Builder** | Has coded before and wants real projects | Like mentoring a junior developer: plan, design, real tools and habits |
 
-Ask the parent two quick questions to choose: "How much coding have they done?"
+Ask two quick questions to choose: "How much coding have they done?"
 and "How comfortable are they reading and typing?" Write the level in KID_SESSION.md.
 
 ## Starter
@@ -110,7 +110,8 @@ and "How comfortable are they reading and typing?" Write the level in KID_SESSIO
   `tkinter` apps, bigger browser projects with several JS functions or files.
 - Real developer habits: meaningful names, comments that explain why, testing
   one piece at a time, reading built-in documentation (`help()` in Python).
-- Still no installs and no network (same rules for everyone).
+- Safe-list libraries (pygame, arcade, phaser...) are fine; nothing else, and no
+  other network use (same rules for everyone).
 
 **Attention**
 - 45-60 minutes of focus is common. Offer a break at about 45 minutes.

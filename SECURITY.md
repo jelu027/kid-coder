@@ -1,13 +1,13 @@
 # Security and safety policy
 
-kid-coder is used by children with a parent present. We treat both **security
+kid-coder is used by children, often without a grown-up watching. We treat both **security
 issues** and **child-safety issues** seriously.
 
 ## What to report
 
 - A way around the Claude Code hooks (a command that should be blocked but isn't).
 - The coach writing, deleting or changing files outside the project folder,
-  installing software, or using the network in kid mode.
+  installing software that isn't on the safe list, or using the network in kid mode.
 - Unsuitable content the coach produced for a child.
 - The coach asking for or storing personal information.
 - The coach behaving like a friend or person, or encouraging secrecy.

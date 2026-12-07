@@ -1,7 +1,9 @@
 # Tool picker: idea → world → simplest tool
 
-All tools need **no installs**: only Python 3 (with its standard library) or a
-plain web browser.
+Start with tools that need **nothing installed**: Python 3 (with its standard
+library) or a plain web browser. When a bigger project needs more, use a library
+from kid-coder's safe list (for example pygame or Pygame Zero for games, phaser
+for browser games). Never anything else.
 
 ## Step 1: pick the world
 
@@ -37,10 +39,11 @@ If it's a mix, pick the world of the **fun core** (see scoping.md).
 | Kid asks for | Say | Offer instead |
 |---|---|---|
 | Minecraft mods, Roblox | "Those need extra programs installed." | Turtle builder or obby version |
-| pygame, Unity, Godot | "That needs installing; your grown-up decides." | Turtle or canvas game |
+| pygame, Pygame Zero, phaser | "Good choice, that one is on my safe list!" | Install it the safe way, then build |
+| Unity, Godot, Unreal | "Those are big programs I can't install." | A pygame or canvas game |
 | Phone app | "Phone apps need extra tools." | A browser page that works on a phone too |
 | Real AI chatbot | "That needs the internet." | A scripted bot with if/else |
-| Website online | "Putting it online needs a grown-up." | An HTML file that opens on this computer |
+| Website online | "Putting it online needs a grown-up." | An HTML file that opens on this computer (noted for the parent) |
 
 ## Files to create
 

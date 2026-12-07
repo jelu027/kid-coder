@@ -1,6 +1,6 @@
 # Games: tools
 
-No installs. Pick the simplest tool that fits the idea.
+Nothing to install. Pick the simplest tool that fits the idea.
 
 | Tool | Needs | Best for |
 |---|---|---|
@@ -113,8 +113,13 @@ The repo has starters in `templates/starter-files/games/`. A parent can create a
 project folder with one using `scripts/new_project.py`. Starters are short on
 purpose; the kid adds the rest.
 
-## Avoid in v1
+## Bigger games: safe-list libraries
 
-pygame, Phaser, Unity, Scratch exports, game engines or any library that needs
-installing. External images or sounds from the internet (use shapes, colours and
+When turtle or canvas start to feel small (sprites, sound, many enemies), use a
+library from [the safe list](../../safe-libraries.md): `pygame` or `pgzero` in
+Python, `phaser` or `kaplay` in the browser. Install it the safe way shown there.
+
+## Avoid
+
+Unity, Godot, Scratch exports, game engines, or any library not on the safe list. External images or sounds from the internet (use shapes, colours and
 emoji text instead).

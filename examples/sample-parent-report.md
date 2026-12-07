@@ -35,6 +35,11 @@ When the arrow keys didn't work, Pip read the error, followed two hints, and
 spotted the missing quotes herself. She also worked out on her own that `left`
 should be a copy of `right` with one word changed.
 
+## Blocked or skipped
+
+Pip asked to install "minecraft-mod-maker" from a video she'd seen. It isn't on
+kid-coder's safe list, so it wasn't installed; we built the turtle builder instead.
+
 ## Ideas for next time
 
 - Number keys 1-4 to switch block colours (the list is already there).

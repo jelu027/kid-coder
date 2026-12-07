@@ -33,7 +33,7 @@ Wait for the kid between hints. Don't stack hint 1 and hint 2 in one message.
 | `ValueError: invalid literal for int()` | Python expected a number but got words. | Kid typed letters when a number was asked |
 | `AttributeError: ... has no attribute 'foward'` | That command doesn't exist, maybe a typo. | Spelling (`foward` vs `forward`) |
 | `ZeroDivisionError` | You can't split something into zero pieces. | Dividing by 0 |
-| `ModuleNotFoundError: No module named 'turtle'` | This Python is missing turtle. | Ask the parent to run `scripts/setup_check.py` |
+| `ModuleNotFoundError: No module named 'turtle'` | This Python is missing turtle. | Switch to a browser project; note it for the parent (`scripts/setup_check.py` explains the fix) |
 | `turtle.Terminator` | The turtle window was closed while drawing. | Not a bug; just run again |
 
 ## JavaScript (browser) errors

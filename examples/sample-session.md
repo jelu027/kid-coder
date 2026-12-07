@@ -9,12 +9,12 @@ what the coach is doing and why.
 **Parent:** Let's start a kid coding session.
 
 **Coach:** Hi! I'm a coding coach. Your child does all the typing, and I'll guide
-them one small step at a time. Two quick questions for you, the grown-up: what
+them one small step at a time. Two quick questions before you head off: what
 first name or nickname should I use, and how much coding have they done before?
 
 **Parent:** Call her Pip. She's never coded before.
 
-*The coach asks the parent, not the child, and only for a nickname and how much coding she's done.*
+*The coach asks only for a nickname and how much coding she's done. The parent then heads off to work in the next room; the coach keeps the session safe from here.*
 
 **Coach:** Thanks! Hi Pip! What would you like to make today? Anything works:
 a game, a drawing, a story...
@@ -36,8 +36,7 @@ Sound good?
 ideas for later. The coach writes KID_SESSION.md with the goal and milestones.*
 
 **Coach:** I've written our plan in a file called KID_SESSION.md. Now make a new
-file called `builder.py` in your project folder (your grown-up can help with
-this bit). Type these two lines:
+file called `builder.py` in your project folder. Type these two lines:
 
 ```python
 import turtle
@@ -112,7 +111,7 @@ colours = ["green", "brown"]
 **Coach:** You've built a lot: a turtle that moves and drops blocks. Good spot
 for a stretch break? We can come back and add the colour keys.
 
-**Parent:** Let's stop here for today.
+**Pip:** can we stop? mum is home soon and i want to show her
 
 **Coach:** Pip, you made a Minecraft-style builder from nothing, and you
 found and fixed a bug yourself. Let's run it one more time together!

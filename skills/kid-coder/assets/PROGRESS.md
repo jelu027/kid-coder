@@ -31,6 +31,16 @@ Nickname only. Honest and short. Stays on this computer.
 
 <!-- One specific thing they did well: a fix, an idea, persistence. -->
 
+## Blocked or skipped
+
+<!-- Anything the coach wouldn't do (an install not on the safe list, files
+     outside the project, an unsuitable idea). Write "Nothing" if none. -->
+
+## Worth a chat
+
+<!-- Only if the kid seemed upset or said something worrying. No details,
+     just a gentle heads-up. Leave this section out otherwise. -->
+
 ## Ideas for next time
 
 <!-- 2-3 next steps from the "Ideas for later" list, smallest first. -->

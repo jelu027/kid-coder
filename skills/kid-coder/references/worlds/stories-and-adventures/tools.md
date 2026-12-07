@@ -1,6 +1,6 @@
 # Stories and adventures: tools
 
-No installs.
+Nothing to install.
 
 | Tool | Needs | Best for |
 |---|---|---|

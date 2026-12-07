@@ -35,7 +35,7 @@ It can keep what's shared small, which is why only a nickname is used.
 Things you can do:
 - Check your provider's data and training settings for your account.
 - Use a nickname rather than your child's real name.
-- Run kid-coder on your own account, with you present, as intended.
+- Run kid-coder on your own account, as intended, and read PROGRESS.md afterwards.
 
 ## Deleting everything
 

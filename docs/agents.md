@@ -95,7 +95,7 @@ works the same way. If your agent doesn't support skills, point it at
 | Safety rules (folder, installs, network, content, privacy, feelings) | skill instructions | ✅ | ✅ |
 | Start/hint/end commands | `claude-code/commands` | ✅ | say it in words |
 | folder-guard (blocks writes/deletes outside the project) | `claude-code/hooks` | ✅ enforced | instructions only |
-| install-guard (parent approves installs) | `claude-code/hooks` | ✅ enforced | instructions only |
+| install-guard (safe-list installs only) | `claude-code/hooks` | ✅ enforced | instructions only |
 | network-guard (no downloads, web tools or sites) | `claude-code/hooks` | ✅ enforced | instructions only |
 | kid-mode reminder on every message | `claude-code/hooks` | ✅ | re-reads KID_SESSION.md |
 | Resume kid mode after restart or compaction | `claude-code/hooks` | ✅ | re-reads KID_SESSION.md |

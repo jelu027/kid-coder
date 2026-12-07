@@ -15,6 +15,14 @@ All notable changes to kid-coder are listed here. The format follows
   files, clean-code habits) across the tool picker, scoping, idea starters,
   milestones and world guides.
 - Content rules apply the same hard limits for everyone.
+- kid-coder no longer assumes a parent is in the room. Safe actions go ahead
+  without a prompt and unsafe ones are blocked; anything blocked, and any
+  "worth a chat" moment, is written into PROGRESS.md for the parent.
+- Installs: well-known kid-friendly libraries on the new safe list
+  (`references/safe-libraries.md`: pygame, pgzero, arcade, phaser, p5, three...)
+  install automatically; everything else is blocked. Parents can extend the list
+  with `allow:` lines in `.kid-mode`. install-guard now allows or blocks instead
+  of asking.
 
 ## [0.1.0] - 2026-12-06
 

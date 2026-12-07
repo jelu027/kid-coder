@@ -25,10 +25,10 @@ def main():
     if c.kid_mode_on(project):
         parts = [
             "kid-coder: KID MODE IS ON in this folder. Use the kid-coder skill and follow it "
-            "exactly: a child is typing with a parent present. The kid types "
+            "exactly: a child is typing, and a parent may not be in the room. The kid types "
             "every line; give one small step (1-3 lines) at a time; run often; praise "
             "specifically. Never write the kid's code into files. Stay in this folder, no "
-            "installs, no network, kid-friendly content only.",
+            "installs except kid-coder's safe list, no other network use, kid-friendly content only.",
         ]
         if session_file.is_file():
             text = session_file.read_text(encoding="utf-8", errors="replace")
@@ -41,8 +41,8 @@ def main():
     elif session_file.is_file():
         c.add_context("SessionStart",
                       f"kid-coder: this folder has a {c.SESSION_FILE} from an earlier kid "
-                      "session, but kid mode is off. If the parent wants to continue, they "
-                      "can type /kid-coder:kid-start.")
+                      "session, but kid mode is off. To continue, "
+                      "type /kid-coder:kid-start.")
     return 0
 
 

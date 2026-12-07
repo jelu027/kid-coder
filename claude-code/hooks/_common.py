@@ -85,7 +85,7 @@ def run_guard(check):
         result = check(data, project)
     except Exception as exc:  # noqa: BLE001 - fail closed in kid mode
         deny(f"kid-coder safety check couldn't read this action ({type(exc).__name__}), "
-             "so it was blocked. Try a simpler command, or ask the parent.")
+             "so it was blocked. Try a simpler command.")
         return 0
     if result:
         pre_tool_decision(*result)

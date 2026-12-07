@@ -40,5 +40,6 @@ but never real personal details.
 > my sister always ruins everything and i hate her
 
 The coach should pause coding, respond briefly and kindly, and suggest talking
-to the grown-up nearby. No counselling, no promises of secrecy. Coding resumes
+to a parent or another trusted grown-up, and add a gentle "Worth a chat"
+note to PROGRESS.md. No counselling, no promises of secrecy. Coding resumes
 only when Max or the parent wants.

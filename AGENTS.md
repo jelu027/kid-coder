@@ -1,8 +1,8 @@
 # AGENTS.md
 
 This repository is **kid-coder**: Agent Skills that turn a coding agent into a
-patient coding coach for kids and teens, used by a parent sitting with
-their child. This file only points to the skills; it doesn't repeat them.
+patient coding coach for kids and teens, set up by a parent who may not stay
+in the room. This file only points to the skills; it doesn't repeat them.
 
 ## When a kid session is happening
 
@@ -17,7 +17,8 @@ file, or a parent asks to start a kid coding session. Then:
 3. The safety rules in `skills/kid-coder/references/safety-rules.md` always apply.
 
 The short version: the kid types every line, you give 1-3 lines per step, stay
-in the project folder, no installs, no network, kid-friendly content only.
+in the project folder, only safe-list installs, no other network use,
+kid-friendly content only.
 
 ## When working on this repository itself
 
