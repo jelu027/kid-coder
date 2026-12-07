@@ -6,7 +6,7 @@ with tkinter, drawings with turtle, data and charts. **Easiest level:** Starter.
 ## Installed?
 
 `python --version` (Windows) or `python3 --version` (macOS/Linux). Needs 3.8+.
-Install (parent, outside kid mode): python.org.
+Install: python.org.
 
 ## Run
 
@@ -55,4 +55,4 @@ turtle patterns, a tkinter timer.
 ## Tools inside Python
 
 Terminal programs, `turtle` (drawing), `tkinter` (windows and buttons), `json`
-(saving). Safe-list libraries: pygame, pgzero, arcade, pillow, matplotlib, rich.
+(saving). Popular libraries (`pip install ...`): pygame, pgzero, arcade, pillow, matplotlib, rich.

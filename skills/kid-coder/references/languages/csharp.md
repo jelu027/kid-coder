@@ -5,8 +5,7 @@
 
 ## Installed?
 
-`dotnet --version` (the .NET SDK, version 6 or newer). Install (parent, outside
-kid mode): dotnet.microsoft.com.
+`dotnet --version` (the .NET SDK, version 6 or newer). Install: dotnet.microsoft.com.
 
 ## Run
 
@@ -61,5 +60,5 @@ Unity itself isn't part of kid-coder, but everything learned here carries over.
 
 ## Libraries
 
-NuGet packages aren't installed in kid mode (`dotnet add package` is blocked).
-The built-in library covers everything here.
+The built-in library covers every first project. Libraries come from NuGet
+(`dotnet add package ...`).

@@ -9,7 +9,7 @@ simplest one that fits the idea, in the kid's language (see
 | **Terminal program** (text in, text out) | Quizzes, calculators, chatbots with rules, stories, number puzzles, learning the basics | Every language |
 | **Web page** | Pages about a hobby, clickers, quizzes with buttons, drawing canvases | HTML + CSS + JavaScript, in any browser, nothing to install |
 | **Window with buttons** | Timers, to-do lists, converters, flashcards | Python (tkinter), Java (Swing), C# (WinForms, Windows only), or a web page |
-| **Drawing and animation** | Patterns, art, simple animations | Python (turtle), JavaScript (canvas), safe-list libraries like p5 or pygame |
+| **Drawing and animation** | Patterns, art, simple animations | Python (turtle), JavaScript (canvas), libraries like p5 or pygame |
 
 When in doubt, start with a **terminal program**: it works in every language,
 runs sooner and teaches the most. Add a window or a page later if they want.
@@ -52,10 +52,10 @@ folder. See [concepts/files.md](concepts/files.md).
 
 ## Libraries
 
-When a project outgrows the built-in tools, use a library from
-[the safe list](safe-libraries.md) (Python and JavaScript), installed the safe
-way shown there. Other languages' package managers are blocked in kid mode; the
-built-in libraries cover every first project.
+Every first project works with the language's built-in library. When a
+project outgrows it, a well-known library can help (pygame or matplotlib in
+Python, phaser or p5 in JavaScript), added with the language's usual package
+manager. Say in one sentence what it adds.
 
 ## Keep everything offline
 

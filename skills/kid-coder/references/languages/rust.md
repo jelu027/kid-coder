@@ -5,7 +5,7 @@ helpful error messages. **Easiest level:** Builder.
 
 ## Installed?
 
-`rustc --version`. Install (parent, outside kid mode): rustup.rs.
+`rustc --version`. Install: rustup.rs.
 
 ## Run
 
@@ -67,5 +67,5 @@ converter, a text adventure with structs.
 
 ## Libraries
 
-`cargo add` and `cargo install` are blocked in kid mode. Single-file programs
-with the standard library cover everything here.
+Single-file programs with the standard library cover every first project.
+Bigger projects use Cargo (`cargo new`, `cargo add`).

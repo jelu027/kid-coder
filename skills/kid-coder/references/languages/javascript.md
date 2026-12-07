@@ -61,5 +61,6 @@ canvas, a to-do list page.
 
 ## Libraries
 
-Safe-list npm packages (installed into the project only): phaser, p5, three,
-kaplay, matter-js, howler, canvas-confetti. Never load scripts from the internet.
+Popular npm packages (`npm install ...` in the project): phaser, p5, three,
+kaplay, matter-js, howler, canvas-confetti. Kid pages shouldn't load scripts from
+the internet.

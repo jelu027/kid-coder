@@ -175,8 +175,7 @@ def main(argv=None):
     if not setup_check.language_installed(args.lang):
         print()
         print(f"Note: {args.lang} doesn't seem to be installed on this computer yet.")
-        print("Install it before the session (scripts/setup_check.py shows where from);")
-        print("the coach won't install languages in kid mode.")
+        print("Install it before the session (scripts/setup_check.py shows where from).")
     print()
     editor = open_in_editor(folder, main_file) if args.open else None
     if args.open and editor:

@@ -6,9 +6,9 @@ patience and a starter file).
 
 ## Installed?
 
-`g++ --version` (or `clang++ --version` on macOS). Install (parent, outside kid
-mode): on Windows MSYS2 or Visual Studio Build Tools; on macOS
-`xcode-select --install`; on Linux the `g++` package.
+`g++ --version` (or `clang++ --version` on macOS). Install: on Windows MSYS2
+or Visual Studio Build Tools; on macOS `xcode-select --install`; on Linux the
+`g++` package.
 
 ## Run
 
@@ -75,4 +75,4 @@ Arduino boards use C++, but uploading to hardware isn't part of kid-coder.
 
 ## Libraries
 
-Not installed in kid mode. The standard library covers everything here.
+The standard library covers every first project.

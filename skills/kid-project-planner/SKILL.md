@@ -16,8 +16,7 @@ skill then coaches them through building it. The kid still types all the code.
 - **Don't steer toward games.** Build what the kid actually wants.
 - **Ask, don't decide.** Offer 2-3 choices; the kid picks.
 - **Keep it short.** Planning should take about 5 minutes, then start coding.
-- Build in the kid's chosen language. Prefer what's already installed; libraries
-  only from kid-coder's safe list.
+- Build in the kid's chosen language, with what's already installed where possible.
 - Keep ideas kid-friendly. If an idea is unsuitable, offer a fun version in
   one sentence with no lecture.
 

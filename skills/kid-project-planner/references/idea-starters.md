@@ -66,7 +66,7 @@ change one. Match to their level.
 | Rock, paper, scissors | Starter | Play against the computer, best of three |
 | Pet simulator | Explorer | Feed and play commands change hunger and happiness |
 | Catch the coin | Explorer | Move with arrow keys to coins in random places |
-| Snake or Pong | Builder | With pygame (safe list) or a browser canvas |
+| Snake or Pong | Builder | With pygame or a browser canvas |
 
 ## Making it theirs
 

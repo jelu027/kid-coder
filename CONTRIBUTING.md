@@ -13,8 +13,7 @@ kid-coder is used by children (with a parent). Every change must keep these true
    in any agent that supports Agent Skills. Agent-specific extras (like the
    Claude Code hooks in `claude-code/`) are optional add-ons.
 3. **Any language, nothing extra to start.** Projects use the kid's chosen language
-   with its built-in library, or a plain browser. Libraries come only from the safe list
-   (`skills/kid-coder/references/safe-libraries.md`), and adding one needs a good reason.
+   with its built-in library, or a plain browser.
 4. **No dependencies.** Parent-side scripts, hooks and tests use the Python 3
    standard library only, and run on macOS, Linux and Windows. No bash-only
    scripts. (This is tooling; kids can learn any language.)

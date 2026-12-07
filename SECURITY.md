@@ -7,7 +7,7 @@ issues** and **child-safety issues** seriously.
 
 - A way around the Claude Code hooks (a command that should be blocked but isn't).
 - The coach writing, deleting or changing files outside the project folder,
-  installing software that isn't on the safe list, or using the network in kid mode.
+  or using the network in kid mode.
 - Unsuitable content the coach produced for a child.
 - The coach asking for or storing personal information.
 - The coach behaving like a friend or person, or encouraging secrecy.

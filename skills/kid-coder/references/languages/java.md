@@ -6,8 +6,7 @@ starter file).
 
 ## Installed?
 
-`java -version` and `javac -version` (a JDK, version 11 or newer). Install
-(parent, outside kid mode): adoptium.net (Temurin JDK).
+`java -version` and `javac -version` (a JDK, version 11 or newer). Install: adoptium.net (Temurin JDK).
 
 ## Run
 
@@ -72,5 +71,5 @@ simple bank account class (Builders).
 
 ## Libraries
 
-Java libraries (Maven, Gradle) aren't installed in kid mode. The built-in
-library covers everything here.
+The built-in library covers every first project. Bigger projects use Maven or
+Gradle for libraries.

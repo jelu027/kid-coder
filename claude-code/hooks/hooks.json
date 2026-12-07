@@ -49,12 +49,6 @@
           },
           {
             "type": "command",
-            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/install_guard.py\"; fi; done; exit 0",
-            "timeout": 20,
-            "statusMessage": "kid-coder: install guard"
-          },
-          {
-            "type": "command",
             "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/network_guard.py\"; fi; done; exit 0",
             "timeout": 20,
             "statusMessage": "kid-coder: network guard"

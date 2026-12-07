@@ -10,9 +10,8 @@ At the start, ask: "Is there a language you want to learn, or one you use at
 school or with friends?"
 
 - **They name one:** use it, even if it's harder. Check it's installed (each
-  card shows how). If it isn't, don't install it: that's a system install a
-  parent does. Offer to start in Python or JavaScript meanwhile and note it in
-  KID_SESSION.md so the parent sees it in PROGRESS.md.
+  card shows how). If it isn't, the card says where to get it; JavaScript in a
+  browser works meanwhile.
 - **No preference:** suggest one based on what they want to make:
 
 | They want to... | Suggest | Why |
@@ -63,6 +62,3 @@ small examples into the kid's language.
 - Harder languages (C++, Rust, Java) have more "ceremony" lines. For Starters,
   give those lines as a ready-made starter file and explain them later ("this
   is the front door of the program; we'll learn what it means another day").
-- Installing a language or its tools is a system install: blocked in kid mode.
-- Library installs: only from [the safe list](../safe-libraries.md) or the
-  parent's `allow:` list.

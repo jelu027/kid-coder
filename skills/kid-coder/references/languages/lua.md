@@ -5,7 +5,7 @@ Studio itself isn't part of kid-coder). **Easiest level:** Starter.
 
 ## Installed?
 
-`lua -v` (sometimes `lua5.4 -v`). Install (parent, outside kid mode): lua.org,
+`lua -v` (sometimes `lua5.4 -v`). Install: lua.org,
 or a package manager.
 
 ## Run
@@ -54,4 +54,4 @@ Skills carry straight over to Roblox scripting later.
 
 ## Libraries
 
-`luarocks install` is blocked in kid mode. Plain Lua covers everything here.
+Plain Lua covers every first project. Libraries come from LuaRocks.

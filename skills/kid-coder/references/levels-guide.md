@@ -111,8 +111,7 @@ and "How comfortable are they reading and typing?" Write the level in KID_SESSIO
   window apps, bigger browser projects with several JS functions or files.
 - Real developer habits: meaningful names, comments that explain why, testing
   one piece at a time, reading the language's built-in documentation.
-- Safe-list libraries (pygame, arcade, phaser...) are fine; nothing else, and no
-  other network use (same rules for everyone). A second language is a great
+- Libraries (pygame, arcade, phaser...) when they help. A second language is a great
   Builder challenge: "Let's write the same quiz in JavaScript."
 
 **Attention**

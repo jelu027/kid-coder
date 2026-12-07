@@ -160,7 +160,7 @@ def check_languages():
     lines = [OK + "Languages ready here: " + (", ".join(ready) if ready else "none yet"),
              INFO + "Web pages (HTML, CSS, JavaScript) work in any browser with nothing to install."]
     if missing:
-        lines.append(INFO + "Not installed (a parent can install these, outside kid mode):")
+        lines.append(INFO + "Not installed yet (and where to get them):")
         for m in missing:
             lines.append(INFO + "  - " + m)
     return True, lines

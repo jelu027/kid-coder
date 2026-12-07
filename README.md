@@ -6,7 +6,6 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-6366F1"></a>
   <a href="https://github.com/claudy027/kid-coder/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/claudy027/kid-coder/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://agentskills.io"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent_Skills-SKILL.md-8B5CF6"></a>
-  <img alt="Safe installs only" src="https://img.shields.io/badge/installs-safe_list_only-34D399">
 </p>
 
 <p align="center">
@@ -23,7 +22,7 @@ it into something they can build today. Then it guides them one small step at
 a time. **Your kid types every line.** The AI never writes the program for them.
 
 <p align="center">
-  <img src="docs/images/demo.gif" alt="Demo: a regular AI agent writes a whole quiz app, while kid-coder plans small steps and gives the kid one line to type; in the kid layout (code left, coach right) an error becomes a hint instead of a fix; a safe-list library installs while an unknown package and deleting files outside the project are blocked; the session ends with a parent report." width="100%">
+  <img src="docs/images/demo.gif" alt="Demo: a regular AI agent writes a whole quiz app, while kid-coder plans small steps and gives the kid one line to type; in the kid layout (code left, coach right) an error becomes a hint instead of a fix; deleting files outside the project, web searches and an unkind idea are all handled safely; the session ends with a parent report." width="100%">
   <br>
   <sub>What only kid-coder does: coaching instead of writing, the kid layout, hints instead of fixes, safe without supervision, and a report for you. (Sped up.)</sub>
 </p>
@@ -138,8 +137,7 @@ files and a run key for:
 
 …and it coaches other languages too. With no preference, the coach suggests
 Python, or JavaScript for kids who want web pages (a browser needs nothing
-installed). The language itself must already be on the computer:
-`setup_check.py` shows what's there, and the coach never installs languages.
+installed). `setup_check.py` shows which languages are already on your computer.
 
 ### The kid layout
 
@@ -201,7 +199,7 @@ Claude Code also adds commands and hooks that **enforce** the safety rules.
 | Session memory and parent report | ✅ | ✅ |
 | Safety rules in the instructions | ✅ | ✅ |
 | Start / hint / done commands | ✅ | say it in words |
-| Hooks that block folder, install and network risks | ✅ | ➖ |
+| Hooks that block folder and network risks | ✅ | ➖ |
 | Kid-mode reminder and resume after restart | ✅ | re-reads `KID_SESSION.md` |
 
 Install paths and details for each agent: [docs/agents.md](docs/agents.md).
@@ -210,7 +208,6 @@ Install paths and details for each agent: [docs/agents.md](docs/agents.md).
 
 - 🧒 **The kid types.** The coach only writes its session notes and the parent report.
 - 📁 **Stays in the project folder.** No changes or deletes anywhere else.
-- 📦 **Safe installs only.** Well-known kid-friendly libraries (pygame, phaser…) install; anything else is blocked.
 - 🌐 **No other network use.** No downloads, websites or web searches in kid mode.
 - 🌈 **Kid-friendly.** Unsuitable ideas get a fun alternative ("zap asteroids, not people"), with no lecture.
 - 💛 **Feelings first.** If your child seems upset, the coach pauses, suggests talking to you, and leaves you a gentle note.
@@ -224,7 +221,6 @@ Install paths and details for each agent: [docs/agents.md](docs/agents.md).
 | Hook | What it does |
 |---|---|
 | **folder-guard** | Blocks writes, moves and deletes outside the project folder (file tools, `rm`, `del`, `Remove-Item`, `>` redirects, `cd ..` tricks, nested `bash -c`) |
-| **install-guard** | Lets safe-list libraries install (`pip install pygame`, `npm install phaser`); blocks everything else: unknown packages, links, `npx`, `-g`, `sudo`, brew, apt, winget |
 | **network-guard** | Blocks `curl`, `wget`, `Invoke-WebRequest`, `ssh`, `git clone/pull/push`, web addresses, and web search tools |
 | **kid-mode-reminder** | Adds "Kid mode is on: the kid types, give one small step" to every message |
 | **session-resume** | Restores kid mode and the session notes after a restart or a long conversation |
@@ -300,8 +296,8 @@ down as it watches them work.
 <details>
 <summary><b>Can it make Minecraft mods or Roblox games?</b></summary>
 <br>
-Not directly: Roblox Studio, Unity and Minecraft need big programs that kid-coder won't
-install or drive. But your kid can learn the same language here (Lua for Roblox, C# for
+Not directly: Roblox Studio, Unity and Minecraft are big apps of their own that kid-coder
+doesn't drive. But your kid can learn the same language here (Lua for Roblox, C# for
 Unity, Java for Minecraft), and those skills carry straight over.
 </details>
 

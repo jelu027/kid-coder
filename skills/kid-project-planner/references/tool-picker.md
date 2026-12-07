@@ -27,8 +27,8 @@ start in Python or JavaScript and note it for the parent.
 | A useful tool (timer, to-do list, converter, tracker) | Terminal program first; a window or web page later | Windows: Python tkinter, Java Swing, C# WinForms. Any language can pair with a web page. |
 | A web page (a hobby, a fan page, a recipe) | Web page | HTML + CSS, then JavaScript to make it react. |
 | Pictures and patterns | Drawing | Python turtle, JavaScript canvas; ASCII art in the terminal in any language. |
-| Data (scores, survey results, a diary) | Terminal program, then files | Builders: save to a file; Python can chart with matplotlib (safe list). |
-| A game | Terminal game first | Text games work in every language. Graphics: JavaScript canvas, or pygame / phaser from the safe list. |
+| Data (scores, survey results, a diary) | Terminal program, then files | Builders: save to a file; Python can chart with matplotlib. |
+| A game | Terminal game first | Text games work in every language. Graphics: JavaScript canvas, or pygame or phaser. |
 
 ## Pick by level
 
@@ -44,7 +44,7 @@ start in Python or JavaScript and note it for the parent.
 | A phone app in the app store | "Phone apps need extra tools." | A web page that also works on a phone |
 | A real AI chatbot | "That needs the internet." | A scripted bot with if/else |
 | Putting it online | "Putting it online needs a grown-up." | An HTML file on this computer (noted for the parent) |
-| Unity, Roblox Studio, Minecraft mods | "Those are big programs I can't install." | The same language (C#, Lua, Java) in a terminal program; skills carry over |
+| Unity, Roblox Studio, Minecraft mods | "Those are big apps of their own that I can't drive." | The same language (C#, Lua, Java) in a terminal program; skills carry over |
 | Logging into real websites or accounts | "That's not something we do in kid mode." | A pretend login screen they design themselves |
 
 ## Files to create

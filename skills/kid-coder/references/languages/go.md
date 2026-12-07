@@ -5,7 +5,7 @@ clear rules. **Easiest level:** Explorer.
 
 ## Installed?
 
-`go version`. Install (parent, outside kid mode): go.dev/dl.
+`go version`. Install: go.dev/dl.
 
 ## Run
 
@@ -63,5 +63,4 @@ FizzBuzz and other algorithm challenges.
 
 ## Libraries
 
-`go get` and `go install` are blocked in kid mode. The standard library covers
-everything here.
+The standard library covers every first project. Libraries come with `go get`.

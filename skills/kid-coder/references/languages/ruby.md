@@ -5,8 +5,8 @@
 
 ## Installed?
 
-`ruby --version`. Comes with macOS on older versions; install (parent, outside
-kid mode): rubyinstaller.org on Windows, ruby-lang.org elsewhere.
+`ruby --version`. Comes with macOS on older versions. Install:
+rubyinstaller.org on Windows, ruby-lang.org elsewhere.
 
 ## Run
 
@@ -53,4 +53,4 @@ Magic 8-ball, times-table quiz, mad-libs story, calculator, a to-do list.
 
 ## Libraries
 
-`gem install` is blocked in kid mode. The built-in library covers everything here.
+The built-in library covers every first project. Libraries come from `gem install`.
