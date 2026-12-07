@@ -19,7 +19,7 @@ labels: bug
 - Agent and version:
 - How installed: <!-- npx skills / Claude Code plugin / manual copy -->
 - OS:
-- Output of `python scripts/setup_check.py` (if relevant):
+- What kid-setup reported (if relevant):
 
 ```
 ```

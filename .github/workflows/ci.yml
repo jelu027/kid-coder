@@ -31,7 +31,7 @@ jobs:
         run: |
           python -m json.tool .claude-plugin/plugin.json
           python -m json.tool .claude-plugin/marketplace.json
-          python scripts/codex_hooks.py status --codex-home "$RUNNER_TEMP/codex"
+          python skills/kid-setup/scripts/codex_hooks.py status --codex-home "$RUNNER_TEMP/codex"
           python -m json.tool hooks/hooks.json
 
       - name: Run tests (hooks, scripts, validator)

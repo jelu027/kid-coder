@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(REPO / "scripts"))
+sys.path.insert(0, str(REPO / "skills" / "kid-setup" / "scripts"))
 
 import codex_hooks  # noqa: E402
 
@@ -70,7 +70,7 @@ class CodexHooksTest(unittest.TestCase):
         self.assertIn("build mode", result.stdout)
 
     def test_cli_status(self):
-        result = subprocess.run([sys.executable, str(REPO / "scripts" / "codex_hooks.py"), "status",
+        result = subprocess.run([sys.executable, str(REPO / "skills" / "kid-setup" / "scripts" / "codex_hooks.py"), "status",
                                  "--codex-home", str(self.home)], capture_output=True, text=True)
         self.assertEqual(result.returncode, 0)
         self.assertIn("not installed", result.stdout)

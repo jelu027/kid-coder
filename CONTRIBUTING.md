@@ -9,7 +9,8 @@ real sessions are all welcome.
 - Everything a session needs lives in `skills/`, with only `name` and
   `description` in each SKILL.md frontmatter and links that stay inside the skill.
   Keep `skills/kid-coder/SKILL.md` under 200 lines.
-- Claude Code and Codex must keep working the same. Hooks in `hooks/` serve both.
+- Claude Code and Codex must keep working the same. The hook scripts live in
+  `skills/kid-setup/scripts/` and serve both (`hooks/hooks.json` wires them into Claude Code).
 - Scripts, hooks and tests use the Python 3 standard library only and run on
   Windows, macOS and Linux.
 - Kid-friendly examples only, and nothing that collects or sends personal data.

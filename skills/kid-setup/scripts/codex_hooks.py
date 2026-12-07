@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Install the kid-coder hooks for OpenAI Codex (the same hooks Claude Code's plugin uses).
 
-  python3 scripts/codex_hooks.py install      # add them to ~/.codex/hooks.json
-  python3 scripts/codex_hooks.py status       # show whether they're installed
-  python3 scripts/codex_hooks.py uninstall    # remove them again
+The kid-setup skill runs this for you. By hand, from this folder:
+
+  python3 codex_hooks.py install      # add them to ~/.codex/hooks.json
+  python3 codex_hooks.py status       # show whether they're installed
+  python3 codex_hooks.py uninstall    # remove them again
 
 The hooks only act while a `.kid-mode` file exists in the project folder, so
 they don't change anything in your normal Codex sessions. Other hooks already
@@ -19,8 +21,7 @@ import os
 import sys
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
-HOOKS_DIR = REPO_ROOT / "hooks"
+HOOKS_DIR = Path(__file__).resolve().parent
 SHELL_AND_EDIT_TOOLS = "Bash|apply_patch|Edit|Write|shell|exec_command|local_shell|unified_exec"
 HOOKS = (
     # (event, matcher or None, script)
@@ -57,8 +58,8 @@ def hook_command(script):
 
 
 def is_ours(hook):
-    command = hook.get("command", "")
-    return any(script in command for _, _, script in HOOKS) and "hooks" in command.replace("\\", "/")
+    command = hook.get("command", "").replace("\\", "/").lower()
+    return any(script in command for _, _, script in HOOKS) and "kid" in command
 
 
 def load(path):

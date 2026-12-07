@@ -8,6 +8,7 @@ First release.
   playable steps) and learn mode (the kid types every line, the agent coaches),
   levels, a learning path, any programming language, safety rules, session
   memory (`KID_SESSION.md`) and a parent report (`PROGRESS.md`).
-- `kid-project-planner`, `kid-start`, `kid-hint` and `kid-done` skills.
+- `kid-project-planner`, `kid-start`, `kid-hint`, `kid-done` and `kid-setup` skills.
 - Hooks for Claude Code and Codex: folder guard, kid-mode reminder, session resume.
-- Parent scripts: `setup_check.py` and `codex_hooks.py`.
+- `kid-setup` skill: checks for Python 3 and offers to install it, sets up the
+  hooks (including for Codex), and reports which languages are installed.

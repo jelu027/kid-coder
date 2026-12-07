@@ -40,20 +40,23 @@ Your kid picks the mode and can switch any time, or you can lock one.
 ```text
 /plugin marketplace add claudy027/kid-coder
 /plugin install kid-coder@kid-coder
+/kid-coder:kid-setup
 ```
 
 </td><td>
 
-```bash
+```text
 npx skills add claudy027/kid-coder -a codex -g
-git clone https://github.com/claudy027/kid-coder
-python3 kid-coder/scripts/codex_hooks.py install
+$kid-setup
 ```
-
-Trust the three kid-coder hooks when Codex asks.
 
 </td></tr>
 </table>
+
+**kid-setup** gets the computer ready: it checks for Python 3 (the safety hooks
+need it) and offers to install it, sets up the hooks, and tells you which
+programming languages are installed. In Codex, trust the three kid-coder hooks
+the next time it asks.
 
 **2. Use it** in your kid's project folder
 
@@ -66,8 +69,6 @@ Trust the three kid-coder hooks when Codex asks.
 
 The coach asks for a nickname and how much coding they've done, then your kid
 takes over.
-
-`python3 scripts/setup_check.py` shows which languages are installed.
 
 ## How it works
 
@@ -127,7 +128,8 @@ Java), and the skills carry over.
 <details>
 <summary><b>Do I need Python?</b></summary>
 <br>
-Only for the hooks and helper scripts. Your kid can use any language.
+Only for the safety hooks, and kid-setup installs it for you if it's missing
+(after asking). Your kid can use any language.
 </details>
 
 ## Contributing
