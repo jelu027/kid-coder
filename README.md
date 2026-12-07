@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-6366F1"></a>
-  <a href="https://github.com/claudy027/kid-coder/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/claudy027/kid-coder/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/jelu027/kid-coder/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/jelu027/kid-coder/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="Claude Code and Codex" src="https://img.shields.io/badge/works_with-Claude_Code_%C2%B7_Codex-8B5CF6">
 </p>
 
@@ -38,7 +38,7 @@ Your kid picks the mode and can switch any time, or you can lock one.
 <tr><td>
 
 ```text
-/plugin marketplace add claudy027/kid-coder
+/plugin marketplace add jelu027/kid-coder
 /plugin install kid-coder@kid-coder
 /kid-coder:kid-setup
 ```
@@ -46,7 +46,7 @@ Your kid picks the mode and can switch any time, or you can lock one.
 </td><td>
 
 ```text
-npx skills add claudy027/kid-coder -a codex -g
+npx skills add jelu027/kid-coder -a codex -g
 $kid-setup
 ```
 

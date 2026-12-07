@@ -8,7 +8,7 @@ labels: safety
 <!--
 If this is a way to get around the Claude Code hooks, or could put a child at
 risk if published, please report it privately instead:
-https://github.com/claudy027/kid-coder/security/advisories/new
+https://github.com/jelu027/kid-coder/security/advisories/new
 
 Please do NOT include your child's real name, photos, school, location or other
 personal details. "My kid" or a nickname is fine.

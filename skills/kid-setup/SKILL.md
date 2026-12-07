@@ -32,7 +32,7 @@ hooks that enforce the project-folder rule.
 ## 2. The hooks
 
 - **Claude Code:** the hooks come with the kid-coder plugin. If kid-coder was
-  installed without the plugin, suggest `/plugin marketplace add claudy027/kid-coder`
+  installed without the plugin, suggest `/plugin marketplace add jelu027/kid-coder`
   then `/plugin install kid-coder@kid-coder`.
 - **Codex:** run this skill's installer with the working Python:
   `<python> scripts/codex_hooks.py install` (the path is relative to this skill's
