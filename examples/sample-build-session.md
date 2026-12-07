@@ -7,7 +7,8 @@ invented. Notes in *italics* explain what the coach is doing and why.
 
 **Parent:** /kid-coder:kid-start build
 
-*The parent locked build mode for this project, then went to cook dinner.*
+*In Claude Code. In Codex it's `$kid-start build`. The parent locked build mode
+for this project, then went to cook dinner.*
 
 **Coach:** Hi! I'm a coding helper. Today you're the game designer and I'm the
 builder: you decide, I code, and you test. What should I call you, and have you

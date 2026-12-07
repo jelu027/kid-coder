@@ -31,7 +31,8 @@ jobs:
         run: |
           python -m json.tool .claude-plugin/plugin.json
           python -m json.tool .claude-plugin/marketplace.json
-          python -m json.tool claude-code/hooks/hooks.json
+          python scripts/codex_hooks.py status --codex-home "$RUNNER_TEMP/codex"
+          python -m json.tool hooks/hooks.json
 
       - name: Run tests (hooks, scripts, validator)
         run: python -m unittest discover -s tests -v
@@ -49,6 +50,6 @@ jobs:
           for layout in .claude/skills .agents/skills; do
             target="$RUNNER_TEMP/project/$layout"
             mkdir -p "$target"
-            cp -R skills/kid-coder skills/kid-project-planner "$target/"
+            cp -R skills/* "$target/"
             python tests/validate_skills.py "$RUNNER_TEMP/project/$(dirname "$layout")" || exit 1
           done

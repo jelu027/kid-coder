@@ -22,8 +22,10 @@ Always stay in the project folder, kid-friendly content only.
 
 ## When working on this repository itself
 
-- Skills live in `skills/<name>/SKILL.md` with only `name` and `description` in
-  the frontmatter. Keep `skills/kid-coder/SKILL.md` under 200 lines.
+- Skills live in `skills/<name>/SKILL.md` (kid-coder, kid-project-planner, kid-start,
+  kid-hint, kid-done); hooks in `hooks/` serve both Claude Code and Codex.
+- Each skill has only `name` and `description` in its frontmatter. Keep
+  `skills/kid-coder/SKILL.md` under 200 lines.
 - Scripts, hooks and tests use the Python 3 standard library only (parent-side
   tooling; the skills coach any programming language).
 - Run the checks before finishing:

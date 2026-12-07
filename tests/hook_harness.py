@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-HOOKS = REPO / "claude-code" / "hooks"
+HOOKS = REPO / "hooks"
 
 
 def run_hook(script, payload, project):

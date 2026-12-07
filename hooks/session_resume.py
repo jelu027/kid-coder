@@ -3,7 +3,7 @@
 
 - `.kid-mode` exists: tell Claude kid mode is on and include KID_SESSION.md,
   so coaching continues after a restart, /clear or compaction.
-- Only KID_SESSION.md exists (kid mode was turned off with /kid-done): add a
+- Only KID_SESSION.md exists (kid mode was turned off with kid-done): add a
   short note that this is a kid project and how to start again.
 """
 
@@ -50,8 +50,8 @@ def main():
     elif session_file.is_file():
         c.add_context("SessionStart",
                       f"kid-coder: this folder has a {c.SESSION_FILE} from an earlier kid "
-                      "session, but kid mode is off. To continue, "
-                      "type /kid-coder:kid-start.")
+                      "session, but kid mode is off. To continue, use kid-start "
+                      "(/kid-coder:kid-start in Claude Code, $kid-start in Codex).")
     return 0
 
 

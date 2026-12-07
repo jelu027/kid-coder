@@ -7,7 +7,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/session_resume.py\"; fi; done; exit 0",
+            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/hooks/session_resume.py\"; fi; done; exit 0",
             "timeout": 20,
             "statusMessage": "kid-coder: checking for kid mode"
           }
@@ -19,7 +19,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/kid_mode_reminder.py\"; fi; done; exit 0",
+            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/hooks/kid_mode_reminder.py\"; fi; done; exit 0",
             "timeout": 20,
             "statusMessage": "kid-coder: kid mode reminder"
           }
@@ -32,7 +32,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/folder_guard.py\"; fi; done; exit 0",
+            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/hooks/folder_guard.py\"; fi; done; exit 0",
             "timeout": 20,
             "statusMessage": "kid-coder: folder guard"
           }
@@ -43,7 +43,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/claude-code/hooks/folder_guard.py\"; fi; done; exit 0",
+            "command": "for p in python3 python py; do if \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" >/dev/null 2>&1; then exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/hooks/folder_guard.py\"; fi; done; exit 0",
             "timeout": 20,
             "statusMessage": "kid-coder: folder guard"
           }

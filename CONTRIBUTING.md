@@ -11,7 +11,7 @@ kid-coder is used by children (with a parent). Every change must keep these true
 1. **The kid types every line.** The agent coaches; it never writes the kid's program.
 2. **Portable first.** Everything a session needs lives in `skills/` and works
    in Claude Code and Codex (and follows the open Agent Skills standard). Agent-specific extras (like the
-   Claude Code hooks in `claude-code/`) are optional add-ons.
+   hooks in `hooks/`, shared by Claude Code and Codex) are optional add-ons.
 3. **Any language, nothing extra to start.** Projects use the kid's chosen language
    with its built-in library, or a plain browser.
 4. **No dependencies.** Parent-side scripts, hooks and tests use the Python 3
@@ -41,7 +41,7 @@ kid-coder is used by children (with a parent). Every change must keep these true
 skills/              the portable core (Agent Skills)
 templates/           session templates (mirroring skills/kid-coder/assets/), starter files, VS Code kid layout
 scripts/             parent helpers: setup_check.py, new_project.py
-claude-code/         optional Claude Code commands and hooks
+hooks/               folder guard, kid-mode reminder, session resume (Claude Code and Codex)
 .claude-plugin/      Claude Code plugin + marketplace manifests
 tests/               validator and unit tests (unittest)
 evals/               hand-run behaviour tests

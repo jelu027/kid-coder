@@ -7,6 +7,11 @@ All notable changes to kid-coder are listed here. The format follows
 ## [Unreleased]
 
 ### Changed
+- Claude Code and Codex now work the same. The commands became skills
+  (`kid-start`, `kid-hint`, `kid-done`: `/kid-coder:kid-start` in Claude Code,
+  `$kid-start` in Codex). The hooks moved to `hooks/` and also run in Codex via
+  `scripts/codex_hooks.py install`; the folder guard understands Codex's
+  `apply_patch` edits and list-form shell commands.
 - Officially supports Claude Code and Codex for now. Docs and install steps cover
   those two; other Agent Skills tools may work but aren't tested. `GEMINI.md` removed.
 

@@ -189,8 +189,8 @@ def main(argv=None):
     if not args.open:
         print(f"  1. Open this folder in VS Code: {folder}")
         print("     (or rerun with --open)")
-    print("  2. Open Claude Code or Codex on the right and say:")
-    print('     "Let\'s start a kid coding session."  (Claude Code plugin: /kid-coder:kid-start)')
+    print("  2. Open Claude Code or Codex on the right and start a session:")
+    print('     /kid-coder:kid-start (Claude Code) or $kid-start (Codex)')
     print("  3. Your kid types in the file on the left and presses Ctrl+Shift+B")
     print("     (Cmd+Shift+B on a Mac) to run it.")
     return 0

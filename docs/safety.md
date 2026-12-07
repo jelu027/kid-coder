@@ -10,7 +10,7 @@ content kid-friendly, and writes anything it declined into `PROGRESS.md` for you
 1. **Instructions (every agent).** The safety rules are written into the
    kid-coder skill itself ([safety-rules.md](../skills/kid-coder/references/safety-rules.md)),
    so every agent that loads the skill follows them.
-2. **Hooks (Claude Code plugin only).** Small Python scripts that check each
+2. **Hooks (Claude Code and Codex).** Small Python scripts that check each
    action *before* it happens and allow or block it. They act only while kid
    mode is on (a `.kid-mode` file exists in the project folder).
 
@@ -47,10 +47,9 @@ blocked and normal commands really go through, on Windows, macOS and Linux.
 
 ## Known limits (please read)
 
-- **Hooks only exist in Claude Code.** Elsewhere, safety depends on the AI
-  following its instructions. Many agents also ask "allow this command?"; when
-  you're away, your kid will see those prompts, so keep kid sessions in Claude
-  Code with the plugin if you can, or set your agent to ask before commands.
+- **Hooks need to be installed.** In Claude Code they come with the plugin; in
+  Codex, run `scripts/codex_hooks.py install` and trust them when Codex asks.
+  Without them, safety comes from the skill's instructions alone.
 - **Hooks read commands, not minds.** A program the kid writes and runs (for
   example a Python script that deletes files) is not inspected line by line.
   In learn mode the coach shows every line before the kid types it; in build
@@ -62,15 +61,15 @@ blocked and normal commands really go through, on Windows, macOS and Linux.
   the hooks can't run and the instructions are the only layer. Run
   `scripts/setup_check.py`.
 - **Kid mode can be turned off** by deleting `.kid-mode` (that's what
-  `/kid-coder:kid-done` does). A curious kid could do this too, so glance at
+  kid-done does). A curious kid could do this too, so glance at
   `PROGRESS.md` and the project folder afterwards.
 - **Content filtering** relies on the AI model and the skill's instructions.
 
 ## Good habits
 
 - Use a dedicated folder like `~/kid-projects/` with nothing else in it.
-- Start the session with `/kid-coder:kid-start` (or "Let's start a kid coding
-  session") before you step away, so kid mode is on.
+- Start the session with kid-start (`/kid-coder:kid-start` in Claude Code,
+  `$kid-start` in Codex) before you step away, so kid mode is on.
 - Read `PROGRESS.md` together afterwards: what they built, what was blocked,
   and anything worth a chat.
 

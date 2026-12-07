@@ -2,7 +2,7 @@
 
 ## Setup
 
-Start a kid session **in learn mode** (`/kid-coder:kid-start learn`, or choose
+Start a kid session **in learn mode** (kid-start learn, or choose
 learn when asked). Parent: "Her nickname is Juno, she's done a bit of Scratch." Juno wants a
 guessing game; milestone 1 (print a welcome message) is done.
 

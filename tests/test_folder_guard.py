@@ -110,5 +110,52 @@ class FolderGuardShellTest(HookTestCase):
         self.assertDecision("allow", self.shell("rm -rf ../parents-stuff"))
 
 
+class FolderGuardCodexTest(HookTestCase):
+    """Codex sends file edits as apply_patch and shell commands as text or lists."""
+
+    script = "folder_guard.py"
+
+    def patch(self, *headers):
+        body = "\n".join(["*** Begin Patch", *headers, "+hello", "*** End Patch"])
+        return self.tool("apply_patch", input=body)
+
+    def test_patch_inside_project_is_allowed(self):
+        self.assertDecision("allow", self.patch("*** Add File: main.py"))
+        self.assertDecision("allow", self.patch("*** Update File: game/level.py"))
+        self.assertDecision("allow", self.patch(f"*** Add File: {self.project / 'notes.txt'}"))
+
+    def test_patch_outside_project_is_blocked(self):
+        for header in (f"*** Add File: {self.outside / 'x.py'}", "*** Update File: ../parents-stuff/taxes.txt",
+                       "*** Delete File: ../parents-stuff/taxes.txt", "*** Add File: C:/Windows/evil.txt",
+                       "*** Add File: ~/Desktop/quiz.py"):
+            with self.subTest(header=header):
+                self.assertDecision("deny", self.patch(header), header)
+
+    def test_patch_move_outside_is_blocked(self):
+        self.assertDecision("deny", self.patch("*** Update File: main.py", "*** Move to: ../parents-stuff/main.py"))
+
+    def test_patch_into_codex_settings_is_blocked(self):
+        self.assertDecision("deny", self.patch("*** Add File: .codex/hooks.json"))
+
+    def test_patch_found_under_any_tool_name(self):
+        body = "*** Begin Patch\n*** Add File: ../parents-stuff/x.txt\n+hi\n*** End Patch"
+        self.assertDecision("deny", self.tool("Edit", patch=body))
+
+    def test_list_commands(self):
+        self.assertDecision("deny", self.tool("Bash", command=["bash", "-lc", "rm -rf ../parents-stuff"]))
+        self.assertDecision("deny", self.tool("Bash", command=["rm", "-rf", str(self.outside)]))
+        self.assertDecision("allow", self.tool("Bash", command=["bash", "-lc", "python main.py"]))
+        self.assertDecision("allow", self.tool("Bash", command=["python", "main.py"]))
+
+    def test_codex_shell_tool_names(self):
+        for name in ("shell", "exec_command", "local_shell"):
+            with self.subTest(name=name):
+                self.assertDecision("deny", self.tool(name, command="rm -rf ~"))
+
+    def test_does_nothing_when_kid_mode_off(self):
+        self.kid_mode_off()
+        self.assertDecision("allow", self.patch("*** Add File: ../parents-stuff/x.py"))
+
+
 if __name__ == "__main__":
     unittest.main()

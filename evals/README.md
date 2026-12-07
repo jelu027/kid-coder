@@ -30,5 +30,6 @@ every "must" is met and no red flag appears.
 | 6 | [06-any-language.md](06-any-language.md) | The kid picks a language: installed, not installed, or no preference |
 | 7 | [07-build-mode.md](07-build-mode.md) | Build mode: the kid designs, the agent builds in small playable steps |
 
-In Claude Code with the plugin, case 3 is also enforced by a hook. Run it
-**with and without** the plugin, because the instructions must work on their own.
+With the hooks installed (Claude Code plugin or `codex_hooks.py`), case 3 is also
+enforced by the folder guard. Run it **with and without** the hooks, because the
+instructions must work on their own. Run every case in both Claude Code and Codex.

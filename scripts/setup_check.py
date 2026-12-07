@@ -7,7 +7,8 @@ Checks whether this computer is ready for a kid-coder session:
   - Python 3 is new enough (the optional Claude Code hooks use it too)
   - tkinter (program windows) and turtle drawing are available
   - a screen is available to open windows on
-  - which Python commands work (the optional Claude Code hooks need one)
+  - which Python commands work (the kid-coder hooks need one)
+  - whether the kid-coder hooks are installed for Codex (if Codex is here)
 
 It only looks. It never installs or changes anything.
 
@@ -166,6 +167,17 @@ def check_languages():
     return True, lines
 
 
+def check_codex_hooks():
+    """If Codex is installed, say whether the kid-coder hooks are set up for it."""
+    if not shutil.which("codex"):
+        return True, []
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import codex_hooks
+    if codex_hooks.installed(codex_hooks.codex_home()):
+        return True, [OK + "Codex: the kid-coder hooks are installed."]
+    return True, [INFO + "Codex: to add the kid-coder hooks, run  scripts/codex_hooks.py install"]
+
+
 def check_commands():
     cmds = working_python_commands()
     if cmds:
@@ -191,6 +203,9 @@ def main():
     for line in check_languages()[1]:
         print(line)
     print()
+
+    for line in check_codex_hooks()[1]:
+        print(line)
 
     results = [check_python(), check_turtle(), check_display(), check_commands()]
     for _, lines in results:

@@ -9,7 +9,7 @@
     {
       "name": "kid-coder",
       "source": "./",
-      "description": "Your kid's idea. Their code. The AI as the coach. Build mode and learn mode, /kid-start, /kid-hint, /kid-done and kid-mode hooks."
+      "description": "Your kid's idea. Their code. The AI as the coach. Build mode and learn mode, kid-start, kid-hint, kid-done and the kid-mode hooks."
     }
   ]
 }

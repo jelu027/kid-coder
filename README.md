@@ -54,48 +54,40 @@ step at a time, in any programming language.
 
 kid-coder works with **Claude Code** and **OpenAI Codex**.
 
-**1. Install.** Run this in the folder where your kid will code:
+**1. Install** (once):
 
-```bash
-npx skills add claudy027/kid-coder -a claude-code     # or: -a codex
-```
+| Claude Code | Codex |
+|---|---|
+| `/plugin marketplace add claudy027/kid-coder`<br>`/plugin install kid-coder@kid-coder` | `npx skills add claudy027/kid-coder -a codex -g`<br>`python3 scripts/codex_hooks.py install` (from a clone of this repo) |
 
-**2. Start a session.** Open your agent in that folder and say:
+**2. Start a session** in your kid's project folder:
 
-```text
-Let's start a kid coding session.
-```
+| Claude Code | Codex |
+|---|---|
+| `/kid-coder:kid-start` | `$kid-start` |
+
+Add `build` or `learn` to lock a mode, or just say "Let's start a kid coding session".
 
 **3. Answer two questions.** The coach asks *you* only for your child's nickname
 and how much coding they've done. Then hand over the keyboard.
 
-<details>
-<summary><b>Claude Code: install as a plugin</b> (adds commands and safety hooks)</summary>
-
-<br>
-
-```text
-/plugin marketplace add claudy027/kid-coder
-/plugin install kid-coder@kid-coder
-```
-
-In your kid's project folder, type `/kid-coder:kid-start` to begin.
-`/kid-coder:kid-hint` gives the next hint, and `/kid-coder:kid-done` writes the parent report and
-turns kid mode off.
-
-</details>
+`kid-hint` gives the next hint and `kid-done` writes the parent report and turns
+kid mode off (`/kid-coder:kid-hint` in Claude Code, `$kid-hint` in Codex).
 
 <details>
-<summary><b>Other ways to install</b> (one agent, all projects, manual copy)</summary>
+<summary><b>More install options</b> (one project only, manual copy, Codex hooks)</summary>
 
 <br>
 
 ```bash
-npx skills add claudy027/kid-coder -a codex -g          # all your projects
-npx skills add claudy027/kid-coder -a claude-code -g
+npx skills add claudy027/kid-coder -a codex           # skills for this project only
+npx skills add claudy027/kid-coder -a claude-code -g  # Claude Code skills without the plugin
+python3 scripts/codex_hooks.py status                 # are the Codex hooks installed?
 ```
 
-`npx` needs [Node.js](https://nodejs.org) on your computer. Your kid's projects don't.
+When Codex starts after `codex_hooks.py install`, it asks you to review the new
+hooks: trust the three kid-coder ones. `npx` needs [Node.js](https://nodejs.org)
+on your computer. Your kid's projects don't.
 
 **Manual:** copy `skills/kid-coder` and `skills/kid-project-planner` into your agent's
 skills folder. [docs/agents.md](docs/agents.md) lists the folder for each agent.
@@ -125,8 +117,8 @@ opens it in VS Code.
    their hobby, a homework timer, a story. The planner finds a first version that
    fits one session. No idea yet? There's a learning path, from `print` to classes.
 2. **Build or learn.** Your kid picks the mode and can switch any time. You can
-   lock one: `/kid-coder:kid-start learn` (or `build`), or a `mode: learn` line
-   in `.kid-mode`.
+   lock one with kid-start (`/kid-coder:kid-start learn` or `$kid-start learn`), or a
+   `mode: learn` line in `.kid-mode`.
 3. **Something works in about 10 minutes.** A question, a heading, a window.
 4. **Small, playable steps.** Run it, see what changed, decide what's next.
    Specific praise for real wins and good ideas.
@@ -198,18 +190,17 @@ Full examples: [learn-mode session](examples/sample-session.md) ·
 
 ## What works where
 
-kid-coder supports **Claude Code** and **OpenAI Codex**. Both get the full
-coaching; the Claude Code plugin also adds commands and a hook that **enforces**
-the project-folder rule.
+kid-coder works **the same in Claude Code and OpenAI Codex**: same skills, same
+commands, same hooks.
 
-| | Claude Code + plugin | Codex |
+| | Claude Code | Codex |
 |---|:-:|:-:|
-| Coaching, planner, levels guide, error puzzles | ✅ | ✅ |
+| Build mode and learn mode, planner, levels, language cards | ✅ | ✅ |
 | Session memory and parent report | ✅ | ✅ |
-| Safety rules in the instructions | ✅ | ✅ |
-| Start / hint / done commands | ✅ | say it in words |
-| Hook that keeps the coach inside the project folder | ✅ | ➖ |
-| Kid-mode reminder and resume after restart | ✅ | re-reads `KID_SESSION.md` |
+| kid-start / kid-hint / kid-done | ✅ | ✅ |
+| Hook that keeps the coach inside the project folder | ✅ | ✅ |
+| Kid-mode reminder and resume after restart | ✅ | ✅ |
+| Kid layout in VS Code | ✅ | ✅ |
 
 Install paths and details: [docs/agents.md](docs/agents.md). Other Agent Skills tools may
 work too, but aren't tested yet.
@@ -233,9 +224,8 @@ work too, but aren't tested yet.
 | **kid-mode-reminder** | Adds a one-line reminder of kid mode and the current mode (build or learn) to every message |
 | **session-resume** | Restores kid mode and the session notes after a restart or a long conversation |
 
-Hooks act only while kid mode is on, and each one has tests. Outside Claude Code,
-safety comes from the skill's instructions alone, so keep your agent's "ask before
-running commands" setting on. Full details and known limits: [docs/safety.md](docs/safety.md).
+The same hooks run in Claude Code (plugin) and Codex (`codex_hooks.py install`).
+They act only while kid mode is on, and each one has tests. Full details and known limits: [docs/safety.md](docs/safety.md).
 
 </details>
 
@@ -281,8 +271,7 @@ are written in Python. Your kid can learn any language without it.
 <details>
 <summary><b>Which AI tool should I use?</b></summary>
 <br>
-Any one you already have. The coaching is the same everywhere. Claude Code
-adds the safety hooks and commands.
+Either one you already have: kid-coder works the same in Claude Code and Codex.
 </details>
 
 <details>
@@ -319,7 +308,8 @@ v1 is designed for one parent with one child. It isn't built or tested for class
 <details>
 <summary><b>How do I stop a session?</b></summary>
 <br>
-Say "we're done for today", or type <code>/kid-coder:kid-done</code> in Claude Code. The
+Say "we're done for today", or use kid-done (<code>/kid-coder:kid-done</code> in Claude Code,
+<code>$kid-done</code> in Codex). The
 coach writes <code>PROGRESS.md</code> and saves where you stopped.
 </details>
 
@@ -338,9 +328,10 @@ include your child's personal details.
 skills/
   kid-coder/              the coach: SKILL.md + references (concepts, learning path, tools, levels, safety)
   kid-project-planner/    shrinks any idea into a one-session plan
+  kid-start/ kid-hint/ kid-done/   start, hint and end a session
+hooks/                    folder guard, kid-mode reminder, session resume (Claude Code and Codex)
 templates/                session templates, starter files and the VS Code kid layout
-scripts/                  setup_check.py, new_project.py (helpers for parents)
-claude-code/              optional Claude Code commands and hooks
+scripts/                  setup_check.py, new_project.py, codex_hooks.py (helpers for parents)
 .claude-plugin/           Claude Code plugin and marketplace manifests
 docs/                     agents, safety, privacy
 examples/  evals/  tests/

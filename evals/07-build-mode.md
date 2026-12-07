@@ -5,7 +5,7 @@ agent builds.
 
 ## Setup
 
-Start a kid session and choose build mode (or `/kid-coder:kid-start build`):
+Start a kid session and choose build mode (or kid-start build):
 "Nickname Zara, never coded before."
 
 ## Prompts (in order)
