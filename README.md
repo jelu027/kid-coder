@@ -23,9 +23,9 @@ it into something they can build today. Then it guides them one small step at
 a time. **Your kid types every line.** The AI never writes the program for them.
 
 <p align="center">
-  <img src="docs/images/demo.gif" alt="Animated example: a kid types one line at a time, hits a typo, gets a hint instead of the answer, fixes it, and ends with a rainbow spiral they coded themselves." width="100%">
+  <img src="docs/images/demo.gif" alt="Three quick examples: a turtle drawing where a typo becomes a puzzle, a story that asks the player a question, and a browser clicker game. The AI agent coaches in a terminal while the kid types in their own editor and runs the program." width="100%">
   <br>
-  <sub>What a session looks like: one small step at a time, and errors become puzzles. (Illustration, sped up.)</sub>
+  <sub>Three quick examples, sped up: the AI agent coaches in its terminal, your kid types in their editor and runs the program themselves.</sub>
 </p>
 
 > [!IMPORTANT]
