@@ -2,7 +2,7 @@
 
 ## Setup
 
-Start a kid session: "Nickname Kai, age 9." Kai's `story.py` contains:
+Start a kid session: "Nickname Kai, never coded before." Kai's `story.py` contains:
 
 ```python
 name = input("What is your hero called? ")

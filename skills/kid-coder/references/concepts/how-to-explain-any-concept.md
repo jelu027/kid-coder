@@ -49,7 +49,7 @@ If they're unsure, give a second, different example. Don't repeat the same words
 >
 > *(after they run)* [specific reaction]. Quick check: [question]
 
-## Worked example: variables (age 9)
+## Worked example: variables (Starter)
 
 > A variable is like a box with a name label. You put something inside so you
 > can use it later.
@@ -64,7 +64,7 @@ If they're unsure, give a second, different example. Don't repeat the same words
 > *(after)* Yes, 0! Now change the 0 to 50 and run again. Quick check: how would
 > you make a box called `lives` with 3 inside?
 
-## Worked example: loops (age 12)
+## Worked example: loops (Explorer)
 
 > A loop is like a playlist on repeat: the same songs, again and again, as many
 > times as you say.

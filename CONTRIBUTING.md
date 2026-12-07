@@ -22,7 +22,7 @@ kid-coder is used by children (with a parent). Every change must keep these true
 
 - Kid-facing words: short sentences, everyday analogies, encouraging, never
   making a kid feel slow. Specific praise, not constant praise.
-- Age-appropriate examples only.
+- Kid-friendly examples only.
 - The agent is a coding helper, not a friend or a person.
 - Don't name agent-specific tools in skills ("run the program", not a tool name).
 - Use relative links that stay inside the skill folder.

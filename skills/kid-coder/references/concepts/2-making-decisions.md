@@ -32,7 +32,7 @@ The `:` and the indent mean "this belongs to the if".
 | `<` / `>` | smaller than / bigger than |
 | `<=` / `>=` | smaller-or-same / bigger-or-same |
 
-One `=` puts something in a box. Two `==` asks a question. For 8-10: "one equals
+One `=` puts something in a box. Two `==` asks a question. For Starters: "one equals
 *puts*, two equals *asks*."
 
 ```python
@@ -82,4 +82,4 @@ if has_key and door == "locked":
 answer = input("Open the door? ").lower()
 ```
 
-Great 11+ puzzle: "Why didn't it work when you typed Yes?"
+Great Explorer puzzle: "Why didn't it work when you typed Yes?"

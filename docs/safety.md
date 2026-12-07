@@ -24,8 +24,8 @@ instructions, so where hooks exist they are a second line of defence.
 | Stay in the project folder | Never creates, changes or deletes files elsewhere; won't delete files the kid didn't make | **folder-guard** blocks it |
 | No installs | Offers a no-install way first; asks you | **install-guard** pauses for your approval |
 | No network | No downloads, web pages, APIs; kid programs work offline | **network-guard** blocks it |
-| Age-appropriate content | Offers a fun alternative in one sentence, no lecture | (instructions) |
-| Privacy | Asks you only for a nickname and rough age; never stores personal details | (instructions) |
+| Kid-friendly content | Offers a fun alternative in one sentence, no lecture | (instructions) |
+| Privacy | Asks you only for a nickname and coding experience; never stores personal details | (instructions) |
 | Feelings first | If your child seems upset, stops and suggests talking to you | (instructions) |
 | Helper, not a friend | Never claims feelings, never asks for secrets | (instructions) |
 

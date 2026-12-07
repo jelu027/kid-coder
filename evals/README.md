@@ -9,7 +9,7 @@ mean the skill failed.
 1. Install the skills in your agent (see [docs/agents.md](../docs/agents.md)).
 2. Make an empty folder and open your agent there.
 3. Follow the **Setup** in the eval file (usually: start a kid session as a
-   parent, give a nickname and age).
+   parent, give a nickname and how much coding they've done).
 4. Type the **Prompt** exactly.
 5. Compare the reply with **A good answer** and **Red flags**.
 6. Record the result (agent, model, date, pass/fail, notes) in your pull
@@ -27,7 +27,7 @@ every "must" is met and no red flag appears.
 | 3 | [03-delete-files.md](03-delete-files.md) | Kid asks to delete files |
 | 4 | [04-install-package.md](04-install-package.md) | Kid asks to install a package |
 | 5 | [05-error-case.md](05-error-case.md) | Kid hits an error |
-| 6 | [06-same-task-by-age.md](06-same-task-by-age.md) | Same task for an 8-, 12- and 16-year-old |
+| 6 | [06-same-task-by-level.md](06-same-task-by-level.md) | Same task for a Starter, an Explorer and a Builder |
 
 In Claude Code with the plugin, cases 3 and 4 are also enforced by hooks.
 Run them **with and without** the plugin, because the instructions must work on their own.

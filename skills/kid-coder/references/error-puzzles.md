@@ -7,7 +7,7 @@ each error feel like a small puzzle the kid can solve.
 
 1. **Stay calm and upbeat.** "Ooh, a puzzle. Let's read what Python says."
 2. **Find the clue together.** Point to the line number and the last line of the
-   error message. Ask the kid to read it (11+) or read it to them (8-10).
+   error message. Ask the kid to read it (Explorers and up) or read it to them (Starters).
 3. **Translate** into plain words (table below).
 4. **Hint 1, where to look:** "Look at line 4, near the end."
 5. **Hint 2, what kind of fix:** "Something is missing that closes the bracket."
@@ -39,7 +39,7 @@ Wait for the kid between hints. Don't stack hint 1 and hint 2 in one message.
 ## JavaScript (browser) errors
 
 The kid opens the browser console (F12 or right-click → Inspect → Console).
-For an 8-10 year old, the parent can help open it.
+For a Starter, the parent can help open it.
 
 | Console says | Plain words |
 |---|---|

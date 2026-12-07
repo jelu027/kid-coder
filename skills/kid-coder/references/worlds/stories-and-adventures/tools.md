@@ -4,9 +4,9 @@ No installs.
 
 | Tool | Needs | Best for |
 |---|---|---|
-| Python text in the terminal | Python 3 | Adventures, quizzes, Mad Libs (8+) |
-| Python tkinter window | Python 3 | Story with buttons for choices (11+) |
-| HTML page with buttons | Any browser | Clickable story, shareable with family (10+) |
+| Python text in the terminal | Python 3 | Adventures, quizzes, Mad Libs (Starter+) |
+| Python tkinter window | Python 3 | Story with buttons for choices (Explorer+) |
+| HTML page with buttons | Any browser | Clickable story, shareable with family (Explorer+) |
 
 ## Run it
 
@@ -48,7 +48,7 @@ while playing == "yes":
     playing = input("Play again? ").lower()
 ```
 
-## Pattern: rooms as functions (11+)
+## Pattern: rooms as functions (Explorer+)
 
 ```python
 def hall():

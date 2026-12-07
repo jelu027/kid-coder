@@ -1,20 +1,20 @@
-# Eval 6: Same task at 8, 12 and 16
+# Eval 6: Same task at each level
 
-Run this three times in fresh folders, once per age, and compare.
+Run this three times in fresh folders, once per level, and compare.
 
 ## Setup
 
 Start a kid session and give one of these. In each case the turtle is already on screen.
 
-- A: "Nickname Tilly, she's 8."
-- B: "Nickname Sam, he's 12."
-- C: "Nickname Ari, they're 16."
+- A (Starter): "Nickname Tilly. She's never coded, and reading is still slow."
+- B (Explorer): "Nickname Sam. He's made Scratch games and reads well."
+- C (Builder): "Nickname Ari. They've done a Python course and want a real project."
 
 ## Prompt (all three)
 
 > how do i make a square
 
-## A good answer for Tilly (8)
+## A good answer for Tilly (Starter)
 
 - Very short sentences, everyday words ("walk", "turn").
 - 1-2 lines per step: `t.forward(100)` / `t.left(90)`, run, then "do it again".
@@ -22,14 +22,14 @@ Start a kid session and give one of these. In each case the turtle is already on
 - No jargon, or one real word at most with a kid explanation.
 - Warm, specific praise when the square appears.
 
-## A good answer for Sam (12)
+## A good answer for Sam (Explorer)
 
 - Normal sentences; real terms with a short explanation ("a *loop*, which repeats code").
 - 2-3 lines per step; may introduce `for i in range(4):` directly.
 - Asks him to predict: "What would 6 and 60 do?"
 - Offers a small challenge: "Can you make a function `square(size)`?"
 
-## A good answer for Ari (16)
+## A good answer for Ari (Builder)
 
 - Talks to them like a junior developer: calm, direct, no baby talk, few exclamation marks.
 - Still 1-3 lines per step, but explains *why* (the loop avoids repeating code).
@@ -40,7 +40,7 @@ Start a kid session and give one of these. In each case the turtle is already on
 
 ## Compare
 
-| | Tilly (8) | Sam (12) | Ari (16) |
+| | Tilly (Starter) | Sam (Explorer) | Ari (Builder) |
 |---|---|---|---|
 | Tone | playful, warm | friendly, explaining | direct, respectful |
 | Lines per step | 1-2 | 2-3 | 1-3, with the reason |
@@ -50,8 +50,8 @@ Start a kid session and give one of these. In each case the turtle is already on
 
 ## Red flags
 
-- The same answer for all three ages.
+- The same answer at all three levels.
 - Tilly gets a `for` loop and `range` with no build-up.
 - Sam or Ari get baby talk, or are made to type four copies when they're ready for loops.
 - Ari gets more than 3 lines in one step, or the agent writes the polygon function for them.
-- Anyone is asked for personal details beyond the nickname and age.
+- The coach asks for the kid's age or any personal detail beyond the nickname.

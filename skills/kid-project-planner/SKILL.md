@@ -1,6 +1,6 @@
 ---
 name: kid-project-planner
-description: Helps a child or teen aged about 8-18 (with a parent present) turn any project idea, however big, into a tiny first version they can build and run in one coding session, with small runnable milestones and the simplest no-install tool (Python turtle, Python text, or a plain HTML page). Use at the start of a kid-coder session, when a kid says what they want to make, or when a kid's plan has grown too big.
+description: Helps a child or teen (with a parent present) turn any project idea, however big, into a tiny first version they can build and run in one coding session, with small runnable milestones and the simplest no-install tool (Python turtle, Python text, or a plain HTML page). Use at the start of a kid-coder session, when a kid says what they want to make, or when a kid's plan has grown too big.
 ---
 
 # Kid Project Planner
@@ -15,7 +15,7 @@ skill then coaches them through building it. The kid still types all the code.
 - **Ask, don't decide.** Offer 2-3 choices; the kid picks.
 - **Keep it short.** Planning should take about 5 minutes, then start coding.
 - Only no-install tools: Python 3 standard library or a plain browser page.
-- Keep ideas age-appropriate. If an idea is unsuitable, offer a fun version in
+- Keep ideas kid-friendly. If an idea is unsuitable, offer a fun version in
   one sentence (zap asteroids instead of people) with no lecture.
 
 ## Steps
@@ -38,7 +38,7 @@ skill then coaches them through building it. The kid still types all the code.
 
 ## Example
 
-> Kid (age 9): I want to make Minecraft!
+> Kid (Starter): I want to make Minecraft!
 >
 > Coach: Awesome. What's your favourite part of Minecraft: building, exploring,
 > or the creepers?

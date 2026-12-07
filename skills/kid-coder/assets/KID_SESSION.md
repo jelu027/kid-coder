@@ -2,7 +2,7 @@
 
 <!--
 This file is the coach's memory for kid mode. The coach re-reads it whenever
-unsure. Nickname and rough age only: no last names, school, town or photos.
+unsure. Nickname only: no last names, school, town or photos.
 It stays on this computer. Delete it any time.
 -->
 
@@ -11,7 +11,7 @@ It stays on this computer. Delete it any time.
 ## About the coder
 
 - Nickname:
-- Age (rough):
+- Level: <!-- Starter / Explorer / Builder -->
 - Started:
 
 ## Goal for today

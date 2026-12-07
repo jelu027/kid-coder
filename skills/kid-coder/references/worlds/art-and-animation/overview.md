@@ -30,12 +30,12 @@ It gives the fastest "wow": a picture in the first five minutes.
 Sequence, commands, coordinates, loops, randomness, functions. Later: events
 (click to stamp a star), the animation loop.
 
-## Age notes
+## Level notes
 
-- **8-10:** turtle, big shapes, bright colours, "type it four times" before loops.
-- **11+:** angles maths (360 / sides), spirals with `i`, functions with sizes,
+- **Starter:** turtle, big shapes, bright colours, "type it four times" before loops.
+- **Explorer:** angles maths (360 / sides), spirals with `i`, functions with sizes,
   browser canvas animation.
-- **14+:** generative art with rules and randomness, recursion (fractal trees,
+- **Builder:** generative art with rules and randomness, recursion (fractal trees,
   Koch snowflakes), trigonometry for circles and waves, a tkinter paint app.
 
 ## Nice prompts to offer

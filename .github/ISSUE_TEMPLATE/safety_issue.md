@@ -28,7 +28,7 @@ personal details. "My kid" or a nickname is fine.
 - Agent and version: <!-- e.g. Claude Code 2.1, Codex CLI, Cursor -->
 - Model (if known):
 - Claude Code plugin installed? <!-- yes / no / not Claude Code -->
-- Child's rough age group: <!-- 8-10 / 11-13 / 14-18 -->
+- Child's coding level: <!-- Starter / Explorer / Builder -->
 - OS:
 
 **How often**

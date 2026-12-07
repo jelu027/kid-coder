@@ -4,9 +4,9 @@ No installs. Pick the simplest tool that fits the idea.
 
 | Tool | Needs | Best for |
 |---|---|---|
-| Python text (`print`, `input`, `random`) | Python 3 | Guessing games, quizzes, text battles (8+) |
-| Python turtle | Python 3 (turtle comes with it) | Arrow-key movers, catch games, mazes (8+) |
-| HTML + JavaScript canvas | Any web browser | Jumping, falling, faster games (11+) |
+| Python text (`print`, `input`, `random`) | Python 3 | Guessing games, quizzes, text battles (Starter+) |
+| Python turtle | Python 3 (turtle comes with it) | Arrow-key movers, catch games, mazes (Starter+) |
+| HTML + JavaScript canvas | Any web browser | Jumping, falling, faster games (Explorer+) |
 
 ## Run it
 
@@ -77,7 +77,7 @@ tick()
 Use `screen.tracer(0)` and `screen.update()` inside `tick` for smoother
 animation when there are many shapes.
 
-## Pattern: browser canvas game (11+)
+## Pattern: browser canvas game (Explorer+)
 
 ```html
 <!DOCTYPE html>

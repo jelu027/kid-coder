@@ -15,7 +15,7 @@ If it's a mix, pick the world of the **fun core** (see scoping.md).
 
 ## Step 2: pick the simplest tool
 
-| World | Age 8-10 | Age 11-13 | Age 14-18 |
+| World | Starter | Explorer | Builder |
 |---|---|---|---|
 | Games | Python turtle with arrow keys, or a Python text game | Turtle with a game loop, or HTML/JS canvas | Turtle or canvas with classes, several files, a high-score file |
 | Art and animation | Python turtle | Turtle, or HTML/JS canvas for animation | Generative or recursive turtle art, canvas animation, a tkinter paint app |
@@ -28,8 +28,8 @@ If it's a mix, pick the world of the **fun core** (see scoping.md).
 - **Wants to share with family/friends?** HTML page: they can open it anywhere.
 - **Slow typist?** Python turtle or text: fewer brackets and symbols than HTML/JS.
 - **Has used Scratch before?** Turtle feels familiar (move, turn, repeat).
-- **Wants buttons and windows?** For 11+, tkinter or HTML.
-- **Wants something useful, not a game (14+)?** A tkinter tool: a timer, a
+- **Wants buttons and windows?** For Explorers and Builders, tkinter or HTML.
+- **Wants something useful, not a game (Builders)?** A tkinter tool: a timer, a
   flashcard app, a budget tracker that saves to a file in the project folder.
 
 ## Not in v1

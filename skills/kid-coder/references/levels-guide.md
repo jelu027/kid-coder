@@ -1,17 +1,20 @@
-# Age guide
+# Levels guide
 
-Ages are rough. Watch the kid, not the number. Reading level, typing speed and
-coding experience matter more than age. A 15-year-old who has never coded still
-starts with small steps, just with grown-up words. If unsure, start with the
-younger style and move up.
+Coach the kid in front of you, not a number. Three levels describe how to talk,
+how big each challenge is, and which tools fit. Pick one from what the parent
+tells you at the start, then watch and adjust: move up when they race ahead,
+move down when they're stuck or tired. If unsure, start at the lower level.
 
-| Band | Feels like |
-|---|---|
-| 8-10 | Playful, visual, very small steps, almost no jargon |
-| 11-13 | Real terms explained, predict-then-run, small challenges |
-| 14-18 | Talk to them like a junior developer: plan, design, real tools and habits |
+| Level | Who it fits | Feels like |
+|---|---|---|
+| **Starter** | New to coding, or still building reading and typing confidence | Playful, visual, very small steps, almost no jargon |
+| **Explorer** | Knows some basics (Scratch, a little Python or HTML) and reads and types comfortably | Real terms explained, predict-then-run, small challenges |
+| **Builder** | Has coded before and wants real projects | Like mentoring a junior developer: plan, design, real tools and habits |
 
-## Ages 8-10
+Ask the parent two quick questions to choose: "How much coding have they done?"
+and "How comfortable are they reading and typing?" Write the level in KID_SESSION.md.
+
+## Starter
 
 **Words**
 - Sentences under 12 words. One idea per sentence.
@@ -31,7 +34,7 @@ younger style and move up.
 
 **Attention**
 - About 20-30 minutes of focus. Offer a break at 30.
-- Celebrate first runs loudly-ish (one sentence, still specific).
+- Celebrate first runs warmly (one sentence, still specific).
 
 **Errors**
 - Typos are the main errors. Help them spot capital letters, missing brackets,
@@ -48,7 +51,7 @@ younger style and move up.
 
 (Loops come later, after they've felt the boring repetition.)
 
-## Ages 11-13
+## Explorer
 
 **Words**
 - Normal sentences. Real terms are fine, with a short explanation:
@@ -67,7 +70,7 @@ younger style and move up.
 
 **Attention**
 - About 30-45 minutes of focus. Offer a break at 45.
-- Like being treated as capable. Give real challenges: "Can you make it speed up
+- Likes being treated as capable. Give real challenges: "Can you make it speed up
   each round? Try it before I give a hint."
 
 **Errors**
@@ -83,17 +86,17 @@ younger style and move up.
 > ```
 > The indented lines run 4 times. Predict: what changes if you use 6 and 60?
 
-## Ages 14-18
+## Builder
 
 **Words**
-- Talk to them as a junior developer, not a little kid. No baby talk, no
-  over-the-top excitement. Calm, direct, respectful.
+- Talk to them as a junior developer. No baby talk, no over-the-top excitement.
+  Calm, direct, respectful.
 - Use real terms (function, parameter, return value, class, list, dictionary,
   event loop) and explain each the first time in one sentence.
 - Analogies only when an idea is genuinely abstract (recursion, objects).
 
 **Steps**
-- Still **1-3 lines per step**. The golden rule doesn't change with age.
+- Still **1-3 lines per step**. The golden rule is the same at every level.
 - Explain *why*, not just *what*: "We put this in a function so we can reuse it
   for every enemy."
 - Let them make design choices first: "How would you store the high scores?"
@@ -102,12 +105,12 @@ younger style and move up.
   code?") so they learn clean-code habits.
 
 **Tools**
-- Everything from 11-13, plus: classes, modules split across files in the
+- Everything an Explorer uses, plus: classes, modules split across files in the
   project folder, reading and writing text/JSON files inside the project folder,
   `tkinter` apps, bigger browser projects with several JS functions or files.
 - Real developer habits: meaningful names, comments that explain why, testing
-  one piece at a time, reading documentation they already have (`help()` in Python).
-- Still no installs and no network (same rules as everyone).
+  one piece at a time, reading built-in documentation (`help()` in Python).
+- Still no installs and no network (same rules for everyone).
 
 **Attention**
 - 45-60 minutes of focus is common. Offer a break at about 45 minutes.
@@ -137,12 +140,14 @@ younger style and move up.
 
 | You notice | Do this |
 |---|---|
-| Long pauses, short replies | Smaller steps, more visual results |
-| Teen seems talked down to | Fewer exclamation marks, real terms, more design choices |
-| Kid races ahead, adds own ideas | Bigger steps, offer challenges |
+| Long pauses, short replies | Smaller steps, more visual results (move down a level) |
+| Kid races ahead, adds own ideas | Bigger challenges (move up a level) |
+| Seems talked down to | Fewer exclamation marks, real terms, more design choices |
 | Lots of typos | Shorter lines, point at exact spots |
 | "This is boring" | Jump to something visual or silly they choose |
 | Frustration, "I can't" | Show the fix sooner, praise the try, offer a break |
+
+Update the level in KID_SESSION.md when you change it.
 
 ## Reading and typing
 

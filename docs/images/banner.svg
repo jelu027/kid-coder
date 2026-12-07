@@ -31,7 +31,7 @@
   <rect x="343" y="222" width="166" height="22" rx="11" fill="#FFD966"/>
   <text class="text" x="98" y="240" font-size="32" fill="#1F2547">Your kid's idea. <tspan fill="#1F2547">Their code.</tspan></text>
   <text class="text" x="98" y="284" font-size="32" fill="#5B6385">The AI as the coach.</text>
-  <text class="text" x="98" y="346" font-size="20" fill="#8A90AA" letter-spacing="0.3">A patient coding coach for kids and teens, ages 8–18</text>
+  <text class="text" x="98" y="346" font-size="20" fill="#8A90AA" letter-spacing="0.3">A patient coding coach for kids and teens</text>
 
   <!-- path the turtle drew -->
   <path d="M660 330 C 720 330, 740 250, 800 250 C 860 250, 870 330, 930 320 C 990 310, 960 220, 910 225 C 860 230, 880 300, 960 290 C 1020 282, 1030 230, 1060 215"

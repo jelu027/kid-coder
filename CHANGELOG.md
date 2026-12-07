@@ -7,10 +7,14 @@ All notable changes to kid-coder are listed here. The format follows
 ## [Unreleased]
 
 ### Changed
-- Age range widened from 8-13 to 8-18. The age guide, tool picker, scoping,
-  idea starters, milestones and world guides gain a 14-18 band (junior-developer
-  style: design choices, classes, files, clean-code habits). Content rules now
-  scale with age while keeping the same hard limits.
+- Coaching now adapts to three experience levels (Starter, Explorer, Builder)
+  instead of age. The coach asks the parent how much coding the kid has done,
+  never their age, and adjusts as it goes. `references/age-guide.md` is now
+  `references/levels-guide.md`.
+- Added the Builder level (junior-developer style: design choices, classes,
+  files, clean-code habits) across the tool picker, scoping, idea starters,
+  milestones and world guides.
+- Content rules apply the same hard limits for everyone.
 
 ## [0.1.0] - 2026-12-06
 
@@ -18,10 +22,10 @@ First release.
 
 ### Added
 - `kid-coder` skill: golden rule (kid types, 1-3 line steps, run often, specific
-  praise), parent-only session start (nickname and rough age), `KID_SESSION.md`
+  praise), parent-only session start (nickname only), `KID_SESSION.md`
   session memory, errors as puzzles (two hints, then show the fix), pacing,
   safety rules, and the `PROGRESS.md` parent report.
-- References: coaching style, age guide (8-10 and 11-13), error puzzles, full
+- References: coaching style, a guide for adapting to the kid, error puzzles, full
   safety rules, concept guides (foundations, decisions, repeating, events,
   state, randomness, coordinates, debugging), and three worlds (games, art and
   animation, stories and adventures) using only Python 3 or a plain browser.

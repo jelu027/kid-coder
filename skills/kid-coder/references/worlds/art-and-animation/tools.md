@@ -4,9 +4,9 @@ No installs.
 
 | Tool | Needs | Best for |
 |---|---|---|
-| Python turtle | Python 3 | Shapes, patterns, spirals, stamps (8+) |
-| Python tkinter canvas | Python 3 | Pixel art grids, paint-by-click (11+) |
-| HTML + JavaScript canvas | Any browser | Animation, generative art (11+) |
+| Python turtle | Python 3 | Shapes, patterns, spirals, stamps (Starter+) |
+| Python tkinter canvas | Python 3 | Pixel art grids, paint-by-click (Explorer+) |
+| HTML + JavaScript canvas | Any browser | Animation, generative art (Explorer+) |
 
 ## Run it
 
@@ -38,7 +38,7 @@ for i in range(sides):
     t.left(360 / sides)
 ```
 
-Great 11+ discovery: "Why 360?"
+Great Explorer discovery: "Why 360?"
 
 ## Pattern: random confetti
 
@@ -87,7 +87,7 @@ tick()
 turtle.done()
 ```
 
-## Pattern: browser animation (11+)
+## Pattern: browser animation (Explorer+)
 
 ```html
 <canvas id="c" width="400" height="300"></canvas>

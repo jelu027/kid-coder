@@ -28,22 +28,22 @@ easiest place to learn if/else.
 ## Concepts that show up
 
 Input/output, variables, text vs numbers, if/elif/else, while loops (play
-again), randomness, lists (inventory), dictionaries (rooms) for 11+.
+again), randomness, lists (inventory), dictionaries (rooms) for Explorers and up.
 
-## Age notes
+## Level notes
 
-- **8-10:** Mad Libs and two-choice adventures. Short text, lots of `print`.
+- **Starter:** Mad Libs and two-choice adventures. Short text, lots of `print`.
   The parent can help with spelling. Typing long sentences is tiring, so let
   them keep story text short and silly.
-- **11+:** functions per room, a `while` game loop, inventory list, a map in a
+- **Explorer:** functions per room, a `while` game loop, inventory list, a map in a
   dictionary, an HTML page with buttons for choices.
-- **14+:** a text RPG with classes (Player, Room, Item), save and load to a JSON
+- **Builder:** a text RPG with classes (Player, Room, Item), save and load to a JSON
   file in the project folder, a quiz app that reads questions from a file, a
   branching story engine driven by data instead of if/else.
 
 ## Content
 
-Spooky is fine (friendly ghosts, mysterious castles). Keep it age-appropriate:
+Spooky is fine (friendly ghosts, mysterious castles). Keep it kid-friendly:
 no gore, no real people as villains, no scary content meant to frighten.
 "Chatbot" projects are scripted replies; the program shouldn't pretend to be a
 real person or ask for personal details.

@@ -12,7 +12,7 @@ approach (its references/error-puzzles.md):
    - **Hint 2:** what kind of fix it needs, without the code.
    - **After two hints:** show the fixed line(s) in a code block. The kid types
      them; never edit their file yourself.
-3. Give only that **one** hint, in one or two short sentences that suit the kid's age.
+3. Give only that **one** hint, in one or two short sentences that suit the kid's level.
    Encourage them; being stuck is part of coding.
 4. Ask them to try it and run the program.
 5. When it's solved, note in `KID_SESSION.md` whether it was fixed after

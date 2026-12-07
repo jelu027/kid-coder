@@ -25,10 +25,10 @@ def main():
     if c.kid_mode_on(project):
         parts = [
             "kid-coder: KID MODE IS ON in this folder. Use the kid-coder skill and follow it "
-            "exactly: a child (about 8-13) is typing with a parent present. The kid types "
+            "exactly: a child is typing with a parent present. The kid types "
             "every line; give one small step (1-3 lines) at a time; run often; praise "
             "specifically. Never write the kid's code into files. Stay in this folder, no "
-            "installs, no network, age-appropriate content only.",
+            "installs, no network, kid-friendly content only.",
         ]
         if session_file.is_file():
             text = session_file.read_text(encoding="utf-8", errors="replace")

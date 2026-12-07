@@ -1,6 +1,6 @@
 # Sample session (made up)
 
-A shortened example of a first session with a 9-year-old. Names are invented.
+A shortened example of a first session with a beginner. Names are invented.
 "Coach" is the AI agent with the kid-coder skill. Notes in *italics* explain
 what the coach is doing and why.
 
@@ -10,11 +10,11 @@ what the coach is doing and why.
 
 **Coach:** Hi! I'm a coding coach. Your child does all the typing, and I'll guide
 them one small step at a time. Two quick questions for you, the grown-up: what
-first name or nickname should I use, and roughly how old are they?
+first name or nickname should I use, and how much coding have they done before?
 
-**Parent:** Call her Pip. She's 9.
+**Parent:** Call her Pip. She's never coded before.
 
-*The coach asks the parent, not the child, and only for a nickname and age.*
+*The coach asks the parent, not the child, and only for a nickname and how much coding she's done.*
 
 **Coach:** Thanks! Hi Pip! What would you like to make today? Anything works:
 a game, a drawing, a story...

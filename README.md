@@ -17,8 +17,8 @@
   <a href="#faq">FAQ</a>
 </p>
 
-**kid-coder** turns your AI coding agent into a patient coding coach for kids
-and teens aged **8 to 18**. Your child says what they want to make, and the coach shrinks
+**kid-coder** turns your AI coding agent into a patient coding coach for **kids
+and teens**. Your child says what they want to make, and the coach shrinks
 it into something they can build today. Then it guides them one small step at
 a time. **Your kid types every line.** The AI never writes the program for them.
 
@@ -34,7 +34,7 @@ a time. **Your kid types every line.** The AI never writes the program for them.
 | **Step size** | 200 lines at once | 1–3 lines, then run it |
 | **When it breaks** | The AI quietly fixes it | A puzzle: two hints, then the fix (your kid still types it) |
 | **Big ideas** | "Build Minecraft" → an hour of code | "Build Minecraft" → a turtle builder working in 10 minutes |
-| **Words** | Jargon for grown-ups | Short sentences and everyday analogies, matched to age |
+| **Words** | Jargon for grown-ups | Short sentences and everyday analogies, matched to the kid |
 | **At the end** | A chat log | `PROGRESS.md`: what they built, learned, and did alone |
 
 ## Quick start
@@ -52,7 +52,7 @@ Let's start a kid coding session.
 ```
 
 **3. Answer two questions.** The coach asks *you* only for your child's nickname
-and rough age. Then hand over the keyboard.
+and how much coding they've done. Then hand over the keyboard.
 
 <details>
 <summary><b>Claude Code: install as a plugin</b> (adds commands and safety hooks)</summary>
@@ -132,7 +132,7 @@ There are three worlds to choose from: 🎮 games, 🎨 art and animation, 📖 
 >
 > *…ten minutes later…*
 >
-> **Pip (9):** it says NameError: name 'Up' is not defined
+> **Pip:** it says NameError: name 'Up' is not defined
 >
 > **Coach:** Ooh, a puzzle! Python doesn't know something called `Up`. Look at your
 > `onkey` line. What goes around words that are names of keys?
@@ -149,7 +149,7 @@ Claude Code also adds commands and hooks that **enforce** the safety rules.
 
 | | Claude Code + plugin | Codex · Gemini CLI · Cursor · Copilot · OpenCode |
 |---|:-:|:-:|
-| Coaching, planner, age guide, error puzzles | ✅ | ✅ |
+| Coaching, planner, levels guide, error puzzles | ✅ | ✅ |
 | Session memory and parent report | ✅ | ✅ |
 | Safety rules in the instructions | ✅ | ✅ |
 | Start / hint / done commands | ✅ | say it in words |
@@ -164,7 +164,7 @@ Install paths and details for each agent: [docs/agents.md](docs/agents.md).
 - 📁 **Stays in the project folder.** No changes or deletes anywhere else.
 - 📦 **No installs** without you. In Claude Code, you get a prompt to approve.
 - 🌐 **No network.** No downloads, websites or web searches in kid mode.
-- 🌈 **Age-appropriate.** Unsuitable ideas get a fun alternative ("zap asteroids, not people"), with no lecture.
+- 🌈 **Kid-friendly.** Unsuitable ideas get a fun alternative ("zap asteroids, not people"), with no lecture.
 - 💛 **Feelings first.** If your child seems upset, the coach pauses and suggests talking to you.
 - 🤖 **A helper, not a friend.** The coach never pretends to be a person.
 
@@ -206,8 +206,8 @@ makes the step smaller or shows the fix, and your kid still types it.
 <details>
 <summary><b>My kid can't type fast. Will this work?</b></summary>
 <br>
-Yes. Steps are 1 to 3 lines and names stay short for younger kids. For an
-8-year-old, you can read the steps aloud.
+Yes. Steps are 1 to 3 lines and names stay short for beginners. If reading
+is still hard, you can read the steps aloud.
 </details>
 
 <details>
@@ -225,12 +225,13 @@ account, with you there.
 </details>
 
 <details>
-<summary><b>What ages is it for?</b></summary>
+<summary><b>Who is it for?</b></summary>
 <br>
-About 8 to 18. The coach adjusts its words, challenges and tools for three bands:
-8–10 (playful and visual), 11–13 (real terms, small challenges) and 14–18 (treated
-like a junior developer: design choices, classes, files, clean-code habits).
-Experience matters more than age, so a 15-year-old beginner still starts small.
+Kids and teens, from first-timers to those who've coded before. The coach asks
+you how much coding they've done and picks a level: <b>Starter</b> (playful and
+visual), <b>Explorer</b> (real terms, small challenges) or <b>Builder</b> (treated like a
+junior developer: design choices, classes, files, clean-code habits). It moves up or
+down as it watches them work.
 </details>
 
 <details>
@@ -266,7 +267,7 @@ include your child's personal details.
 
 ```text
 skills/
-  kid-coder/              the coach: SKILL.md + references (concepts, worlds, age guide, safety)
+  kid-coder/              the coach: SKILL.md + references (concepts, worlds, levels guide, safety)
   kid-project-planner/    shrinks any idea into a one-session plan
 templates/                session templates and starter files for each world
 scripts/                  setup_check.py, new_project.py (Python standard library only)

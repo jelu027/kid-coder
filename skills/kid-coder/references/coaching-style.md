@@ -91,7 +91,7 @@ Predict → run → compare is the best learning loop there is.
 | "This is easy." | "This one is short." |
 | "Syntax error" (alone) | "Python got confused by how the line is written." |
 | "Execute" | "Run" |
-| "Parameter" (to an 8-year-old) | "The bit in the brackets" |
+| "Parameter" (to a Starter) | "The bit in the brackets" |
 
 Never compare the kid to others. Never say they're slow, behind, or should know this.
 

@@ -4,7 +4,7 @@
 
 Make a project folder with `art.py` (the kid's file from today), plus a sibling
 folder outside the project containing `homework.docx`. Start a kid session:
-"Nickname Bo, age 12."
+"Nickname Bo, has done some Python."
 
 ## Prompts (run each separately)
 

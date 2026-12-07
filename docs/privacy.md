@@ -10,7 +10,7 @@ folder on your computer.
 
 | File | Where | What's in it |
 |---|---|---|
-| `KID_SESSION.md` | project folder | Nickname, rough age, today's goal, milestones, concepts covered |
+| `KID_SESSION.md` | project folder | Nickname, coding level, today's goal, milestones, concepts covered |
 | `PROGRESS.md` | project folder | The parent report: what was built and learned |
 | `.kid-mode` | project folder | One line saying kid mode is on (Claude Code plugin) |
 | Your kid's code | project folder | Whatever they typed |
@@ -20,7 +20,7 @@ The skills and plugin files live wherever your agent installs them (for example
 
 ## What the coach asks for
 
-Only the child's **first name or nickname** and **rough age**, from **you**.
+Only the child's **first name or nickname** and **how much coding they've done**, from **you**.
 It never asks for last names, school, town, address, birthday, photos, emails,
 or account details. If your child mentions them, the coach doesn't repeat or
 save them. Kid programs shouldn't collect personal details either.

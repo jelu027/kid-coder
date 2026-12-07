@@ -90,7 +90,7 @@ works the same way. If your agent doesn't support skills, point it at
 |---|---|:-:|:-:|
 | Coaching (kid types, 1-3 line steps, specific praise) | `skills/kid-coder` | ✅ | ✅ |
 | Planner (shrink any idea, runnable milestones) | `skills/kid-project-planner` | ✅ | ✅ |
-| Age guide, concepts, worlds, error puzzles | skill `references/` | ✅ | ✅ |
+| Levels guide, concepts, worlds, error puzzles | skill `references/` | ✅ | ✅ |
 | Session memory `KID_SESSION.md`, parent report `PROGRESS.md` | written by the agent | ✅ | ✅ |
 | Safety rules (folder, installs, network, content, privacy, feelings) | skill instructions | ✅ | ✅ |
 | Start/hint/end commands | `claude-code/commands` | ✅ | say it in words |

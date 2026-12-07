@@ -37,12 +37,12 @@ about the detective skills.
 - Making a guess, even a wrong one
 - Using `print` to check
 
-## For 8-10
+## For Starters
 
 Keep it to: read the error together, look at the line, check spelling and
 brackets. Make "spot the difference" between their line and the example.
 
-## For 11+
+## For Explorers and Builders
 
 Teach the full loop: hypothesis → test → result. Let them try first; give
 hints as questions.

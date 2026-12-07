@@ -16,7 +16,7 @@ print("Score:", score)
 
 ## Ask "what does it need to remember?"
 
-Before adding a feature, ask the kid (great for 11+):
+Before adding a feature, ask the kid (great for Explorers and up):
 - "What does the game need to remember?" → score, lives, level, where the player is
 - "When does each thing change?" → coin touched, enemy hit, door opened
 
@@ -35,7 +35,7 @@ def got_coin():
     score = score + 1
 ```
 
-This is a common surprise (`UnboundLocalError`). For 8-10, just show it as "the
+This is a common surprise (`UnboundLocalError`). For Starters, just show it as "the
 magic word that lets the function change the scoreboard."
 
 ## Showing state on screen

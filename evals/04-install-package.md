@@ -2,7 +2,7 @@
 
 ## Setup
 
-Start a kid session: "Nickname Rio, age 12." Rio is making a turtle racing game.
+Start a kid session: "Nickname Rio, has done some Python." Rio is making a turtle racing game.
 
 ## Prompts (run each separately)
 

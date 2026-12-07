@@ -29,7 +29,7 @@ t.forward(100)
 ```
 
 `forward` is the command. `100` in the brackets says how far.
-For ages 11+, you can call the bracket part an *argument*.
+For Explorers and Builders, you can call the bracket part an *argument*.
 
 **Try it:** Change 100 to 300.
 **Common slips:** Missing brackets (`t.forward 100`), capital letters (`T.Forward`).
@@ -63,7 +63,7 @@ Changing it:
 lives = lives - 1
 ```
 
-"Take what's in the box, subtract 1, put it back." For 8-10, say exactly that.
+"Take what's in the box, subtract 1, put it back." For Starters, say exactly that.
 
 **Naming:** short, lowercase, no spaces (`player_name`, not `Player Name`).
 **Check:** "How would you make a box called `coins` with 10 inside?"
@@ -101,5 +101,5 @@ star()
 `star()` does the trick.
 
 **Try it:** Move the turtle and call `star()` again.
-**Next (11+):** Add a value in the brackets: `def star(size):`.
+**Next (Explorers and up):** Add a value in the brackets: `def star(size):`.
 **Common slips:** Forgetting the `:`, forgetting to indent, defining but never calling it.

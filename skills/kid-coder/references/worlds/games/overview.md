@@ -32,12 +32,12 @@ Each milestone runs. See the planner skill's milestones guidance.
 Coordinates, events, state (score), if/else, randomness, the game loop.
 Start with coordinates and events; add the loop when things need to move by themselves.
 
-## Age notes
+## Level notes
 
-- **8-10:** text guessing game or arrow-key turtle. Skip the game loop at first,
+- **Starter:** text guessing game or arrow-key turtle. Skip the game loop at first,
   key presses alone feel like a game.
-- **11+:** add a game loop with `ontimer`, enemies, levels, a browser canvas game.
-- **14+:** Snake, Pong or Breakout with classes for game objects, a high-score file
+- **Explorer:** add a game loop with `ontimer`, enemies, levels, a browser canvas game.
+- **Builder:** Snake, Pong or Breakout with classes for game objects, a high-score file
   in the project folder, difficulty settings, a browser game with several scenes.
 
 ## Keep it kind

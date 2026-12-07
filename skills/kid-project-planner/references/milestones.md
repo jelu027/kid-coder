@@ -24,28 +24,28 @@ A milestone is a small goal the kid can **run and see**. A session usually has
 
 ## Examples
 
-**Guessing game (age 8, Python text)**
+**Guessing game (Starter, Python text)**
 1. The computer says hello and asks for a guess
 2. It picks a secret number and says if you're right
 3. It says "higher" or "lower"
 4. It keeps asking until you get it
 5. Bonus: count how many guesses it took
 
-**Spiral art (age 11, turtle)**
+**Spiral art (Explorer, turtle)**
 1. Draw one line and turn
 2. Repeat it with a loop to make a shape
 3. Make each line longer than the last (spiral)
 4. Rainbow colours from a list
 5. Bonus: click to draw a new spiral where you click
 
-**Snake (age 15, turtle)**
+**Snake (Builder, turtle)**
 1. A snake head that moves on its own with a timer
 2. Arrow keys change direction
 3. Food appears at a random spot; eating it adds a segment
 4. Game over when it hits a wall or itself
 5. Bonus: a high score saved to a file in the project folder
 
-**Choose-your-own adventure (age 10, Python text)**
+**Choose-your-own adventure (Starter, Python text)**
 1. Print the story opening
 2. Ask left or right
 3. Two different endings

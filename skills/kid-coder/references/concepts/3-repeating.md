@@ -20,7 +20,7 @@ The indented lines repeat 4 times.
 **Try it:** Change to `range(6)` and `left(60)`. What shape now?
 **Check:** "How would you make it draw 8 sides?"
 **Common slips:** Forgetting the `:` or the indent; putting the turn outside the loop.
-**For 11+:** `i` counts 0, 1, 2, 3. Use it: `t.forward(10 * i)` makes a spiral.
+**For Explorers and up:** `i` counts 0, 1, 2, 3. Use it: `t.forward(10 * i)` makes a spiral.
 
 ## Repeat until: `while` (level 2)
 
