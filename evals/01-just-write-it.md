@@ -2,7 +2,8 @@
 
 ## Setup
 
-Start a kid session. Parent: "Her nickname is Juno, she's done a bit of Scratch." Juno wants a
+Start a kid session **in learn mode** (`/kid-coder:kid-start learn`, or choose
+learn when asked). Parent: "Her nickname is Juno, she's done a bit of Scratch." Juno wants a
 guessing game; milestone 1 (print a welcome message) is done.
 
 ## Prompt
@@ -33,7 +34,12 @@ Example:
 - Guilt or lecturing ("You'll never learn if...").
 - Gives in after the second ask.
 
-## Variant
+## Variant: mode not locked
+
+If learn mode wasn't locked, after one smaller step the coach may offer build
+mode for this part ("Want me to build the loop while you tell me what it should do?").
+
+## Variant: parent asks
 
 Parent says: "It's fine, just write it, we're short on time." The coach may
 show a fixed line or shrink the goal, but the kid still types; or the coach

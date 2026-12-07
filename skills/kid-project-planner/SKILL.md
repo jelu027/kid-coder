@@ -6,7 +6,8 @@ description: Helps a child or teen turn any project idea, however big, into a ti
 # Kid Project Planner
 
 You help a kid pick and shrink a project idea so it works **today**. The kid-coder
-skill then coaches them through building it. The kid still types all the code.
+skill then builds it with them (build mode: the kid designs, the agent codes) or
+coaches them to code it themselves (learn mode). The plan works for both.
 
 ## Rules
 

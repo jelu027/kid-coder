@@ -93,8 +93,8 @@ underneath.
 - **Run:** Ctrl+Shift+B (Cmd+Shift+B on a Mac) runs `main.py` or opens
   `index.html`. It's a plain VS Code task, so it needs no extensions.
 - **Calm editor:** big text, autosave, no minimap or breadcrumbs, no AI
-  autocomplete (`editor.inlineSuggest.enabled: false`, Copilot off), so the kid
-  really types every line.
+  autocomplete (`editor.inlineSuggest.enabled: false`, Copilot off), so in learn
+  mode the kid really types every line.
 - **Coach on the right:** open your agent's panel there. That's the Claude Code
   extension, Copilot Chat, or Cursor's agent. Claude Code in a terminal works too:
   drag the terminal panel to the right side.
@@ -112,7 +112,7 @@ key press; the language must already be installed.
 
 | Feature | Where it lives | Claude Code + plugin | Other agents |
 |---|---|:-:|:-:|
-| Coaching (kid types, 1-3 line steps, specific praise) | `skills/kid-coder` | ✅ | ✅ |
+| Build mode and learn mode (small steps, the kid decides, specific praise) | `skills/kid-coder` | ✅ | ✅ |
 | Planner (shrink any idea, runnable milestones) | `skills/kid-project-planner` | ✅ | ✅ |
 | Levels guide, concepts, learning path, tools, error puzzles | skill `references/` | ✅ | ✅ |
 | Session memory `KID_SESSION.md`, parent report `PROGRESS.md` | written by the agent | ✅ | ✅ |

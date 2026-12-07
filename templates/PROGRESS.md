@@ -8,7 +8,8 @@ Nickname only. Honest and short. Stays on this computer.
 **Coder:** <!-- nickname -->  
 **Date:**  
 **Time spent:** <!-- about N minutes -->  
-**Project:** <!-- name and main file -->
+**Project:** <!-- name and main file -->  
+**Mode:** <!-- build (the coach wrote the code, the kid designed it) / learn (the kid typed the code) -->
 
 ## What we built
 
@@ -19,7 +20,11 @@ Nickname only. Honest and short. Stays on this computer.
 <!-- One line each, with a kid-friendly explanation. -->
 - 
 
-## Done alone vs with hints
+## Decisions they made (build mode)
+
+<!-- The kid's design choices, ideas and bugs they found. Leave out in learn mode. -->
+
+## Done alone vs with hints (learn mode)
 
 | What | How |
 |---|---|

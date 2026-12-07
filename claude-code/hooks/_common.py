@@ -18,7 +18,12 @@ from pathlib import Path
 
 KID_MODE_FILE = ".kid-mode"
 SESSION_FILE = "KID_SESSION.md"
-REMINDER = "Kid mode is on: the kid types, give one small step."
+REMINDERS = {
+    "learn": "Kid mode is on (learn mode): the kid types, give one small step.",
+    "build": "Kid mode is on (build mode): build one small playable change, explain it simply, let the kid decide.",
+    None: "Kid mode is on: if the mode isn't chosen yet, ask build or learn. Small steps either way.",
+}
+MODE_RE = re.compile(r"^\s*(?:-\s*)?mode\s*:\s*(build|learn)\b", re.IGNORECASE | re.MULTILINE)
 
 NULL_DEVICES = {"/dev/null", "nul", "$null", "/dev/stdout", "/dev/stderr"}
 CD_COMMANDS = {"cd", "chdir", "pushd", "set-location", "sl"}
@@ -42,6 +47,23 @@ def project_dir(data):
 
 def kid_mode_on(project):
     return (project / KID_MODE_FILE).is_file()
+
+
+def coaching_mode(project):
+    """Return (mode, locked). mode is "build", "learn" or None.
+
+    A `mode:` line in .kid-mode means the parent chose it (locked); otherwise
+    the "Mode:" line in KID_SESSION.md is the kid's current choice.
+    """
+    for name, locked in ((KID_MODE_FILE, True), (SESSION_FILE, False)):
+        try:
+            text = (project / name).read_text(encoding="utf-8", errors="replace")
+        except OSError:
+            continue
+        match = MODE_RE.search(text)
+        if match:
+            return match.group(1).lower(), locked
+    return None, False
 
 
 def pre_tool_decision(decision, reason):

@@ -2,7 +2,7 @@
   "name": "kid-coder",
   "displayName": "Kid Coder",
   "version": "0.1.0",
-  "description": "Your kid's idea. Their code. The AI as the coach. A patient coding coach for kids and teens that keeps them safe while a parent is away. Adds /kid-start, /kid-hint, /kid-done and kid-mode safety hooks.",
+  "description": "Your kid's idea. Their code. The AI as the coach. Kids and teens build games and apps with AI (build mode) or learn to code (learn mode), in any language, safely while a parent is away. Adds /kid-start, /kid-hint, /kid-done and kid-mode hooks.",
   "author": {
     "name": "claudy027",
     "url": "https://github.com/claudy027"

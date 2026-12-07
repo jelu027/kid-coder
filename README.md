@@ -16,10 +16,15 @@
   <a href="#faq">FAQ</a>
 </p>
 
-**kid-coder** turns your AI coding agent into a patient coding coach for **kids
-and teens**. Your child says what they want to make, and the coach shrinks
-it into something they can build today. Then it guides them one small step at
-a time. **Your kid types every line.** The AI never writes the program for them.
+**kid-coder** turns your AI coding agent into a kid-friendly partner for
+**kids and teens**, so they can **build their own games and apps** with AI, or
+**learn to code** for real. Your child says what they want to make, and kid-coder
+shrinks it into something that works today, then builds it one small, playable
+step at a time, in any programming language.
+
+| 🛠️ **Build mode** | 🎓 **Learn mode** |
+|---|---|
+| Your kid is the designer: they decide what the game or app does, test every version and choose what's next. The AI writes the code and explains each change in one sentence. | Your kid types every line. The AI coaches: 1–3 lines per step, errors become puzzles with hints, and the AI never writes the code for them. |
 
 <p align="center">
   <img src="docs/images/demo.gif" alt="Demo: a regular AI agent writes a whole quiz app, while kid-coder plans small steps and gives the kid one line to type; in the kid layout (code left, coach right) an error becomes a hint instead of a fix; deleting or saving files outside the project is blocked and an unkind idea becomes a kind one; the session ends with a parent report." width="100%">
@@ -36,13 +41,14 @@ a time. **Your kid types every line.** The AI never writes the program for them.
 
 |  | Plain AI coding agent | With kid-coder |
 |---|---|---|
-| **Who writes the code** | The AI writes the whole program | Your kid types every line |
-| **Step size** | 200 lines at once | 1–3 lines, then run it |
-| **When it breaks** | The AI quietly fixes it | A puzzle: two hints, then the fix (your kid still types it) |
+| **Who's in charge** | Whoever types the prompt; the AI decides the details | Your kid decides: names, rules, colours, what comes next |
+| **Step size** | 200 lines at once | One small, playable change at a time (learn mode: 1–3 lines they type) |
+| **When it breaks** | The AI quietly fixes it | Build mode: fixed and explained in one sentence. Learn mode: a puzzle with two hints |
 | **Big ideas** | "Build me an app" → an hour of code | "Build me an app" → a small version working in 10 minutes |
-| **No idea yet?** | "What would you like?" | A step-by-step learning path, from print to classes |
+| **Want to learn?** | Not really its job | Learn mode, a learning path from print to classes, and "peek inside" moments in build mode |
 | **Words** | Jargon for grown-ups | Short sentences and everyday analogies, matched to the kid |
-| **At the end** | A chat log | `PROGRESS.md`: what they built, learned, and did alone |
+| **Safety** | Whatever it's asked | Stays in the project folder, kid-friendly content, no personal details |
+| **At the end** | A chat log | `PROGRESS.md`: what they built, their decisions, what they learned |
 
 ## Quick start
 
@@ -115,16 +121,18 @@ opens it in VS Code or Cursor.
 
 ## How a session works
 
-1. **Build something, or learn step by step.** Any idea works: a quiz, a
-   calculator, a web page about their hobby, a homework timer, a story, a game.
-   The planner finds a first version that fits one session. No idea yet? The
-   coach follows a learning path, from `print` all the way to classes.
-2. **Something works in about 10 minutes.** A question, a heading, a window.
-3. **Tiny steps.** 1–3 lines, type, run, see what changed. Specific praise for real wins.
-4. **Errors are puzzles.** Hint, second hint, then the fix is shown and your kid types it.
+1. **Any idea works:** a game, an app, a quiz, a calculator, a web page about
+   their hobby, a homework timer, a story. The planner finds a first version that
+   fits one session. No idea yet? There's a learning path, from `print` to classes.
+2. **Build or learn.** Your kid picks the mode and can switch any time. You can
+   lock one: `/kid-coder:kid-start learn` (or `build`), or a `mode: learn` line
+   in `.kid-mode`.
+3. **Something works in about 10 minutes.** A question, a heading, a window.
+4. **Small, playable steps.** Run it, see what changed, decide what's next.
+   Specific praise for real wins and good ideas.
 5. **Pacing.** A break is offered at 30–45 minutes.
 6. **Memory.** `KID_SESSION.md` keeps the plan and progress, so the next session picks up where you stopped.
-7. **Parent report.** `PROGRESS.md`: what they built, new ideas, done alone vs with hints, ideas for next time.
+7. **Parent report.** `PROGRESS.md`: what they built, their decisions or what they did alone, new ideas, ideas for next time.
 
 ### Any programming language
 
@@ -183,7 +191,8 @@ the program for your kid and creates any files they need.
 > **Coach:** Ooh, a puzzle! Python is saying some words started with a quote mark
 > but never finished. Look at line 6. What do words usually have on both sides?
 
-Full examples: [sample session](examples/sample-session.md) ·
+Full examples: [learn-mode session](examples/sample-session.md) ·
+[build-mode session](examples/sample-build-session.md) ·
 [sample parent report](examples/sample-parent-report.md)
 
 </details>
@@ -206,7 +215,7 @@ Install paths and details for each agent: [docs/agents.md](docs/agents.md).
 
 ## Safety
 
-- 🧒 **The kid types.** The coach only writes its session notes and the parent report.
+- 🧒 **The kid is in charge.** In build mode they decide everything; in learn mode they type every line.
 - 📁 **Stays in the project folder.** No changes or deletes anywhere else.
 - 🌈 **Kid-friendly.** Unsuitable ideas get a fun alternative ("zap asteroids, not people"), with no lecture.
 - 💛 **Feelings first.** If your child seems upset, the coach pauses, suggests talking to you, and leaves you a gentle note.
@@ -220,7 +229,7 @@ Install paths and details for each agent: [docs/agents.md](docs/agents.md).
 | Hook | What it does |
 |---|---|
 | **folder-guard** | Blocks writes, moves and deletes outside the project folder (file tools, `rm`, `del`, `Remove-Item`, `>` redirects, `cd ..` tricks, nested `bash -c`) |
-| **kid-mode-reminder** | Adds "Kid mode is on: the kid types, give one small step" to every message |
+| **kid-mode-reminder** | Adds a one-line reminder of kid mode and the current mode (build or learn) to every message |
 | **session-resume** | Restores kid mode and the session notes after a restart or a long conversation |
 
 Hooks act only while kid mode is on, and each one has tests. Outside Claude Code,
@@ -239,10 +248,11 @@ which is why the coach only ever uses a nickname. More: [docs/privacy.md](docs/p
 ## FAQ
 
 <details>
-<summary><b>Why won't it just write the game? It would be faster.</b></summary>
+<summary><b>Will it write the game for my kid?</b></summary>
 <br>
-Because then your kid learns to watch, not to code. When they're stuck, the coach
-makes the step smaller or shows the fix, and your kid still types it.
+In build mode, yes: your kid designs it and the AI codes it, one small step at a
+time, explaining as it goes. In learn mode, no: your kid types every line, because
+that's how they learn to code. You can lock either mode for a project.
 </details>
 
 <details>

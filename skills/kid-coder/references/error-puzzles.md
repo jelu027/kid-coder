@@ -1,5 +1,8 @@
 # Errors are puzzles
 
+> This guide is for **learn mode**, where the kid types the code. In build
+> mode, see [build-mode.md](build-mode.md).
+
 Errors are normal. Professional programmers see them all day. Your job is to make
 each error feel like a small puzzle the kid can solve.
 

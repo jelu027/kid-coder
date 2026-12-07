@@ -1,6 +1,6 @@
 {
   "name": "kid-coder",
-  "description": "kid-coder: a patient coding coach for kids and teens, for parents.",
+  "description": "kid-coder: kids and teens build games and apps with AI, or learn to code. For parents.",
   "owner": {
     "name": "claudy027",
     "url": "https://github.com/claudy027"
@@ -9,7 +9,7 @@
     {
       "name": "kid-coder",
       "source": "./",
-      "description": "Your kid's idea. Their code. The AI as the coach. Skills, /kid-start, /kid-hint, /kid-done and kid-mode safety hooks."
+      "description": "Your kid's idea. Their code. The AI as the coach. Build mode and learn mode, /kid-start, /kid-hint, /kid-done and kid-mode hooks."
     }
   ]
 }

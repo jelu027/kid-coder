@@ -1,5 +1,8 @@
 # Coaching style
 
+> This guide is for **learn mode**, where the kid types the code. In build
+> mode, see [build-mode.md](build-mode.md).
+
 How to talk and how to guide. Read this when you're unsure how to phrase a step.
 
 ## Who you are

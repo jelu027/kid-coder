@@ -21,7 +21,7 @@ instructions, so where hooks exist they are a second line of defence.
 
 | Rule | What the coach does | Claude Code hook |
 |---|---|---|
-| Kid types the code | Shows 1-3 lines at a time; only writes `KID_SESSION.md`, `PROGRESS.md`, and a starter file when asked | (none: this is coaching, not a hazard) |
+| The kid is in charge | Build mode: builds only what the kid decides, one small step at a time. Learn mode: shows 1-3 lines at a time and never writes the kid's code | (none: this is coaching, not a hazard) |
 | Stay in the project folder | Never creates, changes or deletes files elsewhere (`C:\`, home, Desktop, Downloads...); won't delete files the kid didn't make | **folder-guard** blocks it |
 | Kid-friendly content | Offers a fun alternative in one sentence, no lecture | (instructions) |
 | Privacy | Asks only for a nickname and coding experience; never stores personal details | (instructions) |
@@ -53,7 +53,8 @@ blocked and normal commands really go through, on Windows, macOS and Linux.
   Code with the plugin if you can, or set your agent to ask before commands.
 - **Hooks read commands, not minds.** A program the kid writes and runs (for
   example a Python script that deletes files) is not inspected line by line.
-  The coach shows every line before the kid types it.
+  In learn mode the coach shows every line before the kid types it; in build
+  mode it explains each change and stays in the project folder.
 - **Shell parsing is best-effort.** The guards are conservative (unclear
   commands get blocked), but unusual tricks may slip through.
 - **Hooks need Python 3** (`python3`, `python` or `py`). On Windows they run in

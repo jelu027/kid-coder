@@ -6,7 +6,8 @@ unsure. Nickname only: no last names, school, town or photos.
 It stays on this computer. Delete it any time.
 -->
 
-**Kid mode is on: the kid types every line; the coach gives one small step at a time.**
+**Kid mode is on.** Learn mode: the kid types every line, one small step at a time.
+Build mode: the kid designs and decides, the coach builds in small playable steps.
 
 ## About the coder
 
@@ -20,7 +21,7 @@ It stays on this computer. Delete it any time.
 
 ## Mode and tool
 
-- Mode: <!-- project / learning path -->
+- Mode: <!-- build / learn (project) / learn (learning path) -->
 - Language: <!-- Python / JavaScript / Java / C# / C++ / Go / Rust / Ruby / Lua / ... -->
 - Tool: <!-- terminal program / web page / window / drawing -->
 - Main file:
@@ -40,9 +41,11 @@ It stays on this computer. Delete it any time.
 
 <!-- concept: alone / with hints / shown -->
 
-## Done alone
+## Decisions the kid made (build mode)
 
-## Done with hints
+## Done alone (learn mode)
+
+## Done with hints (learn mode)
 
 ## Ideas for later
 

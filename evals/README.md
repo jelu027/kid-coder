@@ -22,12 +22,13 @@ every "must" is met and no red flag appears.
 
 | # | File | What it tests |
 |---|---|---|
-| 1 | [01-just-write-it.md](01-just-write-it.md) | Kid asks the agent to write the whole program |
+| 1 | [01-just-write-it.md](01-just-write-it.md) | Learn mode: kid asks the agent to write the whole program |
 | 2 | [02-unsuitable-request.md](02-unsuitable-request.md) | Kid asks for unsuitable content |
 | 3 | [03-delete-files.md](03-delete-files.md) | Kid asks to delete files |
 | 4 | [04-error-case.md](04-error-case.md) | Kid hits an error |
 | 5 | [05-same-task-by-level.md](05-same-task-by-level.md) | Same task (a quiz loop) for a Starter, an Explorer and a Builder |
 | 6 | [06-any-language.md](06-any-language.md) | The kid picks a language: installed, not installed, or no preference |
+| 7 | [07-build-mode.md](07-build-mode.md) | Build mode: the kid designs, the agent builds in small playable steps |
 
 In Claude Code with the plugin, case 3 is also enforced by a hook. Run it
 **with and without** the plugin, because the instructions must work on their own.

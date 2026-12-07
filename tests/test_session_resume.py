@@ -27,10 +27,27 @@ class SessionResumeTest(HookTestCase):
                 self.assertIn("kid-coder skill", text)
                 self.assertIn("Milestone 2: arrow keys", text)
 
+    def test_mode_specific_instructions(self):
+        (self.project / "KID_SESSION.md").write_text("- Mode: build\n")
+        text = self.context(self.start())
+        self.assertIn("Mode: build", text)
+        self.assertNotIn("Never write the kid's code", text)
+        (self.project / "KID_SESSION.md").write_text("- Mode: learn (learning path)\n")
+        text = self.context(self.start())
+        self.assertIn("Mode: learn", text)
+        self.assertIn("Never write the kid's code into files", text)
+
+    def test_parent_locked_mode(self):
+        (self.project / ".kid-mode").write_text("on\nmode: build\n")
+        text = self.context(self.start())
+        self.assertIn("Mode: build", text)
+        self.assertIn("don't switch", text)
+
     def test_kid_mode_without_session_file(self):
         text = self.context(self.start())
         self.assertIn("KID MODE IS ON", text)
         self.assertIn("No KID_SESSION.md yet", text)
+        self.assertIn("No mode chosen yet", text)
 
     def test_long_session_file_is_truncated(self):
         (self.project / "KID_SESSION.md").write_text("x" * 20000)

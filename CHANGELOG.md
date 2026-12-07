@@ -6,6 +6,14 @@ All notable changes to kid-coder are listed here. The format follows
 
 ## [Unreleased]
 
+### Added
+- Build mode: kids can build games and apps with the AI. The kid designs,
+  decides and tests; the agent builds one small playable change at a time,
+  explains each change in a sentence, and offers optional "peek inside" moments.
+  Learn mode (the kid types every line) is unchanged. Kids choose the mode and can
+  switch; parents can lock one with `/kid-coder:kid-start build|learn` or a
+  `mode:` line in `.kid-mode`. Hooks, templates, report and commands follow the mode.
+
 ### Removed
 - The install restrictions (install-guard, the safe-libraries list, `allow:` lines)
   and the network restrictions (network-guard, the "no web" rule). The only
