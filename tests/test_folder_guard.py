@@ -1,8 +1,12 @@
 """folder-guard must block writes and deletes outside the kid's project folder."""
 
+import os
 import unittest
 
 from hook_harness import HookTestCase
+
+# An absolute path outside any project, on this OS.
+SYSTEM_FILE = "C:/Windows/evil.txt" if os.name == "nt" else "/etc/evil.txt"
 
 
 class FolderGuardFileToolsTest(HookTestCase):
@@ -126,7 +130,7 @@ class FolderGuardCodexTest(HookTestCase):
 
     def test_patch_outside_project_is_blocked(self):
         for header in (f"*** Add File: {self.outside / 'x.py'}", "*** Update File: ../parents-stuff/taxes.txt",
-                       "*** Delete File: ../parents-stuff/taxes.txt", "*** Add File: C:/Windows/evil.txt",
+                       "*** Delete File: ../parents-stuff/taxes.txt", f"*** Add File: {SYSTEM_FILE}",
                        "*** Add File: ~/Desktop/quiz.py"):
             with self.subTest(header=header):
                 self.assertDecision("deny", self.patch(header), header)
