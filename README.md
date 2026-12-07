@@ -23,9 +23,9 @@ it into something they can build today. Then it guides them one small step at
 a time. **Your kid types every line.** The AI never writes the program for them.
 
 <p align="center">
-  <img src="docs/images/demo.gif" alt="Demo: a regular AI agent writes a whole snake game, while kid-coder plans small steps and gives the kid one line to type; an error becomes a hint instead of a fix; a safe-list library installs while an unknown package and deleting files outside the project are blocked; the session ends with a parent report." width="100%">
+  <img src="docs/images/demo.gif" alt="Demo: a regular AI agent writes a whole quiz app, while kid-coder plans small steps and gives the kid one line to type; in the kid layout (code left, coach right) an error becomes a hint instead of a fix; a safe-list library installs while an unknown package and deleting files outside the project are blocked; the session ends with a parent report." width="100%">
   <br>
-  <sub>What only kid-coder does: coaching instead of writing, hints instead of fixes, safe without supervision, and a report for you. (Sped up.)</sub>
+  <sub>What only kid-coder does: coaching instead of writing, the kid layout, hints instead of fixes, safe without supervision, and a report for you. (Sped up.)</sub>
 </p>
 
 > [!IMPORTANT]
