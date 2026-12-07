@@ -18,7 +18,7 @@ runs sooner and teaches the most. Add a window or a page later if they want.
 
 The kid should spend their attention on the code, not on windows and commands.
 
-- **Kid layout (VS Code or Cursor):** the project opens with the code on the left
+- **Kid layout (VS Code):** the project opens with the code on the left
   and you on the right. The kid presses **Ctrl+Shift+B** (Cmd+Shift+B on a Mac)
   to run the program in any supported language; the output appears under the code.
   Files save themselves.

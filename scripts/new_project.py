@@ -15,9 +15,9 @@ Languages (--lang):
   javascript      JavaScript in the terminal (Node)
   java, csharp, cpp, go, rust, ruby, lua
 
-Every project gets a .vscode folder for the kid layout in VS Code or Cursor:
+Every project gets a .vscode folder for the kid layout in VS Code:
 big text, autosave, no AI autocomplete, and Ctrl+Shift+B to run. --open opens
-the project in VS Code or Cursor straight away, with the starter file showing.
+the project in VS Code straight away, with the starter file showing.
 
 The folder is created inside --where (default: a 'kid-projects' folder in your
 home folder). It never overwrites anything that already exists.
@@ -53,7 +53,7 @@ LANGS = {
     "ruby": "main.rb",
     "lua": "main.lua",
 }
-EDITORS = ("code", "cursor")
+EDITORS = ("code",)
 POWERSHELL = {"executable": "powershell.exe", "args": ["-NoProfile", "-Command"]}
 
 
@@ -143,7 +143,7 @@ def create_project(name, lang, where, python_cmd=None):
 
 
 def open_in_editor(folder, main_file):
-    """Open the project in VS Code or Cursor with the starter file showing."""
+    """Open the project in VS Code with the starter file showing."""
     for editor in EDITORS:
         exe = shutil.which(editor)
         if exe:
@@ -161,7 +161,7 @@ def main(argv=None):
     parser.add_argument("--where", default=str(Path.home() / "kid-projects"),
                         help="folder to create the project in (default: ~/kid-projects)")
     parser.add_argument("--open", action="store_true",
-                        help="open the project in VS Code or Cursor straight away")
+                        help="open the project in VS Code straight away")
     args = parser.parse_args(argv)
 
     try:
@@ -182,14 +182,14 @@ def main(argv=None):
         print(f"Opened in {editor}. If it asks whether you trust this folder, choose Yes")
         print("(the run key needs it).")
     elif args.open:
-        print("Couldn't find VS Code or Cursor ('code' / 'cursor' command). Open the")
-        print("folder in your editor, or use your AI tool in a terminal there.")
+        print("Couldn't find VS Code (the 'code' command). Open the folder in VS Code,")
+        print("or use Claude Code or Codex in a terminal there.")
     print()
     print("Next steps:")
     if not args.open:
-        print(f"  1. Open this folder in VS Code or Cursor: {folder}")
+        print(f"  1. Open this folder in VS Code: {folder}")
         print("     (or rerun with --open)")
-    print("  2. Open your AI coding agent's panel on the right and say:")
+    print("  2. Open Claude Code or Codex on the right and say:")
     print('     "Let\'s start a kid coding session."  (Claude Code plugin: /kid-coder:kid-start)')
     print("  3. Your kid types in the file on the left and presses Ctrl+Shift+B")
     print("     (Cmd+Shift+B on a Mac) to run it.")

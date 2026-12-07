@@ -10,7 +10,7 @@ kid-coder is used by children (with a parent). Every change must keep these true
 
 1. **The kid types every line.** The agent coaches; it never writes the kid's program.
 2. **Portable first.** Everything a session needs lives in `skills/` and works
-   in any agent that supports Agent Skills. Agent-specific extras (like the
+   in Claude Code and Codex (and follows the open Agent Skills standard). Agent-specific extras (like the
    Claude Code hooks in `claude-code/`) are optional add-ons.
 3. **Any language, nothing extra to start.** Projects use the kid's chosen language
    with its built-in library, or a plain browser.

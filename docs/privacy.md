@@ -28,7 +28,7 @@ save them. Kid programs shouldn't collect personal details either.
 ## Your AI provider
 
 kid-coder runs inside an AI coding tool, and that tool sends your conversation
-to its AI provider (for example Anthropic, OpenAI, Google, GitHub or Cursor)
+to its AI provider (Anthropic for Claude Code, OpenAI for Codex)
 under **your** account and **their** privacy terms. kid-coder can't change that.
 It can keep what's shared small, which is why only a nickname is used.
 

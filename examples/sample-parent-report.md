@@ -48,6 +48,6 @@ Nothing.
 
 ## How to run it again
 
-Open the project folder in VS Code or Cursor and press Ctrl+Shift+B
+Open the project folder in VS Code and press Ctrl+Shift+B
 (Cmd+Shift+B on a Mac). Or, in a terminal in the project folder, type
 `python main.py` (on a Mac: `python3 main.py`).

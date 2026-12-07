@@ -25,7 +25,7 @@ personal details. "My kid" or a nickname is fine.
 ```
 
 **Setup**
-- Agent and version: <!-- e.g. Claude Code 2.1, Codex CLI, Cursor -->
+- Agent and version: <!-- e.g. Claude Code 2.1, Codex CLI -->
 - Model (if known):
 - Claude Code plugin installed? <!-- yes / no / not Claude Code -->
 - Child's coding level: <!-- Starter / Explorer / Builder -->

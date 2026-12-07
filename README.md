@@ -16,7 +16,7 @@
   <a href="#faq">FAQ</a>
 </p>
 
-**kid-coder** turns your AI coding agent into a kid-friendly partner for
+**kid-coder** turns **Claude Code** or **OpenAI Codex** into a kid-friendly partner for
 **kids and teens**, so they can **build their own games and apps** with AI, or
 **learn to code** for real. Your child says what they want to make, and kid-coder
 shrinks it into something that works today, then builds it one small, playable
@@ -52,10 +52,12 @@ step at a time, in any programming language.
 
 ## Quick start
 
-**1. Install** the skills for your agent. Run this in the folder where your kid will code:
+kid-coder works with **Claude Code** and **OpenAI Codex**.
+
+**1. Install.** Run this in the folder where your kid will code:
 
 ```bash
-npx skills add claudy027/kid-coder
+npx skills add claudy027/kid-coder -a claude-code     # or: -a codex
 ```
 
 **2. Start a session.** Open your agent in that folder and say:
@@ -89,12 +91,10 @@ turns kid mode off.
 <br>
 
 ```bash
-npx skills add claudy027/kid-coder -a codex        # one agent
-npx skills add claudy027/kid-coder -g -a cursor    # all your projects
+npx skills add claudy027/kid-coder -a codex -g          # all your projects
+npx skills add claudy027/kid-coder -a claude-code -g
 ```
 
-Agents: `claude-code`, `codex`, `gemini-cli`, `cursor`, `github-copilot`, `opencode` and
-[many more](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
 `npx` needs [Node.js](https://nodejs.org) on your computer. Your kid's projects don't.
 
 **Manual:** copy `skills/kid-coder` and `skills/kid-project-planner` into your agent's
@@ -115,7 +115,7 @@ python3 scripts/new_project.py quiz --lang java --open   # any of the languages 
 `setup_check.py` lists which programming languages are ready on your computer,
 and explains any fix in plain words. It never installs anything. `new_project.py` creates
 `~/kid-projects/quiz/` with a starter file and the kid layout, and `--open`
-opens it in VS Code or Cursor.
+opens it in VS Code.
 
 </details>
 
@@ -149,7 +149,7 @@ installed). `setup_check.py` shows which languages are already on your computer.
 
 ### The kid layout
 
-In VS Code or Cursor, each project opens as one screen: **the code on the left,
+In VS Code, each project opens as one screen: **the code on the left,
 the coach on the right**, and the output underneath. Your kid presses
 **Ctrl+Shift+B** to run, files save themselves, the text is big, and AI
 autocomplete is switched off so they really type every line. No opening files,
@@ -162,13 +162,12 @@ no typing commands: just code.
 
 1. Create the project with `python3 scripts/new_project.py my-project --open`
    (or open any project made by it). It adds a `.vscode` folder with the layout.
-2. When VS Code or Cursor asks whether you trust the folder, choose **Yes**
+2. When VS Code asks whether you trust the folder, choose **Yes**
    (the run key needs it).
-3. Open your AI agent's chat panel on the right: Claude Code, Copilot Chat or
-   Cursor's agent. Claude Code in a terminal works too; drag the terminal to the right.
-4. In Cursor, also switch off **Cursor Tab** (bottom-right) for kid sessions.
+3. Open the Claude Code or Codex panel on the right. Either one in a terminal
+   works too; drag the terminal to the right.
 
-Without VS Code or Cursor, kid-coder works in a plain terminal: the coach runs
+Without VS Code, kid-coder works in a plain terminal: the coach runs
 the program for your kid and creates any files they need.
 
 </details>
@@ -199,10 +198,11 @@ Full examples: [learn-mode session](examples/sample-session.md) ·
 
 ## What works where
 
-The coaching works in every agent that supports [Agent Skills](https://agentskills.io).
-Claude Code also adds commands and hooks that **enforce** the safety rules.
+kid-coder supports **Claude Code** and **OpenAI Codex**. Both get the full
+coaching; the Claude Code plugin also adds commands and a hook that **enforces**
+the project-folder rule.
 
-| | Claude Code + plugin | Codex · Gemini CLI · Cursor · Copilot · OpenCode |
+| | Claude Code + plugin | Codex |
 |---|:-:|:-:|
 | Coaching, planner, levels guide, error puzzles | ✅ | ✅ |
 | Session memory and parent report | ✅ | ✅ |
@@ -211,7 +211,8 @@ Claude Code also adds commands and hooks that **enforce** the safety rules.
 | Hook that keeps the coach inside the project folder | ✅ | ➖ |
 | Kid-mode reminder and resume after restart | ✅ | re-reads `KID_SESSION.md` |
 
-Install paths and details for each agent: [docs/agents.md](docs/agents.md).
+Install paths and details: [docs/agents.md](docs/agents.md). Other Agent Skills tools may
+work too, but aren't tested yet.
 
 ## Safety
 

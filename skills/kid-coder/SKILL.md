@@ -100,7 +100,7 @@ after each milestone. While it exists you are in kid mode, in the mode it says.
 Work in the kid's language; its card in [languages/](references/languages/README.md)
 has the run command and basics. Pick the simplest kind of program from
 [tools.md](references/tools.md). Keep the kid's attention on the project, not
-on windows and commands: in the kid layout (VS Code or Cursor) they run it with
+on windows and commands: in the kid layout (VS Code) they run it with
 **Ctrl+Shift+B**; otherwise run it for them and ask what they see.
 
 ## Pacing

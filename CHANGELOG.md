@@ -6,6 +6,10 @@ All notable changes to kid-coder are listed here. The format follows
 
 ## [Unreleased]
 
+### Changed
+- Officially supports Claude Code and Codex for now. Docs and install steps cover
+  those two; other Agent Skills tools may work but aren't tested. `GEMINI.md` removed.
+
 ### Added
 - Build mode: kids can build games and apps with the AI. The kid designs,
   decides and tests; the agent builds one small playable change at a time,
