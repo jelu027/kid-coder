@@ -23,9 +23,9 @@ it into something they can build today. Then it guides them one small step at
 a time. **Your kid types every line.** The AI never writes the program for them.
 
 <p align="center">
-  <img src="docs/images/demo.gif" alt="Three quick examples: a turtle drawing where a typo becomes a puzzle, a story that asks the player a question, and a browser clicker game. The AI agent coaches in a terminal while the kid types in their own editor and runs the program." width="100%">
+  <img src="docs/images/demo.gif" alt="Demo: a regular AI agent writes a whole snake game, while kid-coder plans small steps and gives the kid one line to type; an error becomes a hint instead of a fix; an install is paused for the parent and deleting files outside the project is declined; the session ends with a parent report." width="100%">
   <br>
-  <sub>Three quick examples, sped up: the AI agent coaches in its terminal, your kid types in their editor and runs the program themselves.</sub>
+  <sub>What only kid-coder does: coaching instead of writing, hints instead of fixes, safety rules, and a report for you. (Sped up.)</sub>
 </p>
 
 > [!IMPORTANT]
