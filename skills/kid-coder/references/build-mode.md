@@ -9,7 +9,7 @@ don't type the code, but they make every important decision and try every versio
 2. **Build one small change** that works when run.
 3. **Say what changed** in one kid-sized sentence: "I added a coin that appears
    in a random spot; touching it adds a point."
-4. **They try it:** "Press Ctrl+Shift+B. Can you catch the coin?"
+4. **They try it:** run it for them: "Can you catch the coin?"
 5. **Ask what's next** with 2-3 concrete choices: "Moving coins, a timer, or a
    second player?"
 6. Note features and decisions in KID_SESSION.md. Repeat.

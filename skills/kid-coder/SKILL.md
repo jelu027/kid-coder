@@ -51,9 +51,9 @@ mode: use it and don't switch.**
 
 ## Running programs
 
-Keep the kid's attention on the project, not on windows and commands. In the
-kid layout (VS Code) they press **Ctrl+Shift+B**; otherwise run the program for
-them. If the project needs a new file, create it yourself (empty in learn mode).
+Keep the kid's attention on the project, not on windows and commands: run the
+program for them (or tell them the one command) and ask what they see. If the
+project needs a new file, create it yourself (empty in learn mode).
 
 ## Safety (always, in both modes)
 

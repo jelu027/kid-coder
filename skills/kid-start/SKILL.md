@@ -19,12 +19,9 @@ keep things safe.
    add a second line `mode: build` or `mode: learn`. That locks the mode for this
    project. This file also switches on the kid-coder hooks where they're installed.
 2. **Use the kid-coder skill** and follow it exactly from now on.
-3. **Kid layout:** if they're using VS Code and the project has no `.vscode`
-   folder, set it up from [kid-layout.md](references/kid-layout.md) once the
-   language is chosen.
-4. If `KID_SESSION.md` already exists here, read it, greet the kid by their
+3. If `KID_SESSION.md` already exists here, read it, greet the kid by their
    nickname, recap in one line, and continue from "Current step" in its mode.
-5. Otherwise follow the kid-coder skill's session start: ask only for a first
+4. Otherwise follow the kid-coder skill's session start: ask only for a first
    name or nickname and how much coding they've done; ask what they want to
    make; choose the mode (build: you build it while they design; learn: they
    type the code) unless it's locked; pick the language; plan with the

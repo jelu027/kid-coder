@@ -27,7 +27,7 @@ should the stars be?
 **Zara:** pink!!
 
 **Coach:** Pink stars it is. I've made the first version: a pink star falls and
-you move the basket with ← and →. Press **Ctrl+Shift+B** and try to catch it!
+you move the basket with ← and →. I've started it for you. Try to catch it!
 
 *One small, playable change. The explanation is one sentence, with no code in
 the chat.*

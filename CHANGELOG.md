@@ -10,6 +10,4 @@ First release.
   memory (`KID_SESSION.md`) and a parent report (`PROGRESS.md`).
 - `kid-project-planner`, `kid-start`, `kid-hint` and `kid-done` skills.
 - Hooks for Claude Code and Codex: folder guard, kid-mode reminder, session resume.
-- A VS Code kid layout (big text, autosave, no AI autocomplete, Ctrl+Shift+B to
-  run) that kid-start sets up for the kid's language.
 - Parent scripts: `setup_check.py` and `codex_hooks.py`.

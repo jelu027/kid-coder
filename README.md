@@ -67,9 +67,6 @@ Trust the three kid-coder hooks when Codex asks.
 The coach asks for a nickname and how much coding they've done, then your kid
 takes over.
 
-**Kid layout:** in VS Code, kid-start sets up one calm screen: the code on the
-left, the coach on the right, output underneath. Your kid presses
-**Ctrl+Shift+B** to run, files save themselves, and AI autocomplete is off.
 `python3 scripts/setup_check.py` shows which languages are installed.
 
 ## How it works

@@ -48,6 +48,5 @@ Nothing.
 
 ## How to run it again
 
-Open the project folder in VS Code and press Ctrl+Shift+B
-(Cmd+Shift+B on a Mac). Or, in a terminal in the project folder, type
-`python main.py` (on a Mac: `python3 main.py`).
+In a terminal in the project folder, type `python main.py` (on a Mac:
+`python3 main.py`), or ask the coach to run it.

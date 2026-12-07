@@ -16,7 +16,7 @@ With no preference, suggest one in a sentence and let them decide:
 
 ## Check it's installed, and how it runs
 
-| Language | Check | Run (Ctrl+Shift+B does this in the kid layout) |
+| Language | Check | Run |
 |---|---|---|
 | Python | `python --version` | `python main.py` (`python3` on macOS/Linux) |
 | JavaScript (web) | a browser | open `index.html`, refresh after changes |
