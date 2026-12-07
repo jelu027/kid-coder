@@ -67,25 +67,10 @@ Trust the three kid-coder hooks when Codex asks.
 The coach asks for a nickname and how much coding they've done, then your kid
 takes over.
 
-<details>
-<summary><b>Optional: check your computer and make a ready-to-go project</b></summary>
-
-<br>
-
-```bash
-python3 scripts/setup_check.py                          # which languages are installed?
-python3 scripts/new_project.py quiz --lang java --open  # starter file + kid layout in VS Code
-```
-
-Languages: `python`, `python-window`, `python-turtle`, `web`, `javascript`,
-`java`, `csharp`, `cpp`, `go`, `rust`, `ruby`, `lua`. On Windows use `python`
-instead of `python3`.
-
-The **kid layout** opens one VS Code screen with the code on the left, the coach
-on the right and output underneath. Your kid presses **Ctrl+Shift+B** to run,
-files save themselves, and AI autocomplete is off. Trust the folder when VS Code asks.
-
-</details>
+**Kid layout:** in VS Code, kid-start sets up one calm screen: the code on the
+left, the coach on the right, output underneath. Your kid presses
+**Ctrl+Shift+B** to run, files save themselves, and AI autocomplete is off.
+`python3 scripts/setup_check.py` shows which languages are installed.
 
 ## How it works
 

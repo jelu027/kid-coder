@@ -1,126 +1,17 @@
-"""Tests for scripts/, the starter files, and template sync. Standard library only.
+"""Tests for scripts/setup_check.py. Standard library only.
 
 Run: python -m unittest discover -s tests -v
 """
 
-import ast
-import json
 import subprocess
 import sys
-import tempfile
 import unittest
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "scripts"))
 
-import new_project  # noqa: E402
 import setup_check  # noqa: E402
-
-
-class StarterFilesTest(unittest.TestCase):
-    def test_every_starter_exists(self):
-        for lang, name in new_project.LANGS.items():
-            with self.subTest(lang=lang):
-                self.assertTrue((new_project.STARTERS / lang / name).is_file())
-
-    def test_python_starters_compile(self):
-        for path in new_project.STARTERS.rglob("*.py"):
-            with self.subTest(path=str(path)):
-                ast.parse(path.read_text(encoding="utf-8"))
-
-    def test_starters_are_self_contained(self):
-        banned = ("http://", "https://", "import requests", "import pygame",
-                  "urllib", "fetch(", "<script src")
-        for path in new_project.STARTERS.rglob("*"):
-            if not path.is_file():
-                continue
-            text = path.read_text(encoding="utf-8")
-            for word in banned:
-                with self.subTest(path=str(path), word=word):
-                    self.assertNotIn(word, text)
-
-    def test_vscode_settings_turn_off_ai_autocomplete(self):
-        settings = json.loads((new_project.TEMPLATES / "vscode" / "settings.json").read_text(encoding="utf-8"))
-        self.assertFalse(settings["editor.inlineSuggest.enabled"])
-        self.assertEqual(settings["github.copilot.enable"], {"*": False})
-        self.assertEqual(settings["files.autoSave"], "afterDelay")
-
-
-class NewProjectTest(unittest.TestCase):
-    def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory()
-        self.where = Path(self.tmp.name)
-
-    def tearDown(self):
-        self.tmp.cleanup()
-
-    def make(self, name, lang="python"):
-        return new_project.create_project(name, lang, self.where, python_cmd="python3")
-
-    def test_folder_name_is_made_safe(self):
-        self.assertEqual(new_project.safe_folder_name("Space Zapper!"), "space-zapper")
-        self.assertEqual(new_project.safe_folder_name("../../etc"), "etc")
-        self.assertEqual(new_project.safe_folder_name("!!!"), "")
-
-    def test_creates_each_language_with_kid_layout(self):
-        for lang, main in new_project.LANGS.items():
-            with self.subTest(lang=lang):
-                folder, starter = self.make(f"my-{lang}", lang)
-                self.assertEqual(starter.name, main)
-                self.assertTrue(starter.is_file())
-                self.assertEqual(folder.parent, self.where.resolve())
-                tasks = json.loads((folder / ".vscode" / "tasks.json").read_text(encoding="utf-8"))
-                task = tasks["tasks"][0]
-                self.assertEqual(task["group"], {"kind": "build", "isDefault": True})
-                self.assertTrue(task["command"])
-                runs = " ".join([task["command"]] + task.get("args", []))
-                self.assertTrue(main in runs or lang == "csharp", runs)
-                self.assertTrue((folder / ".vscode" / "settings.json").is_file())
-
-    def test_csharp_gets_its_project_file(self):
-        folder, _ = self.make("cs-quiz", "csharp")
-        self.assertTrue((folder / "KidApp.csproj").is_file())
-
-    def test_compiled_languages_build_then_run_on_every_os(self):
-        for lang, compiler in (("cpp", "g++"), ("rust", "rustc")):
-            with self.subTest(lang=lang):
-                folder, _ = self.make(f"c-{lang}", lang)
-                task = json.loads((folder / ".vscode" / "tasks.json").read_text(encoding="utf-8"))["tasks"][0]
-                self.assertIn(compiler, task["command"])
-                self.assertIn("./main", task["command"])
-                self.assertIn("main.exe", task["windows"]["command"])
-
-    def test_python_task_uses_given_command(self):
-        folder, _ = self.make("quiz")
-        task = json.loads((folder / ".vscode" / "tasks.json").read_text(encoding="utf-8"))["tasks"][0]
-        self.assertEqual(task["command"], "python3")
-        self.assertEqual(task["args"], ["main.py"])
-
-    def test_path_tricks_stay_inside_where(self):
-        folder, _ = self.make("../../escape")
-        self.assertEqual(folder.parent, self.where.resolve())
-
-    def test_never_overwrites(self):
-        self.make("castle")
-        with self.assertRaises(ValueError):
-            self.make("castle")
-
-    def test_rejects_unknown_kind_and_empty_name(self):
-        with self.assertRaises(ValueError):
-            self.make("x", "klingon")
-        with self.assertRaises(ValueError):
-            self.make("???")
-
-    def test_cli_runs(self):
-        result = subprocess.run(
-            [sys.executable, str(REPO / "scripts" / "new_project.py"), "My Quiz",
-             "--lang", "web", "--where", str(self.where)],
-            capture_output=True, text=True)
-        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
-        self.assertIn("Created", result.stdout)
-        self.assertTrue((self.where / "my-quiz" / "index.html").is_file())
-        self.assertTrue((self.where / "my-quiz" / ".vscode" / "tasks.json").is_file())
 
 
 class SetupCheckTest(unittest.TestCase):
