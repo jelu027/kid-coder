@@ -18,11 +18,12 @@ It stays on this computer. Delete it any time.
 
 <!-- One sentence, in the kid's words. -->
 
-## World and tool
+## Mode and tool
 
-- World: <!-- games / art-and-animation / stories-and-adventures -->
-- Tool: <!-- Python turtle / Python text / HTML + JavaScript -->
+- Mode: <!-- project / learning path -->
+- Tool: <!-- Python (terminal) / turtle / tkinter / HTML + CSS / HTML + JavaScript / safe-list library -->
 - Main file:
+- Learning path stop: <!-- e.g. 6. Loops (learning path only) -->
 
 ## Milestones
 

@@ -28,9 +28,9 @@ and "How comfortable are they reading and typing?" Write the level in KID_SESSIO
 - Big visible results: shapes, colours, text that pops up.
 
 **Tools**
-- Python turtle is the best start: instant pictures.
-- Simple `print` and `input` stories.
-- HTML with big buttons and colours, if they prefer the browser.
+- Python in the terminal: `print` and `input` give instant, clear results.
+- Python turtle when they want pictures.
+- HTML with big headings and colours, if they prefer the browser.
 
 **Attention**
 - About 20-30 minutes of focus. Offer a break at 30.
@@ -41,13 +41,12 @@ and "How comfortable are they reading and typing?" Write the level in KID_SESSIO
   missing quotes.
 - Be quicker to show the fix (after 2 hints) so frustration stays low.
 
-**Example: make a square**
-> Let's draw one side of the square.
+**Example: "how do I say hello 3 times?"**
+> Let's make the computer talk.
 > ```python
-> t.forward(100)
-> t.left(90)
+> print("Hello!")
 > ```
-> The turtle walks, then turns. Run it! Now type those two lines again three more times.
+> `print` shows words on the screen. Run it! Now type that line two more times.
 
 (Loops come later, after they've felt the boring repetition.)
 
@@ -64,8 +63,8 @@ and "How comfortable are they reading and typing?" Write the level in KID_SESSIO
 - Can handle "plan first" talk: "What does the game need to remember?"
 
 **Tools**
-- Python turtle, tkinter, text adventures with functions and dictionaries.
-- HTML + JavaScript canvas games.
+- Python with functions, lists and dictionaries; tkinter windows with buttons.
+- HTML + CSS + JavaScript pages that react to clicks.
 - Can read short error messages themselves; ask them what the error says first.
 
 **Attention**
@@ -77,14 +76,13 @@ and "How comfortable are they reading and typing?" Write the level in KID_SESSIO
 - Ask them to read the error and guess first.
 - Teach print-debugging: "Print the score so we can see what it really is."
 
-**Example: make a square**
-> Let's draw a square with a *loop*, a way to repeat code.
+**Example: "how do I say hello 3 times?"**
+> Let's use a *loop*, a way to repeat code.
 > ```python
-> for side in range(4):
->     t.forward(100)
->     t.left(90)
+> for i in range(3):
+>     print("Hello!")
 > ```
-> The indented lines run 4 times. Predict: what changes if you use 6 and 60?
+> The indented line runs 3 times. Predict: what if you print `i` too?
 
 ## Builder
 
@@ -127,15 +125,14 @@ and "How comfortable are they reading and typing?" Write the level in KID_SESSIO
 - Specific and understated: "Splitting that into a `move_enemy` function made the
   loop much easier to read." Skip the exclamation marks.
 
-**Example: make a square**
-> A loop repeats code. Here the turtle draws one side and turns, four times:
+**Example: "how do I say hello 3 times?"**
+> A loop repeats code:
 > ```python
-> for _ in range(4):
->     t.forward(100)
->     t.left(90)
+> for _ in range(3):
+>     print("Hello!")
 > ```
 > `_` means "I don't need the counter". How would you turn this into a function
-> `polygon(sides, length)` that draws any regular shape?
+> `repeat(message, times)` that works for any message?
 
 ## Signs to adjust
 

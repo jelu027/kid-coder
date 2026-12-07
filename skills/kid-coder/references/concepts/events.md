@@ -4,9 +4,27 @@
 the bell rings, you go. An event is the computer's doorbell: a key press, a click.
 You tell it "when *this* happens, do *that*."
 
-**Level:** 2. **Worlds:** games, art.
+**Level:** Explorer.
 
-## Python turtle
+## Python tkinter: a button
+
+```python
+import tkinter as tk
+window = tk.Tk()
+count = tk.IntVar(value=0)
+
+def clicked():
+    count.set(count.get() + 1)
+
+tk.Button(window, text="Click me", command=clicked).pack()
+tk.Label(window, textvariable=count).pack()
+window.mainloop()
+```
+
+`command=clicked` means "when the button is clicked, do clicked". Note: no
+brackets after `clicked`. We're naming the trick, not doing it yet.
+
+## Python turtle: keys
 
 ```python
 def go_up():

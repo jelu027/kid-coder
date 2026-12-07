@@ -6,61 +6,68 @@ A milestone is a small goal the kid can **run and see**. A session usually has
 ## Rules
 
 1. **Runnable.** After every milestone, the program runs without errors and does
-   something new the kid can see or play.
+   something new the kid can see or try.
 2. **One new thing.** Each milestone adds one feature or one concept.
-3. **Visible early.** Milestone 1 shows something on screen in about 10 minutes.
-4. **Kid words.** Write milestones how the kid would say them: "The turtle moves
-   with arrows", not "Implement keyboard event handlers".
+3. **Visible early.** Milestone 1 shows something within about 10 minutes.
+4. **Kid words.** Write milestones how the kid would say them: "The timer counts
+   down", not "Implement a countdown loop".
 5. **A bonus at the end.** The last one is optional, for kids who race ahead.
 
 ## Shape of a good plan
 
-1. **Hello screen.** Something appears (a shape, a title, the first story line).
-2. **It does something.** Moves, draws, asks a question.
-3. **The fun core.** The thing the kid most wanted.
-4. **A goal.** Score, win message, ending.
+1. **Hello.** Something appears (a question, a heading, a window, a shape).
+2. **It does something.** Asks, calculates, reacts to a click.
+3. **The core.** The part the kid most wanted.
+4. **A result.** A score, an answer, a finished page, a "done!" message.
 5. **Make it theirs.** Colours, names, jokes, random surprises.
-6. **Bonus.** Speed-up, second level, play again.
+6. **Bonus.** Save it, repeat it, add a level.
 
 ## Examples
 
-**Guessing game (Starter, Python text)**
+**Calculator (Starter, Python in the terminal)**
+1. The program asks for two numbers
+2. It prints their sum
+3. It asks which sum to do (+ - × ÷)
+4. It does the right one with if/elif
+5. Bonus: it keeps going until you type "stop"
+
+**Homework timer (Explorer, tkinter)**
+1. A window with a big number
+2. The number counts down every second
+3. "Break time!" appears at zero
+4. A Start button
+5. Bonus: choose 5, 10 or 20 minutes
+
+**Fan page (Starter, HTML + CSS)**
+1. A heading and one paragraph show in the browser
+2. A list of three favourite facts
+3. Colours and a font they choose
+4. A second section with a "fun fact" box
+5. Bonus: a button that shows a random fact (JavaScript)
+
+**Flashcards (Builder, Python with files)**
+1. Questions and answers in a dictionary; ask one
+2. Ask them all in random order
+3. Keep a list of the ones you missed
+4. Load the cards from a JSON file
+5. Bonus: practise only the missed ones
+
+**Guess my number (Starter, Python in the terminal)**
 1. The computer says hello and asks for a guess
 2. It picks a secret number and says if you're right
 3. It says "higher" or "lower"
 4. It keeps asking until you get it
 5. Bonus: count how many guesses it took
 
-**Spiral art (Explorer, turtle)**
-1. Draw one line and turn
-2. Repeat it with a loop to make a shape
-3. Make each line longer than the last (spiral)
-4. Rainbow colours from a list
-5. Bonus: click to draw a new spiral where you click
-
-**Snake (Builder, turtle)**
-1. A snake head that moves on its own with a timer
-2. Arrow keys change direction
-3. Food appears at a random spot; eating it adds a segment
-4. Game over when it hits a wall or itself
-5. Bonus: a high score saved to a file in the project folder
-
-**Choose-your-own adventure (Starter, Python text)**
-1. Print the story opening
-2. Ask left or right
-3. Two different endings
-4. A second choice in one of the paths
-5. Bonus: "Play again?"
-
 ## Writing milestones in KID_SESSION.md
 
 ```markdown
 ## Milestones
-- [x] 1. A turtle appears
-- [x] 2. Arrow keys move it
-- [ ] 3. Space drops a block   <- current
-- [ ] 4. Number keys change colour
-- [ ] 5. Bonus: clear key
+- [x] 1. The program asks for two numbers
+- [x] 2. It prints their sum
+- [ ] 3. It asks which sum to do   <- current
+- [ ] 4. It does the right one
+- [ ] 5. Bonus: keep going until "stop"
 ```
 
 Tick them off as you go. Re-read this list when unsure what's next.

@@ -84,13 +84,34 @@ Any agent in the [`skills` CLI agent list](https://github.com/vercel-labs/skills
 works the same way. If your agent doesn't support skills, point it at
 `skills/kid-coder/SKILL.md` and ask it to follow that file.
 
+## The kid layout (VS Code and Cursor)
+
+Projects made with `scripts/new_project.py` include a `.vscode` folder so your
+kid sees one screen: the code on the left, the coach on the right, output
+underneath.
+
+- **Run:** Ctrl+Shift+B (Cmd+Shift+B on a Mac) runs `main.py` or opens
+  `index.html`. It's a plain VS Code task, so it needs no extensions.
+- **Calm editor:** big text, autosave, no minimap or breadcrumbs, no AI
+  autocomplete (`editor.inlineSuggest.enabled: false`, Copilot off), so the kid
+  really types every line.
+- **Coach on the right:** open your agent's panel there. That's the Claude Code
+  extension, Copilot Chat, or Cursor's agent. Claude Code in a terminal works too:
+  drag the terminal panel to the right side.
+- **Trust the folder** when asked, or the run key won't work.
+- **Cursor:** also switch off Cursor Tab (bottom-right) for kid sessions; its
+  suggestions aren't controlled by the settings file.
+
+`python3 scripts/new_project.py my-project --open` creates the project and opens
+it in VS Code or Cursor in one go.
+
 ## Feature matrix
 
 | Feature | Where it lives | Claude Code + plugin | Other agents |
 |---|---|:-:|:-:|
 | Coaching (kid types, 1-3 line steps, specific praise) | `skills/kid-coder` | ✅ | ✅ |
 | Planner (shrink any idea, runnable milestones) | `skills/kid-project-planner` | ✅ | ✅ |
-| Levels guide, concepts, worlds, error puzzles | skill `references/` | ✅ | ✅ |
+| Levels guide, concepts, learning path, tools, error puzzles | skill `references/` | ✅ | ✅ |
 | Session memory `KID_SESSION.md`, parent report `PROGRESS.md` | written by the agent | ✅ | ✅ |
 | Safety rules (folder, installs, network, content, privacy, feelings) | skill instructions | ✅ | ✅ |
 | Start/hint/end commands | `claude-code/commands` | ✅ | say it in words |

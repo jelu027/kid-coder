@@ -7,6 +7,18 @@ All notable changes to kid-coder are listed here. The format follows
 ## [Unreleased]
 
 ### Changed
+- The skill is about learning to code in general, not mostly games. The three
+  "worlds" are replaced by `references/tools.md` (terminal Python, tkinter
+  windows, turtle, HTML/CSS/JavaScript, files, safe-list libraries) and a
+  step-by-step `references/learning-path.md` for kids who want to "just learn".
+- New concept guides: strings, lists and dictionaries, functions, files,
+  classes, algorithms. Examples across the skills now use everyday programs
+  (quizzes, calculators, timers, web pages) as well as games.
+- The planner treats every kind of project equally, with a broader idea list.
+- Kid layout: `new_project.py` now makes `python`, `window`, `web` or `turtle`
+  projects with a `.vscode` folder (big text, autosave, no AI autocomplete,
+  Ctrl+Shift+B to run), and `--open` opens them in VS Code or Cursor. The coach
+  creates empty files and runs programs so the kid can focus on the code.
 - Coaching now adapts to three experience levels (Starter, Explorer, Builder)
   instead of age. The coach asks the parent how much coding the kid has done,
   never their age, and adjusts as it goes. `references/age-guide.md` is now

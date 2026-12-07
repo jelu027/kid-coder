@@ -20,19 +20,18 @@ created on line 8).
 ## Commands and the bit in brackets
 
 **Analogy:** Giving orders to a robot. The command is the action; the bit in
-brackets is the detail: *walk* (how far?), *say* (what?).
+brackets is the detail: *say* (what?), *round* (which number?).
 
 ```python
-import turtle
-t = turtle.Turtle()
-t.forward(100)
+print("Hello!")
+print(round(3.7))
 ```
 
-`forward` is the command. `100` in the brackets says how far.
-For Explorers and Builders, you can call the bracket part an *argument*.
+`print` and `round` are commands. The bit in the brackets tells them what to
+work on. For Explorers and Builders, you can call it an *argument*.
 
-**Try it:** Change 100 to 300.
-**Common slips:** Missing brackets (`t.forward 100`), capital letters (`T.Forward`).
+**Try it:** Print your own message. What does `round(2.5)` give?
+**Common slips:** Missing brackets (`print "hi"`), capital letters (`Print`).
 
 ## Text vs numbers
 
@@ -81,7 +80,7 @@ print("Welcome, " + name + "!")
 Keep inputs harmless: names of heroes, favourite colours, numbers. Not real
 personal info.
 
-## Making your own commands (functions), level 2
+## Making your own commands (functions, Explorer)
 
 Introduce when the kid is copying the same lines over and over.
 

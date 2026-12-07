@@ -3,7 +3,7 @@
 
 Checks whether this computer is ready for a kid-coder session:
   - Python 3 is new enough
-  - turtle and tkinter (the drawing window) are available
+  - tkinter (program windows) and turtle drawing are available
   - a screen is available to open windows on
   - which Python commands work (the optional Claude Code hooks need one)
 
@@ -65,7 +65,7 @@ def check_turtle():
     try:
         import tkinter  # noqa: F401
     except ImportError:
-        lines.append(WARN + "The drawing window (tkinter) is missing, so turtle can't draw.")
+        lines.append(WARN + "The window toolkit (tkinter) is missing, so window and turtle programs can't open.")
         lines.extend(tk_fix_lines())
         lines.append(INFO + "Until then, the kid can still make text games and stories,")
         lines.append(INFO + "or browser projects (HTML files).")
@@ -76,19 +76,19 @@ def check_turtle():
         lines.append(WARN + "turtle is missing from this Python.")
         lines.extend(tk_fix_lines())
         return False, lines
-    lines.append(OK + "turtle and the drawing window (tkinter) are available.")
+    lines.append(OK + "Windows (tkinter) and turtle drawing are available.")
     return True, lines
 
 
 def check_display():
     osname = system_name()
     if osname in ("Windows", "macOS"):
-        return True, [OK + "A screen is available for turtle windows."]
+        return True, [OK + "A screen is available for program windows."]
     if os.environ.get("DISPLAY") or os.environ.get("WAYLAND_DISPLAY"):
-        return True, [OK + "A screen is available for turtle windows."]
+        return True, [OK + "A screen is available for program windows."]
     return False, [
         WARN + "No screen found (this looks like a remote or text-only session).",
-        INFO + "Turtle windows need a desktop. Run kid-coder on a computer with a screen,",
+        INFO + "Windows (tkinter, turtle) need a desktop. Use a computer with a screen,",
         INFO + "or stick to text and browser projects here.",
     ]
 

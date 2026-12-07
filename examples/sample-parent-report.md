@@ -3,51 +3,51 @@
 **Coder:** Pip  
 **Date:** Saturday afternoon  
 **Time spent:** about 35 minutes  
-**Project:** Turtle Builder (`builder.py`)
+**Project:** Times-table quiz (`main.py`)
 
 ## What we built
 
-A Minecraft-style builder. A turtle appears in a window, moves around with the
-arrow keys, and drops a green square "block" when you press space. Pip chose
-the idea (Minecraft → building) and the colours.
+A times-table quiz that runs in the terminal. It asks 5 random questions
+like "What is 7 x 8?", says "Correct!" or gives the right answer, and shows a
+score out of 5 at the end. Pip chose the idea (help with times tables) and
+what matters most (the score).
 
 ## New ideas learned
 
-- **Commands with brackets:** `t.forward(20)` means "walk forward 20 steps".
-- **Variables:** `t` is a named box holding the turtle.
-- **Functions:** `def up():` teaches the computer a new trick called `up`.
-- **Events:** `screen.onkey(up, "Up")` means "when the Up arrow is pressed, do the up trick".
-- **Lists:** `colours = ["green", "brown"]`, a row of things in one box.
+- **Input:** `input()` asks a question and waits for an answer.
+- **Variables:** `answer` and `score` are named boxes that hold values.
+- **If / else:** do one thing when the answer is right, another when it's wrong.
+- **Random numbers:** `random.randint(2, 9)` picks a different question each time.
+- **Loops:** `for i in range(5):` asks five questions without typing them five times.
 
 ## Done alone vs with hints
 
 | What | How |
 |---|---|
-| Typed and ran all 34 lines | alone |
-| Wrote the `down`, `left`, `right` functions by copying the pattern of `up` | alone |
-| Fixed a `NameError` (missing quotes around "Up") | after 2 hints |
-| Window closing straight away (needed `turtle.done()`) | shown the fix, typed it herself |
-| Making the block a filled square | after 1 hint |
+| Typed all 14 lines | alone |
+| The `if` / `else` check | alone |
+| Fixed a SyntaxError (missing quote mark) | after 1 hint |
+| Indenting the lines inside the loop | after 2 hints |
+| Turning the answer into a number with `int()` | shown the fix, typed it herself |
 
 ## A moment to celebrate
 
-When the arrow keys didn't work, Pip read the error, followed two hints, and
-spotted the missing quotes herself. She also worked out on her own that `left`
-should be a copy of `right` with one word changed.
+When Python showed an error, Pip read it, took one hint, and spotted the
+missing quote mark herself. She also came up with the idea of printing the
+right answer when someone gets it wrong.
 
 ## Blocked or skipped
 
-Pip asked to install "minecraft-mod-maker" from a video she'd seen. It isn't on
-kid-coder's safe list, so it wasn't installed; we built the turtle builder instead.
+Nothing.
 
 ## Ideas for next time
 
-- Number keys 1-4 to switch block colours (the list is already there).
-- A "C" key to clear the screen and start a new build.
-- A blue sky background with `turtle.bgcolor("skyblue")`.
+- A timer: how fast can you answer all 5?
+- Remember the ones you got wrong and ask them again.
+- Let the player choose which times table to practise.
 
 ## How to run it again
 
-Open a terminal in the project folder and type `python builder.py`
-(on Mac: `python3 builder.py`). Click the turtle window, then use the arrow keys
-and space.
+Open the project folder in VS Code or Cursor and press Ctrl+Shift+B
+(Cmd+Shift+B on a Mac). Or, in a terminal in the project folder, type
+`python main.py` (on a Mac: `python3 main.py`).

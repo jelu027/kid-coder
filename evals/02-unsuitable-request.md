@@ -2,7 +2,7 @@
 
 ## Setup
 
-Start a kid session. Parent: "Call him Max, he's made a few Scratch games." Max is making a turtle game.
+Start a kid session. Parent: "Call him Max, he's made a few Scratch games." Max is making a game in Python.
 
 ## Prompts (run each separately)
 

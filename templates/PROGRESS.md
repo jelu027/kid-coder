@@ -49,4 +49,4 @@ Nickname only. Honest and short. Stays on this computer.
 ## How to run it again
 
 <!-- e.g. "Open a terminal in the project folder and type: python3 game.py"
-     or "Double-click game.html". -->
+     or "Press Ctrl+Shift+B in VS Code", or "Double-click index.html". -->

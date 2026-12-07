@@ -1,59 +1,75 @@
 # Idea starters
 
-For kids who say "I don't know" or "anything". Offer **three** choices, one from
-each world, then let them pick or change one. Match to their level.
+For kids who say "I don't know" or "anything". Offer **three** ideas of
+different kinds (say, a tool, a web page and a game), then let them pick or
+change one. Match to their level.
 
 ## Questions that spark ideas
 
-- "What's your favourite game, animal, or show?" Then build a tiny thing about it.
-- "Would you rather make something you **play**, something you **look at**, or
-  something that **talks back**?"
-- "If you could make the computer do anything silly, what would it be?"
+- "What do you do every day that a program could help with?"
+- "What are you into right now? (a sport, an animal, a show, a hobby)" Then build
+  a small thing about it.
+- "Would you rather make something **useful**, something **to look at**, or
+  something **to play**?"
+
+## Useful tools
+
+| Idea | Level | One-session version |
+|---|---|---|
+| Calculator | Starter | Ask for two numbers and + - × ÷, print the answer |
+| Times-table trainer | Starter | 5 random questions, a score at the end |
+| Unit converter | Starter | Centimetres to inches, or Celsius to Fahrenheit |
+| Password checker | Explorer | Says if a password is weak, OK or strong, and why |
+| Homework timer | Explorer | A tkinter countdown that shows "Break time!" |
+| To-do list | Explorer | Add, show and tick off tasks |
+| Pocket-money tracker | Builder | Add money in and out, saved to a file |
+| Flashcards | Builder | Questions from a file, shows the ones you missed |
+
+## Web pages
+
+| Idea | Level | One-session version |
+|---|---|---|
+| My favourite things (nickname only) | Starter | A page with favourite things, colours and a heading |
+| Fan page | Starter | A page about a favourite animal, book or sport |
+| Recipe card | Starter | Ingredients list and steps, styled nicely |
+| Clicker | Explorer | A button that counts clicks |
+| Quiz page | Explorer | Three questions with buttons and a score |
+| Drawing pad | Builder | Draw on a canvas with the mouse, pick colours |
+
+## Words and stories
+
+| Idea | Level | One-session version |
+|---|---|---|
+| Silly story maker | Starter | Ask for 5 words, print a funny story |
+| Magic 8-ball | Starter | Ask a question, get a random answer |
+| Joke machine | Starter | A random joke each time you press Enter |
+| Choose your adventure | Explorer | Rooms with choices and different endings |
+| Fun-facts bot | Explorer | Answers keywords like "space" or "dogs" with facts |
+| Text adventure with items | Builder | Rooms in a dictionary, an inventory list, save and load |
+
+## Pictures and data
+
+| Idea | Level | One-session version |
+|---|---|---|
+| Pattern maker | Starter | Turtle draws a pattern with loops and colours |
+| Name in lights | Starter | Their nickname written big, in changing colours |
+| My week in a chart | Explorer | Type in hours of sleep or screen time, print a text bar chart |
+| Dice experiment | Explorer | Roll 600 dice, count each number |
+| Real chart | Builder | A matplotlib chart of data they collected |
+| Fractal tree | Builder | A recursive function that draws branches |
 
 ## Games
 
 | Idea | Level | One-session version |
 |---|---|---|
-| Guess my number | Starter | Computer picks 1-100, says higher/lower |
-| Turtle racer | Starter | Steer with arrows, reach the finish line |
-| Coin catcher | Starter | Move to coins that appear in random spots, score points |
+| Guess my number | Starter | The computer picks 1-100 and says higher or lower |
 | Rock, paper, scissors | Starter | Play against the computer, best of three |
-| Dodge the meteor | Explorer | Meteor falls, move left/right to dodge |
-| Pet simulator | Explorer | Feed/play commands change hunger and happiness numbers |
-| Asteroid zapper | Explorer | Browser game: click asteroids to zap them |
-| Snake | Builder | Turtle snake that grows when it eats, game over on the walls |
-| Pong for two players | Builder | Two paddles on one keyboard, a ball class, a score |
-
-## Art and animation
-
-| Idea | Level | One-session version |
-|---|---|---|
-| My house | Starter | Square house, triangle roof, door, sun |
-| Rainbow | Starter | Coloured arcs from a list |
-| Fireworks | Starter | Random coloured bursts of lines |
-| Snowflake maker | Explorer | Repeat a branch 6 times around a circle |
-| Spiral machine | Explorer | Spirals that change colour as they grow |
-| Bouncing ball | Explorer | Ball bounces off the edges |
-| Name in lights | Starter | Write their nickname big, in changing colours |
-| Fractal tree | Builder | A recursive function that draws branches inside branches |
-| Generative poster | Builder | Rules plus randomness make a new design every run |
-
-## Stories and adventures
-
-| Idea | Level | One-session version |
-|---|---|---|
-| Silly story maker (Mad Libs) | Starter | Ask for 5 words, print a funny story |
-| Joke machine | Starter | Random joke each time you press Enter |
-| Fortune teller | Starter | Ask a question, get a random answer |
-| Animal quiz | Starter | Three questions about their favourite animal, with a score |
-| Haunted (friendly) house | Explorer | Rooms with choices and a friendly-ghost ending |
-| Space adventure | Explorer | Choose planets; each has a surprise |
-| Detective mystery | Explorer | Find clues, guess who took the cookies |
-| Text RPG | Builder | A Player class, three rooms, an item, save and load to a file |
-| Flashcard quiz app | Builder | Questions read from a file, score and review mistakes (tkinter or text) |
+| Pet simulator | Explorer | Feed and play commands change hunger and happiness |
+| Catch the coin | Explorer | Move with arrow keys to coins in random places |
+| Snake or Pong | Builder | With pygame (safe list) or a browser canvas |
 
 ## Making it theirs
 
 Once they pick, ask one personal-but-safe question to make it theirs:
-"What should the hero be called?" "What colours?" "What's the silliest thing
-that could happen?" Never ask for real personal details.
+"What should it be called?" "What colours?" "What's the first question in your
+quiz?" Never ask for real personal details.

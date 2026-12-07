@@ -1,40 +1,33 @@
 # Concept index
 
-Teach concepts **just in time**, when the kid's project needs them, never as a
-lesson up front. Use [how-to-explain-any-concept.md](how-to-explain-any-concept.md)
-for any concept, listed here or not.
+Teach concepts **just in time**, when the kid's project needs them, or in
+order when they're following the [learning path](../learning-path.md). Use
+[how-to-explain-any-concept.md](how-to-explain-any-concept.md) for any concept,
+listed here or not.
 
-**Level:** 1 = first session, 2 = once basics feel easy, 3 = when they ask for more.
-**Worlds:** G = games, A = art and animation, S = stories and adventures.
-
-| Concept | Group | Level | Worlds | File |
-|---|---|---|---|---|
-| Sequence (code runs top to bottom) | Foundations | 1 | G A S | [1-foundations.md](1-foundations.md) |
-| Commands and the bit in brackets | Foundations | 1 | G A S | [1-foundations.md](1-foundations.md) |
-| Text vs numbers | Foundations | 1 | G A S | [1-foundations.md](1-foundations.md) |
-| Variables (named boxes) | Foundations | 1 | G A S | [1-foundations.md](1-foundations.md) |
-| Input and output (`print`, `input`) | Foundations | 1 | G S | [1-foundations.md](1-foundations.md) |
-| Making your own commands (functions) | Foundations | 2 | G A S | [1-foundations.md](1-foundations.md) |
-| If / else | Making decisions | 1 | G S | [2-making-decisions.md](2-making-decisions.md) |
-| Comparisons (`==`, `<`, `>`) | Making decisions | 1 | G S | [2-making-decisions.md](2-making-decisions.md) |
-| Elif (more than two choices) | Making decisions | 2 | G S | [2-making-decisions.md](2-making-decisions.md) |
-| And / or / not | Making decisions | 2 | G S | [2-making-decisions.md](2-making-decisions.md) |
-| Repeat N times (`for` / `range`) | Repeating | 1 | G A | [3-repeating.md](3-repeating.md) |
-| Repeat until (`while`) | Repeating | 2 | G S | [3-repeating.md](3-repeating.md) |
-| Loop over a list | Repeating | 2 | G A S | [3-repeating.md](3-repeating.md) |
-| Game loop | Repeating | 2 | G A | [3-repeating.md](3-repeating.md) |
-| Events (key presses, clicks) | Events | 2 | G A | [events.md](events.md) |
-| State (score, lives, where things are) | State | 2 | G S | [state.md](state.md) |
-| Lists and dictionaries as state | State | 3 | G S | [state.md](state.md) |
-| Randomness | Randomness | 1 | G A S | [randomness.md](randomness.md) |
-| Coordinates (x and y) | Coordinates | 1 | G A | [coordinates.md](coordinates.md) |
-| Debugging (finding bugs) | Debugging | 1 | G A S | [debugging.md](debugging.md) |
-
-## Suggested order (not a curriculum)
-
-Most first projects touch: sequence → commands → variables → one of
-(loops for art, if/else for stories, coordinates for games).
-Follow the kid's project, not this list.
+| Concept | Level | File |
+|---|---|---|
+| Sequence (code runs top to bottom) | Starter | [1-foundations.md](1-foundations.md) |
+| Commands and the bit in brackets | Starter | [1-foundations.md](1-foundations.md) |
+| Variables (named boxes) | Starter | [1-foundations.md](1-foundations.md) |
+| Input and output (`print`, `input`) | Starter | [1-foundations.md](1-foundations.md) |
+| Text and numbers, joining text | Starter | [strings.md](strings.md) |
+| String tricks (length, upper, slicing) | Explorer | [strings.md](strings.md) |
+| If / else, comparisons | Starter | [2-making-decisions.md](2-making-decisions.md) |
+| Elif, and / or / not | Explorer | [2-making-decisions.md](2-making-decisions.md) |
+| Repeat N times (`for` / `range`) | Starter | [3-repeating.md](3-repeating.md) |
+| Repeat until (`while`) | Explorer | [3-repeating.md](3-repeating.md) |
+| Randomness | Starter | [randomness.md](randomness.md) |
+| Lists | Explorer | [lists-and-dictionaries.md](lists-and-dictionaries.md) |
+| Dictionaries | Explorer | [lists-and-dictionaries.md](lists-and-dictionaries.md) |
+| Functions, parameters, return | Explorer | [functions.md](functions.md) |
+| Events (clicks, key presses) | Explorer | [events.md](events.md) |
+| State (what the program remembers) | Explorer | [state.md](state.md) |
+| Coordinates (x and y) | Explorer | [coordinates.md](coordinates.md) |
+| Files and JSON | Builder | [files.md](files.md) |
+| Classes and objects | Builder | [classes.md](classes.md) |
+| Algorithms (search, sort, count) | Builder | [algorithms.md](algorithms.md) |
+| Debugging | Every level | [debugging.md](debugging.md) |
 
 ## Recording progress
 

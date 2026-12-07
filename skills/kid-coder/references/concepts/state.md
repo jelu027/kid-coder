@@ -53,23 +53,11 @@ Browser:
 document.getElementById("score").textContent = "Score: " + score;
 ```
 
-## Lists and dictionaries (level 3)
+## Lists and dictionaries (Explorer and up)
 
-**List**, a row of lockers, numbered from 0:
-
-```python
-inventory = ["torch", "map"]
-inventory.append("key")
-```
-
-**Dictionary**, a backpack with labelled pockets:
-
-```python
-player = {"name": "Biscuit", "lives": 3, "coins": 0}
-player["coins"] = player["coins"] + 5
-```
-
-Great for adventures (rooms, inventory) and games with many enemies.
+When there's a lot to remember (a to-do list, an inventory, many players),
+keep it in a list or dictionary. See [lists-and-dictionaries.md](lists-and-dictionaries.md),
+and [files.md](files.md) to remember it between runs.
 
 ## Common slips
 

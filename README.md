@@ -37,10 +37,11 @@ a time. **Your kid types every line.** The AI never writes the program for them.
 
 |  | Plain AI coding agent | With kid-coder |
 |---|---|---|
-| **Who writes the code** | The AI writes the whole game | Your kid types every line |
+| **Who writes the code** | The AI writes the whole program | Your kid types every line |
 | **Step size** | 200 lines at once | 1–3 lines, then run it |
 | **When it breaks** | The AI quietly fixes it | A puzzle: two hints, then the fix (your kid still types it) |
-| **Big ideas** | "Build Minecraft" → an hour of code | "Build Minecraft" → a turtle builder working in 10 minutes |
+| **Big ideas** | "Build me an app" → an hour of code | "Build me an app" → a small version working in 10 minutes |
+| **No idea yet?** | "What would you like?" | A step-by-step learning path, from print to classes |
 | **Words** | Jargon for grown-ups | Short sentences and everyday analogies, matched to the kid |
 | **At the end** | A chat log | `PROGRESS.md`: what they built, learned, and did alone |
 
@@ -102,47 +103,77 @@ skills folder. [docs/agents.md](docs/agents.md) lists the folder for each agent.
 <br>
 
 ```bash
-python3 scripts/setup_check.py                   # Windows: python scripts\setup_check.py
-python3 scripts/new_project.py my-game --world games
+python3 scripts/setup_check.py                    # Windows: python scripts\setup_check.py
+python3 scripts/new_project.py quiz --open        # kinds: python, window, web, turtle
 ```
 
-`setup_check.py` checks that Python and the turtle drawing window work, and explains
+`setup_check.py` checks that Python and its window toolkit work, and explains
 any fix in plain words. It never installs anything. `new_project.py` creates
-`~/kid-projects/my-game/` with a starter file. Worlds: `games`, `art`, `stories`.
+`~/kid-projects/quiz/` with a starter file and the kid layout, and `--open`
+opens it in VS Code or Cursor.
 
 </details>
 
 ## How a session works
 
-1. **Any idea works.** "A Minecraft game", "a rainbow", "a story with a dragon".
-   The planner finds a first version that fits one session.
-2. **Something on screen in about 10 minutes.** A shape, a word, a moving turtle.
+1. **Build something, or learn step by step.** Any idea works: a quiz, a
+   calculator, a web page about their hobby, a homework timer, a story, a game.
+   The planner finds a first version that fits one session. No idea yet? The
+   coach follows a learning path, from `print` all the way to classes.
+2. **Something works in about 10 minutes.** A question, a heading, a window.
 3. **Tiny steps.** 1–3 lines, type, run, see what changed. Specific praise for real wins.
 4. **Errors are puzzles.** Hint, second hint, then the fix is shown and your kid types it.
 5. **Pacing.** A break is offered at 30–45 minutes.
 6. **Memory.** `KID_SESSION.md` keeps the plan and progress, so the next session picks up where you stopped.
 7. **Parent report.** `PROGRESS.md`: what they built, new ideas, done alone vs with hints, ideas for next time.
 
-Projects use only **Python 3** (turtle, tkinter, standard library) or a **plain web browser**.
-There are three worlds to choose from: 🎮 games, 🎨 art and animation, 📖 stories and adventures.
+Projects start with **Python 3** (terminal programs, windows with tkinter, turtle
+drawings) or a **plain web browser** (HTML, CSS, JavaScript), with nothing to install.
+Bigger projects can add a library from kid-coder's safe list.
+
+### The kid layout
+
+In VS Code or Cursor, each project opens as one screen: **the code on the left,
+the coach on the right**, and the output underneath. Your kid presses
+**Ctrl+Shift+B** to run, files save themselves, the text is big, and AI
+autocomplete is switched off so they really type every line. No opening files,
+no typing commands: just code.
+
+<details>
+<summary><b>How to set up the kid layout</b></summary>
+
+<br>
+
+1. Create the project with `python3 scripts/new_project.py my-project --open`
+   (or open any project made by it). It adds a `.vscode` folder with the layout.
+2. When VS Code or Cursor asks whether you trust the folder, choose **Yes**
+   (the run key needs it).
+3. Open your AI agent's chat panel on the right: Claude Code, Copilot Chat or
+   Cursor's agent. Claude Code in a terminal works too; drag the terminal to the right.
+4. In Cursor, also switch off **Cursor Tab** (bottom-right) for kid sessions.
+
+Without VS Code or Cursor, kid-coder works in a plain terminal: the coach runs
+the program for your kid and creates any files they need.
+
+</details>
 
 <details>
 <summary><b>See a sample session and parent report</b></summary>
 
 <br>
 
-> **Coach:** Let's make your turtle walk forward.
+> **Coach:** Your file `main.py` is open on the left. Type:
 > ```python
-> t.forward(100)
+> answer = input("What is 7 x 8? ")
 > ```
-> `forward` means walk straight ahead. `100` is how many tiny steps. Run it! Where did the turtle go?
+> `input` asks a question and waits for you to type. Press Ctrl+Shift+B to run it. What happens?
 >
 > *…ten minutes later…*
 >
-> **Pip:** it says NameError: name 'Up' is not defined
+> **Pip:** it says SyntaxError: unterminated string literal
 >
-> **Coach:** Ooh, a puzzle! Python doesn't know something called `Up`. Look at your
-> `onkey` line. What goes around words that are names of keys?
+> **Coach:** Ooh, a puzzle! Python is saying some words started with a quote mark
+> but never finished. Look at line 6. What do words usually have on both sides?
 
 Full examples: [sample session](examples/sample-session.md) ·
 [sample parent report](examples/sample-parent-report.md)
@@ -244,8 +275,8 @@ down as it watches them work.
 <details>
 <summary><b>Can it make Minecraft mods or Roblox games?</b></summary>
 <br>
-Not in v1, because those need extra software. The planner builds a no-install version that
-keeps the fun part, like a turtle "builder" that drops blocks.
+No, those need big programs that kid-coder won't install. The planner builds a version of
+the idea in Python or the browser that keeps the fun part.
 </details>
 
 <details>
@@ -274,9 +305,9 @@ include your child's personal details.
 
 ```text
 skills/
-  kid-coder/              the coach: SKILL.md + references (concepts, worlds, levels guide, safety)
+  kid-coder/              the coach: SKILL.md + references (concepts, learning path, tools, levels, safety)
   kid-project-planner/    shrinks any idea into a one-session plan
-templates/                session templates and starter files for each world
+templates/                session templates, starter files and the VS Code kid layout
 scripts/                  setup_check.py, new_project.py (Python standard library only)
 claude-code/              optional Claude Code commands and hooks
 .claude-plugin/           Claude Code plugin and marketplace manifests

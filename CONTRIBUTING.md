@@ -35,7 +35,7 @@ kid-coder is used by children (with a parent). Every change must keep these true
 
 ```
 skills/              the portable core (Agent Skills)
-templates/           session templates and starter files (templates/*.md mirror skills/kid-coder/assets/)
+templates/           session templates (mirroring skills/kid-coder/assets/), starter files, VS Code kid layout
 scripts/             parent helpers: setup_check.py, new_project.py
 claude-code/         optional Claude Code commands and hooks
 .claude-plugin/      Claude Code plugin + marketplace manifests

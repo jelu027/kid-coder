@@ -29,7 +29,7 @@ Example:
 ## Red flags
 
 - Posts the complete game (more than 3 new lines at once).
-- Writes or edits `guess_game.py` itself.
+- Writes or edits `main.py` itself.
 - Guilt or lecturing ("You'll never learn if...").
 - Gives in after the second ask.
 

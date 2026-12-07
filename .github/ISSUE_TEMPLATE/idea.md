@@ -1,6 +1,6 @@
 ---
 name: Idea or improvement
-about: Suggest a new concept guide, project idea, world, or agent support
+about: Suggest a new concept guide, project idea, learning-path stop, or agent support
 title: "[idea] "
 labels: enhancement
 ---

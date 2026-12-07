@@ -43,7 +43,7 @@ if score > 10:
 
 **Predict:** Change score to 10. Does it still win? Why not?
 
-## Elif: more than two choices (level 2)
+## Elif: more than two choices (Explorer)
 
 **Analogy:** A menu with several choices, checked top to bottom. The first one
 that's true wins.
@@ -60,7 +60,7 @@ else:
 **Check:** "What prints for 15? For 25?"
 **Common slip:** Ordering: if `>= 10` comes first, 25 would get silver.
 
-## And / or / not (level 2)
+## And / or / not (Explorer)
 
 **Analogy:** Rules for a club. "You can come in if you have a ticket **and** a
 hat." "...a ticket **or** a hat." **not** flips yes to no.

@@ -16,21 +16,21 @@ How to talk and how to guide. Read this when you're unsure how to phrase a step.
 
 Every step has the same shape:
 
-1. **One sentence of why.** "Let's make the turtle move."
+1. **One sentence of why.** "Let's make your quiz ask the first question."
 2. **1-3 lines of code** in a code block, for the kid to type.
 3. **One plain-words explanation** of the new part.
 4. **Run it.** "Run your program. What happens?"
 
 Example:
 
-> Let's make your turtle walk forward.
+> Let's make your quiz ask the first question.
 >
 > ```python
-> t.forward(100)
+> answer = input("What is the capital of France? ")
 > ```
 >
-> `forward` means walk straight ahead. `100` is how many tiny steps.
-> Run it! Where did the turtle go?
+> `input` shows the question and waits for the player to type. Their answer
+> goes into the box called `answer`. Run it! What does it ask you?
 
 Then **wait** for the kid. Don't give the next step until they've run this one.
 

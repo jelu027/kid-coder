@@ -10,19 +10,19 @@ the loop feels like a superpower, not a rule.
 **Analogy:** "Do 10 jumping jacks." You know how many before you start.
 
 ```python
-for i in range(4):
-    t.forward(100)
-    t.left(90)
+for i in range(3):
+    print("Hip hip hooray!")
 ```
 
-The indented lines repeat 4 times.
+The indented line repeats 3 times.
 
-**Try it:** Change to `range(6)` and `left(60)`. What shape now?
-**Check:** "How would you make it draw 8 sides?"
-**Common slips:** Forgetting the `:` or the indent; putting the turn outside the loop.
-**For Explorers and up:** `i` counts 0, 1, 2, 3. Use it: `t.forward(10 * i)` makes a spiral.
+**Try it:** Make it cheer 10 times. Then add a second indented line.
+**Check:** "How would you print the numbers 1 to 5?"
+**Common slips:** Forgetting the `:` or the indent; putting a line outside the loop by accident.
+**For Explorers and up:** `i` counts 0, 1, 2... Use it: print the 7 times table
+with `print(i, "x 7 =", i * 7)`. With turtle, `t.forward(10 * i)` makes a spiral.
 
-## Repeat until: `while` (level 2)
+## Repeat until: `while` (Explorer)
 
 **Analogy:** "Keep stirring *until* the chocolate melts." You don't know how many
 times; you check each time.
@@ -39,7 +39,7 @@ print("You got it!")
 That's OK: show the kid how to stop a program (Ctrl+C in the terminal, or close
 the window). Make it a fun discovery, not a scare.
 
-## Loop over a list (level 2)
+## Loop over a list (Explorer)
 
 **Analogy:** Going through your backpack one item at a time.
 
@@ -52,24 +52,23 @@ for c in colours:
 
 **Try it:** Add their favourite colour to the list.
 
-## The game loop (level 2)
+## The animation loop (Explorer)
 
-Every game and animation is one big loop: **check input → update things → draw → wait → repeat.**
+Every animation, game or live clock is one big loop: **check input → update things → draw → wait → repeat.**
 
 **Analogy:** A flip-book. Each page moves the drawing a tiny bit; flipping fast
 makes it look alive.
 
-Python turtle uses `ontimer` instead of `while True`, so the window stays responsive:
+In a tkinter window, use `after` instead of `while True`, so the window stays responsive:
 
 ```python
 def tick():
-    ball.forward(5)
-    screen.ontimer(tick, 30)
-
-tick()
+    seconds.set(seconds.get() - 1)
+    window.after(1000, tick)
 ```
 
-`tick` moves the ball a little, then asks to be run again in 30 milliseconds.
+`tick` updates the countdown, then asks to be run again in 1000 milliseconds.
+(Turtle has the same idea: `screen.ontimer(tick, 30)`.)
 
 Browser JavaScript uses `requestAnimationFrame` or `setInterval`:
 
@@ -82,4 +81,4 @@ function tick() {
 tick();
 ```
 
-See the [games world](../worlds/games/tools.md) for full patterns.
+See [tools.md](../tools.md) for each tool.
