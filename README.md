@@ -27,9 +27,9 @@ step at a time, in any programming language.
 | Your kid is the designer: they decide what the game or app does, test every version and choose what's next. The AI writes the code and explains each change in one sentence. | Your kid types every line. The AI coaches: 1–3 lines per step, errors become puzzles with hints, and the AI never writes the code for them. |
 
 <p align="center">
-  <img src="docs/images/demo.gif" alt="Demo: a regular AI agent writes a whole quiz app, while kid-coder plans small steps and gives the kid one line to type; in the kid layout (code left, coach right) an error becomes a hint instead of a fix; deleting or saving files outside the project is blocked and an unkind idea becomes a kind one; the session ends with a parent report." width="100%">
+  <img src="docs/images/demo.gif" alt="Demo: a regular AI agent dumps a whole quiz app, while kid-coder in build mode asks the kid what the quiz should be about, builds a small first version and offers choices for what is next; in learn mode the kid types in the kid layout and an error becomes a hint; deleting or saving files outside the project is blocked and an unkind idea becomes a kind one; the session ends with a parent report." width="100%">
   <br>
-  <sub>What only kid-coder does: coaching instead of writing, the kid layout, hints instead of fixes, safe without supervision, and a report for you. (Sped up.)</sub>
+  <sub>Build mode, learn mode, safe without supervision, and a report for you. (Sped up.)</sub>
 </p>
 
 > [!IMPORTANT]
